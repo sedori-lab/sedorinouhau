@@ -47,13 +47,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--accent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 72px}
 h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
-h2{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h2{font-size:clamp(25px,4.6vw,36px);margin-bottom:8px}
 h3{font-size:19px}
 .sec{margin-top:64px;scroll-margin-top:76px}
-.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
-.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 24px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
 .num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
 strong{color:var(--ink)}
 .card p,.card li{color:var(--muted)}
@@ -62,62 +62,62 @@ strong{color:var(--ink)}
 .prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
 .prbar b{color:var(--gold)}
 .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .topnav-in::-webkit-scrollbar{display:none}
-.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
-.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:8px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
 
 /* Hero */
-.hero{padding:38px 0 0}
-.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+.hero{padding:40px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:32px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,6vw,54px)}
 .hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
-.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 8px}
 .hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
 .hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
-.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:8px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 16px;font-size:13.5px;font-weight:700}
 .chip b{color:var(--hot)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:16px 24px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--accent);color:var(--accent-ink)}
 .btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
 .btn-ghost{background:transparent;color:var(--accent)}
 
 /* facts */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
-.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 16px;box-shadow:var(--shadow)}
 .fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
-.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.fact p{margin:8px 0 0;font-size:13px;color:var(--muted)}
 
 /* purpose routes */
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
 .route:hover{border-top-color:var(--hot)}
 .route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
-.route h3{margin:8px 0 6px}
+.route h3{margin:8px 0 8px}
 .route p{margin:0;font-size:14px;color:var(--muted)}
-.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+.route.go{margin-top:16px;font-weight:900;color:var(--accent);font-size:14px}
 
 /* level routes */
-.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 8px;vertical-align:2px;margin-left:8px;white-space:nowrap}
 .lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
 .lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
 .lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.level-grid{grid-template-columns:1fr}}
 .level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
-.level-head{padding:20px 20px 14px}
+.level-head{padding:24px 24px 16px}
 .level-card.beg .level-head{background:var(--accent-soft)}
 .level-card.int .level-head{background:var(--gold-soft)}
 .level-card.adv .level-head{background:var(--hot-soft)}
@@ -125,12 +125,12 @@ strong{color:var(--ink)}
 .level-card.beg .level-kicker{color:var(--accent)}
 .level-card.int .level-kicker{color:var(--gold)}
 .level-card.adv .level-kicker{color:var(--hot)}
-.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head h3{font-size:22px;margin:8px 0 8px}
 .level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
-.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-body{padding:16px 24px 24px;display:flex;flex-direction:column;flex:1}
 .level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
-.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li{counter-increment:rs;position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
 .route-steps li:last-child{border-bottom:none}
 .route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
 .level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
@@ -139,39 +139,39 @@ strong{color:var(--ink)}
 .route-steps a{font-weight:700;text-decoration:none}
 .route-steps a:hover{text-decoration:underline}
 .route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:8px 8px}
 .tool-tags a:hover{background:var(--line)}
-.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:16px 16px;font-size:13px;line-height:1.6}
 .level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
-.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:16px 16px;margin-top:16px}
 .level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
 .level-card.int .level-start{background:var(--gold);color:#fff}
 .level-card.adv .level-start{background:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
-.level-check{margin-top:14px}
-.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-check{margin-top:16px}
+.level-result{margin-top:16px;border-radius:8px;padding:16px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
 .level-result.show{display:block}
 
 /* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card h3{margin-bottom:8px}
 .card p,.card li{font-size:14.5px}
-.card ul{margin:8px 0 0;padding-left:20px}
-.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card ul{margin:8px 0 0;padding-left:24px}
+.card .rel{margin:16px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
 .card .rel a{font-weight:700;text-decoration:none}
 .card .rel a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .tag.g{background:var(--accent-soft);color:var(--accent)}
 .tag.y{background:var(--gold-soft);color:var(--gold)}
 .tag.n{background:var(--surface2);color:var(--muted)}
 
 /* tables */
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
 tr:last-child td{border-bottom:none}
 td.m-name{font-weight:900}
@@ -187,60 +187,60 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 }
 
 /* checklist */
-.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
 .checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .checklist li b{display:block}
 .checklist li span{color:var(--muted);font-size:13.5px}
 .checklist.ng li::before{content:"✕";background:var(--hot)}
 
 /* tools */
-.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool{background:var(--surface);border-radius:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
 .tool h3{margin-bottom:4px}
-.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
-.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
-.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 8px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 .tool textarea{min-height:150px;resize:vertical}
 .count{font-size:13px;color:var(--muted);margin-top:4px}
 .count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
-.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn{margin-top:8px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .copybtn.done{background:var(--accent);color:var(--accent-ink)}
 .copybtn.light{background:var(--surface2);color:var(--ink)}
 .calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
-.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
 .result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
 .result-box.warn{background:var(--hot-soft)}
 .score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
 .score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 16px;margin-top:8px}
 .cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
 .cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
 .cand .ccount{font-size:12.5px;color:var(--muted)}
 .cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
 .cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.cand .copybtn{margin-top:0;padding:8px 16px;font-size:13px}
 .tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
-.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
 
 /* flow */
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
-.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:700}
 .flow.arr{color:var(--muted)}
 
 /* goods */
-.good{display:flex;flex-direction:column;gap:7px}
+.good{display:flex;flex-direction:column;gap:8px}
 .good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
-.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 8px;color:var(--ink)}
 .good.price-note{font-size:12.5px;color:var(--muted)}
-.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:16px 16px;font-size:14.5px;text-align:center}
 .aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
 @media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
-.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta{display:block;margin-top:16px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:16px 24px 16px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
 .adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
 .adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
@@ -248,48 +248,48 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 .adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
 @media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
 @media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
-.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
-.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
-code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:16px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 8px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:16px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:8px;font-family:var(--mono)}
 .starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
 .starter h3{color:var(--bg)}
 .starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
 .starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
-.starter ol{margin:10px 0;padding-left:22px}
+.starter ol{margin:8px 0;padding-left:24px}
 
 /* steps / timeline */
-.steps{display:grid;gap:12px;counter-reset:st}
-.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.steps{display:grid;gap:16px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 64px;position:relative;box-shadow:var(--shadow)}
 .step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
 .step-card h3{margin-bottom:4px}
 .step-card p{margin:0;font-size:14.5px;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
 @media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.week{grid-template-columns:1fr}}
-.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day{background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
 .day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
-.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day h4{margin:8px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
 .day p{margin:0;font-size:12.5px;color:var(--muted)}
 
 /* FAQ */
-details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
-details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 16px;font-size:15.5px;list-style:none}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
 details.faq[open] summary::after{content:"−"}
-details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+details.faq.a{padding:0 16px 16px;font-size:14.5px;color:var(--muted)}
 
 /* reply templates */
-.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.reply{background:var(--surface2);border-radius:8px;padding:16px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
 
 /* bottom CTA */
-.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
-.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
-@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:8px 16px;display:none;gap:8px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:8px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:56px}}
 @media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
-.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:24px}
 .advice h3{margin-bottom:8px}
 .advice p,.advice li{font-size:14.5px}
 </style>
@@ -298,12 +298,24 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <link rel="sitemap" type="application/xml" href="https://sedori-lab.github.io/sedorinouhau/sitemap.xml">
 <style>
 .topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
-.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb{font-size:13px;color:var(--muted);margin:24px 0 0}
 .breadcrumb a{color:inherit}
-.guide-group{margin:26px 0 8px;font-size:15px}
-.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
-.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-group{margin:24px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:32px 0 8px}
+.guide-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
 .guide-pager .hub{font-weight:700}
+
+/* AIっぽさ対策: 色は1色+濃淡、影なしの控えめなカード */
+:root{--hot:#0b6b57;--hot-soft:#e2efe9;--gold:#5c6862;--gold-soft:#eceee6;--shadow:none}
+@media (prefers-color-scheme: dark){:root{--hot:#3ec7a5;--hot-soft:#1d2f2a;--gold:#a7b3ac;--gold-soft:#262e2a;--shadow:none}}
+.card,.fact,.route,.checklist li,.step-card,.day,details.faq,table,.hero-photo{border:1px solid var(--line)}
+.fact{border-radius:var(--radius)}
+.adv-cta,.adv-cta:active{box-shadow:none;border-radius:8px}
+.prbar b{color:inherit}
+.topnav a.cta,.btn-hot,.aff-link,.bottom-cta a{color:var(--accent-ink)}
+.num::after{display:none}
+.sec>.lv:first-child,.num+.lv{margin-left:0}
+.sec>.lv:first-child{margin-left:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"せどりノウハウ","inLanguage":"ja","description":"メルカリ古着せどり初心者向け｜古着を売るコツを仕入れ・タグ判読・写真・梱包・発送・相場・値付け・検品・洗濯まで実践的に解説。初心者でも今日から出品できる、タイトル40字と説明文950字の型、発送トラブル対策まで学べるノウハウ集です。","url":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"Article","headline":"メルカリ古着せどり初心者ガイド｜仕入れ・タイトル40文字・ゆうパケットポスト発送方法","inLanguage":"ja","image":"https://sedori-lab.github.io/sedorinouhau/hero.jpg","about":["古着せどり","メルカリ 発送方法","メルカリ 梱包","ゆうパケットポスト"],"author":{"@type":"Organization","name":"せどりノウハウ","url":"https://sedori-lab.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://sedori-lab.github.io/sedorinouhau/favicon.jpg"}},"datePublished":"2026-11-09","dateModified":"2026-12-14","mainEntityOfPage":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ゆうパケットポストの袋は、A3とA4のどちらを選べばいいですか？","acceptedAnswer":{"@type":"Answer","text":"基本はA3サイズです。ダウンや厚手コート、スウェット、パーカー、ジャケット類はA3サイズの宅配ビニール袋に入れて空気を抜き、厚みを圧縮して送ります。袋が大きい場合は余りを折り返して使います。Tシャツ、ロンT、薄手シャツなど畳めば小さくなる薄手ものだけは、A4サイズで十分です。迷ったらA3を選んでください。"}},{"@type":"Question","name":"メルカリの出品タイトルは40文字以内でどう付ければいいですか？","acceptedAnswer":{"@type":"Answer","text":"型は「年代＋ブランド＋アイテム名」を先頭に置くことです（例：90s NIKE Logo Hoodie）。そこへ写真で見える特徴――ビッグロゴや刺繍などのデザイン要素、フェード感などの質感、Y2Kやアーカイブといった雰囲気――を足すと、型だけのタイトルより目に留まります。このページのタイトルビルダーで、40字チェック付きの候補を複数パターン作れます。写真に写っていない特徴を盛るのは避けてください。"}},{"@type":"Question","name":"価格の下2桁を80円にする値付けは、なぜ売れやすいのですか？","acceptedAnswer":{"@type":"Answer","text":"2,980円、3,980円、4,580円のように下2桁を「80」に止めると、3,000円や5,000円のキリのいい金額よりお得感が演出できるためです。ただし価格帯そのものにおすすめはありません。同ブランド・同年代・同アイテムで実際に売れた価格（相場）を複数確認し、その範囲の中で末尾を80に止めて付けるのが基本です。"}},{"@type":"Question","name":"古着せどり初心者は、何から始めればいいですか？","acceptedAnswer":{"@type":"Answer","text":"①仕入れの4つの判断軸（年代・ブランド・アイテムの型・状態）とタグ判別を覚える、②店頭チェックリストで致命的な欠陥のあるものを見送る、③タイトル40文字・説明文950字のテンプレートどおりに出品する、④基本の発送方法（ゆうパケットポスト、袋は基本A3）で送る、の順番です。このページ上部のレベル別ルート「初心者」も同じ順番で案内しています。高額品やまとめ買いは、最初の5点が売れてからで大丈夫です。"}},{"@type":"Question","name":"ゆうパケットポストで厚さ3cmを超えそうなときはどうしますか？","acceptedAnswer":{"@type":"Answer","text":"ゆうパケットポストは厚さ3cm以内が条件のため、まず畳み直しと圧縮（A3の袋に入れて空気を抜く）で収まらないか確かめます。それでも超える場合は、ゆうパケットプラスや宅急便60サイズなど上位の発送方法に切り替え、利益かんたん計算機で送料を差し引いても利益が残るか確認してから出品してください。サイズ・料金条件は変わることがあるので、発送前に公式の最新情報を確認してください。"}},{"@type":"Question","name":"メルカリの梱包で、ビニール袋は必ず必要ですか？","acceptedAnswer":{"@type":"Answer","text":"衣類は雨濡れと汚れ移りを防ぐため、OPP袋や宅配ビニール袋に入れてから送るのが基本です。特にゆうパケットポストで送る場合は、アイテムが丸ごと入る宅配ビニール袋が前提になります（基本はA3サイズ、Tシャツなどの薄手ものはA4サイズ）。段ボールで送る場合も、中で衣類をビニール袋に入れておくと梅雨時などの水濡れ事故を防げます。"}},{"@type":"Question","name":"「サイズが合わない」と言われたら？","acceptedAnswer":{"@type":"Answer","text":"まず説明文に実寸を書いていたかを確認します。実寸を明記していれば、その旨を丁寧に伝えたうえで、メルカリのルールに沿って対応します。実寸未記載だった場合は、自分の落ち度として真摯に対応し、次回から全点に実寸を入れる運用に直します。感情的な文面は避け、事実と対応案だけを短く書くのが基本です。"}},{"@type":"Question","name":"オークション中に採寸質問が来て、すぐ測れないときは？","acceptedAnswer":{"@type":"Answer","text":"無言が最悪です。まず「実測して追記します」と一報を入れ、測れたら数値で追記します。終了までの時間が短いほど、この一報の有無が入札の伸びを左右します。テンプレート集の型を使ってください。"}},{"@type":"Question","name":"値下げ交渉が何度も続くときは？","acceptedAnswer":{"@type":"Answer","text":"自分の下限（利益計算機で算出）を先に決めておき、「○○円までなら対応可能」と落としどころを1回で提示します。それ以下は丁寧にお断りする型で統一すると、往復が終わります。"}},{"@type":"Question","name":"発送サイズを間違えて送料が上がったら？","acceptedAnswer":{"@type":"Answer","text":"購入者に負担を転嫁せず、差額は自分の学習コストとして吸収します。再発防止は「発送前に重さと厚みを測る」運用の徹底と、圧縮袋の常用です。同じミスを繰り返す場合は、畳み方の写真を撮って自分の手順書にします。"}},{"@type":"Question","name":"においや汚れのクレームが来たら？","acceptedAnswer":{"@type":"Answer","text":"出品時に状態を正直に書いていたかが分かれ目です。書いていた範囲を超える指摘には、写真と説明文を根拠に落ち着いて対応します。そもそも「書いて許容される範囲か」で仕入れ判断するのが、クレーム予防の本質です。"}},{"@type":"Question","name":"売れない出品が溜まってきたら？","acceptedAnswer":{"@type":"Answer","text":"順に、①1枚目の写真、②タイトルの型（年代＋ブランド＋アイテム名）、③価格が売れた相場から外れていないか（付け直すときは下2桁を80に止める）、④説明文の実寸有無、を点検します。4つを直しても動かないものは、節目のタイミングでオークション化して注目を集め直すのが有効です。"}},{"@type":"Question","name":"仕入れスコア診断の結果どおりに買えば大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。診断は、年代ワード・ブランド需要・アイテムの型・状態という、店頭で確認できる項目を見落とさないための参考情報にすぎません。スコアは売れることや利益を保証しません。商品判断はあくまで自己判断です。状態、売れた相場、ご自身の資金や販売方針を合わせて見て、仕入れるかどうかはご自身で決めてください。迷う場合は、無理に仕入れず見送る判断も含めて検討してください。"}},{"@type":"Question","name":"古着のにおいは、出品前にどう取ればいいですか？","acceptedAnswer":{"@type":"Answer","text":"まず洗濯表示を確認し、洗えるものは洗濯して陰干しします。洗えないものは風通しの良い場所で数日干し、消臭スプレーや重曹を使った方法もあります。においが完全に取れない場合は「タバコのにおいあり」「保管臭あり」など、説明文に正直に書いてください。においの有無を隠すとクレームの原因になります。洗濯・ケアの前後で写真を撮り直すと、状態の説明がしやすくなります。関連：梱包前の下準備は梱包手順の詳説へ。"}},{"@type":"Question","name":"タグがない・タグが欠損している古着は、どう出品すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"タグ欠損は隠さず、タイトルと説明文の両方に「タグなし」「タグ欠損」と明記します。年代やブランドをタグなしで断定するのは避け、縫製・素材感・デザインの特徴を写真で示して説明します。素材が分からない場合は「素材不明」と書き、断定しないことが大切です。年代ワードをタイトル先頭に入れる型は、タグで確認できた場合に限ります。商品判断はあくまで自己判断です。関連：タグの見方はタグ判読の年代別ガイドへ。"}},{"@type":"Question","name":"売れないときの値下げは、いつ・どう進めればいいですか？","acceptedAnswer":{"@type":"Answer","text":"出品から1週間ほど様子を見て、まず1枚目の写真とタイトル（年代＋ブランド＋アイテム名の型）、説明文の実寸有無を点検します。それでも動かない場合に値下げを検討し、付ける価格は売れた相場の範囲の中で、下2桁を80に止める付け方（例：2,980円、4,580円）を維持します。値下げ幅は一度に大きくせず、相場から外れない範囲で段階的に進めます。関連：売れないときの点検順は既存FAQ「売れない出品が溜まってきたら？」と出品の型へ。"}},{"@type":"Question","name":"まとめ売り・セット売りのコツはありますか？","acceptedAnswer":{"@type":"Answer","text":"同じサイズ感・同じ系統（例：Tシャツ同士、90sのシャツ同士）で組むと買い手がイメージしやすく、売れやすくなります。単品で買うより少しお得に感じる価格設定にし、セット内容は写真と説明文で1点ずつ分かるように書きます。送料はゆうパケットポストに収まらないことが多いので、宅急便60サイズ以上の送料を見込んで利益かんたん計算機で確認してから出品してください。関連：発送方法の比較は発送方法アドバイザーへ。"}},{"@type":"Question","name":"ゆうパケットポストは、ポスト投函とコンビニ持込のどちらがいいですか？","acceptedAnswer":{"@type":"Answer","text":"どちらも使えます。ポスト投函は24時間いつでも出せて、専用アプリで発行した二次元コードを読み取らせるだけなので手間が少ないのが利点です。コンビニ持込は店員に渡すため、投函時の厚さの不安がある場合に相談しやすい利点があります。いずれも発送後に追跡情報が反映されるまで時間差があるため、購入者へは「発送済み」と連絡したうえで追跡の反映待ちを伝えると安心されます。関連：厚さ3cmに収める手順は梱包手順の詳説へ。"}},{"@type":"Question","name":"メルカリの売上金は、いつ・どうやって受け取れますか？","acceptedAnswer":{"@type":"Answer","text":"売上金はメルペイ残高として貯まり、振込申請をすると指定の銀行口座へ振り込まれます。振込には手数料がかかる場合があり、振込申請の期限や条件は変更されることがあるため、最新の条件はメルカリ公式の案内で確認してください。売上金の使い道としては、メルカリでの購入やメルペイでの支払いに使う方法もあり、仕入れ資金の管理とあわせて考えると便利です。"}},{"@type":"Question","name":"出品したのに全然見られない・検索に出てこないときはどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"まずタイトルの先頭を見直します。検索で拾われやすいのはタイトル前半のワードなので、「年代＋ブランド＋アイテム種別」の順に並んでいるかを確認してください。次に、買い手が実際に検索しそうなキーワード（素材、デザイン要素、着こなし方など）を、説明文に不自然にならない範囲で書き足します。カテゴリ・ブランド・サイズの設定ミスがあると絞り込み検索で表示されなくなるため、その3点もあわせて確認してください。1枚目の写真が暗い・遠い場合は、撮り直すだけでもクリック率は変わります。関連：詳しくはメルカリ検索で見つけてもらうコツへ。"}},{"@type":"Question","name":"メルカリの発送期限はどれくらいですか？発送が遅れそうなときはどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"発送までの目安は、出品時に自分で設定した「発送までの日数」が基準です。購入者もその表示を見て待っているため、その日数内に発送するのが原則になります。体調不良や仕事の都合で遅れそうになったら、期限を過ぎる前に、取引メッセージで理由と発送予定日を正直に連絡してください。無断で遅らせるのが一番印象を悪くします。発送までの日数の設定方法や取引のルールは変更されることがあるため、最新の条件はメルカリ公式の案内で確認してください。"}},{"@type":"Question","name":"ゆうパケットポストの専用箱はどこで買えますか？","acceptedAnswer":{"@type":"Answer","text":"ゆうパケットポストの専用箱は、郵便局や一部のコンビニなどで取り扱いがあります。ただし取り扱い店舗や在庫の状況は変わることがあるため、買いに行く前に日本郵便の公式情報で確認してください。なお、専用箱を使わず宅配ビニール袋で送る場合は、袋はA3サイズが基本で、Tシャツや薄手シャツなど薄手の服だけA4サイズで足ります。ダウンや厚手コートなどのヘビーアウターもゆうパケットポストで送るのが基本で、その場合もA3サイズを使います。関連：資材は便利グッズの宅配ビニール袋もあわせてどうぞ。"}},{"@type":"Question","name":"出品写真は何枚まで載せられますか？何枚載せるのがいいですか？","acceptedAnswer":{"@type":"Answer","text":"メルカリでは1出品あたり最大10枚まで写真を載せられます。上限いっぱいまで使う必要はありませんが、買い手が状態を判断できるカットは揃えてください。基本は、全体（正面）、背面、ブランドタグ・洗濯表示、素材の質感が分かるアップ、傷・汚れなど難点のアップ、サイズ感が伝わるカットです。枚数の仕様は変更されることがあるため、最新の情報はメルカリ公式の案内で確認してください。関連：詳しくは古着 写真の撮り方ガイドへ。"}},{"@type":"Question","name":"売れたのに在庫がない・発送できないと気づいたらどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"気づいたら放置せず、すぐに購入者へ取引メッセージで正直に連絡してください。見つからない、別の出品と二重に売れてしまった、保管中に状態が悪化したなど、理由を率直に伝えることが第一歩です。キャンセルは当事者同士の話し合いと合意が前提で、一方的に進めることはできません。話し合いで解決できない場合や手続きに迷う場合は、取引画面からメルカリの事務局へ相談してください。関連：詳しくはメルカリ返品・キャンセル対応ガイドへ。"}},{"@type":"Question","name":"古着せどりを始めたばかりです。最初に仕入れる量の目安はありますか？","acceptedAnswer":{"@type":"Answer","text":"最初の一品は、店舗へ仕入れに行く前に、自宅のクローゼットから始めるのがおすすめです。着ていない服を1点出品すれば、仕入れ資金ゼロで「出品→売れる→梱包→発送」の流れを一通り体験できます。そのうえで店舗で仕入れるときも、最初は少量から始めて、売れ行きや回転の速さを見ながら少しずつ増やしてください。何をどれだけ仕入れるかは、同ブランド・同年代の売れた相場を調べて、自己判断で決めるのが基本です。関連：詳しくはメルカリ古着せどりの始め方ガイドへ。"}},{"@type":"Question","name":"タグのサイズ表記と実寸が違うときは、どちらを信じればいいですか？","acceptedAnswer":{"@type":"Answer","text":"タグ表記のサイズは、ブランドや年代によって基準が異なるため、タグ表記だけではサイズ感が伝わりません。基本は平置きで実寸を測り、肩幅・身幅・着丈・袖丈をcmで載せることです。タグ表記のサイズもあわせて書くと、買い手が自分の服と比べやすくなります。測るときは、ボタンやファスナーを閉じて着た状態に近づけ、シワを伸ばして平らにし、同じ箇所を2回測ってずれを少なくします。測っていない数字を想像で書くとサイズ違いのトラブルの元になるので、実測できた数値だけを載せてください。関連：測り方の手順はサイズ・実寸の測り方ガイドへ。"}},{"@type":"Question","name":"メルカリの販売手数料と送料を差し引いた利益は、どう計算すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"利益の目安は、販売価格から販売手数料（10%）と送料を差し引いた金額です。送料はゆうパケットポストなどの発送方法によって変わるため、価格を決める前に利益計算機で、手数料と送料を差し引いた結果を確認する流れがおすすめです。値付けの金額そのものは、同ブランド・同年代の売れた相場を調べて、自己判断で決めてください。手数料や送料の条件は変更されることがあるため、最新の条件はメルカリ公式の案内で確認してください。関連：利益計算機、相場の見方は相場・値付けの考え方ガイドへ。"}},{"@type":"Question","name":"宅配ビニール袋はどこで買えますか？A3とA4はどう選べばいいですか？","acceptedAnswer":{"@type":"Answer","text":"ゆうパケットポスト用の宅配ビニール袋は、Amazonなどで購入できます。サイズの目安は、ダウンや厚手コートなどのヘビーアウターや厚みのある服にはA3が基本で、Tシャツや薄手シャツなど薄手の服にはA4が向いています。選ぶときは、袋の厚みと破れにくさも確認してください。価格や在庫は変わるため、購入前に商品ページで最新価格と在庫を確認し、商品の判断は自己判断でお願いします。関連：資材は便利グッズ、袋の選び方は梱包材の選び方ガイド、梱包の手順は梱包手順の詳説へ。"}},{"@type":"Question","name":"出品してもいいねや閲覧がつかないときは、どこを見直せばいいですか？","acceptedAnswer":{"@type":"Answer","text":"見直す順番は、①タイトルの先頭（年代・ブランド・アイテム種別が並んでいるか）、②説明文のキーワード（買い手が検索しそうな語が入っているか）、③写真の明るさと枚数（1枚目が暗くないか、状態が分かるカットが揃っているか）、④カテゴリ・ブランド・サイズの設定、⑤価格が売れた相場から外れていないか、の順です。タイトルは年代・ブランド・アイテム種別を先頭に置く型に戻し、1枚目の写真が暗い場合は撮り直します。この見直しとセットで、再出品（出し直し）も検討してください。関連：メルカリ検索で見つけてもらうコツ、タイトルの付け方ガイド、写真の撮り方ガイド、再出品のコツガイドへ。"}},{"@type":"Question","name":"古着のシミ・汚れは、どこまで落としてから出品すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"まず洗濯表示を確認し、洗えるものは洗濯ネットに入れて中性洗剤で洗うのが基本です。無理な漂白や強いこすり洗いは、色落ちや生地の傷みの原因になるため避けてください。落とせる範囲で洗っても残るシミ・汚れは、無理に消そうとせず、写真と説明文で正直に伝えるのが安全です。においが取れない場合も、説明文に明記してください。関連：洗濯・お手入れガイド、出品前の確認は仕入れ時の検品ガイドへ。"}},{"@type":"Question","name":"メルカリで購入者から値下げ交渉のコメントが来たら、どう返信すればいいですか？","acceptedAnswer":{"@type":"Answer","text":"まずは早めに、丁寧に返信することが基本です。受けられるかどうかは、相場を調べたうえで、販売手数料と送料を利益計算機で確認してから判断してください（金額の判断は自己判断です）。断るときは、相場と送料を理由に添えて丁寧にお断りします。受けるときは、専用出品にする旨と、専用のまま他の方が購入してしまった場合の注意点などを伝えておくとトラブルを防げます。なお、実寸を聞かれた場合は、測っていない数字を想像で書かず、実測してから答えてください。関連：値下げ交渉への対応ガイド、相場の見方は相場・値付けの考え方ガイドへ。"}},{"@type":"Question","name":"メルカリで売れた商品の発送通知はどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"発送が終わったら、取引画面で「発送通知をする」ボタンを押して通知を入れるのが基本の流れです。発送方法によっては追跡番号の入力欄があるため、控えに番号がある場合はその場で入力してください。通知を出し忘れると、購入者は「本当に発送されたのか」と不安になり、問い合わせやトラブルの元になります。あわせて取引メッセージで「発送しました」と一言連絡し、追跡情報の反映には時間差があることも伝えておくと安心されます。発送通知の手順や表示は変更されることがあるため、最新の仕様はメルカリ公式の案内で確認してください。関連：文例は取引メッセージ・評価コメントガイドへ。"}},{"@type":"Question","name":"古着の出品は『送料込み』と『着払い』のどちらがいいですか？","acceptedAnswer":{"@type":"Answer","text":"古着の出品では、送料込み（送料負担あり）のほうが購入者に選ばれやすいのが一般的です。着払いは、届くまで購入者の負担額が読みにくく、送料の見通しが立たない分だけ購入をためらわれやすくなります。送料込みにする場合は、出品前に送料を利益計算機で確認し、手数料とあわせて差し引いても利益が残る価格に織り込むのが考え方です。価格そのものは同ブランド・同年代の売れた相場を見て自己判断で決め、付ける価格は下2桁を80に止める付け方（例：2,980円、4,580円）を目安にしてください。送料や手数料の条件は変更されることがあるため、最新の条件はメルカリ公式の案内で確認してください。関連：出品の型（利益計算機）、相場・値付けの考え方ガイドへ。"}},{"@type":"Question","name":"同じ商品をメルカリに複数出品してもいいですか？","acceptedAnswer":{"@type":"Answer","text":"まったく同じ商品を重複して複数出品するのは避けてください。同じ写真・同じ在庫を二重に出すと、売れたあとに発送できない事態や規約上の問題につながることがあります。一方で、色違い・サイズ違いはそれぞれ別の商品として出品できます。在庫が複数ある場合も、1点ずつ状態や実寸を確認し、写真と説明文をその個体に合わせて出品するのが基本です。どの個体を出すかを含め、商品の判断は自己判断で行ってください。出品ルールは変更されることがあるため、最新のルールはメルカリ公式の案内で確認してください。関連：メルカリ規約・禁止行為ガイドへ。"}},{"@type":"Question","name":"いいねが多いのに売れないときは、どこを見直せばいいですか？","acceptedAnswer":{"@type":"Answer","text":"いいねは「気になっている」という関心の表れで、購入の確約ではありません。いいねが多いのに売れない場合は、まず価格が売れた相場からずれていないかを確認します。次に、1枚目の写真の明るさと状態の伝わりやすさ、実寸や状態の記載が足りているかを見直してください。あわせて、タイトル先頭に年代・ブランド・アイテム種別が並んでいるかも確認します。見直しだけで反応が戻らないものは、写真やタイトルを直したうえで再出品（出し直し）とセットで検討するのが有効です。関連：相場・値付けの考え方ガイド、写真の撮り方ガイド、再出品のコツガイドへ。"}},{"@type":"Question","name":"古着せどりで確定申告をするとき、領収書がない場合はどうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"まず日頃から、仕入れ時の領収書やレシート、購入履歴が分かる取引画面のスクリーンショットを保管しておく習慣をつけてください。領収書がない場合は、仕入れた日付・店舗・金額・内容が分かるように取引履歴をもとに記録を残しておくことが大切です。ただし、経費として認められるかどうかや記録の扱いは個別の状況で異なるため、このページで断定的な税務判断はしません。判断に迷うものは、税理士や国税庁の公式案内で確認してください。関連：確定申告・税金ガイドへ。"}},{"@type":"Question","name":"仕入れた古着の保管場所がないときは、どうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"保管場所が限られる場合は、たためるものは畳んでアイテムや季節ごとに箱分けし、型崩れしやすいジャケットやコートなどは吊るす、と使い分けると省スペースになります。詰め込みすぎると湿気がこもりやすく、におい移りの原因にもなるため、風通しを確保し、においのあるものとは分けて保管してください。在庫は仕入れた日やアイテムを記録して回転を管理し、長く眠らせず出品へ回すことも省スペースにつながります。関連：古着の保管・在庫管理ガイド、洗濯・お手入れガイドへ。"}}]},{"@type":"ItemList","name":"実践ガイド一覧","itemListElement":[{"@type":"ListItem","position":1,"url":"https://sedori-lab.github.io/sedorinouhau/guide/packing-guide/","name":"メルカリ梱包方法の詳説"},{"@type":"ListItem","position":2,"url":"https://sedori-lab.github.io/sedorinouhau/guide/shipping-method-guide/","name":"発送方法の選び方ガイド"},{"@type":"ListItem","position":3,"url":"https://sedori-lab.github.io/sedorinouhau/guide/materials-guide/","name":"梱包材・発送資材の選び方ガイド"},{"@type":"ListItem","position":4,"url":"https://sedori-lab.github.io/sedorinouhau/guide/trouble-guide/","name":"メルカリ発送トラブル事例と対処法"},{"@type":"ListItem","position":5,"url":"https://sedori-lab.github.io/sedorinouhau/guide/return-guide/","name":"メルカリ返品・キャンセル対応ガイド"},{"@type":"ListItem","position":6,"url":"https://sedori-lab.github.io/sedorinouhau/guide/title-guide/","name":"メルカリのタイトル付け方ガイド"},{"@type":"ListItem","position":7,"url":"https://sedori-lab.github.io/sedorinouhau/guide/description-guide/","name":"出品説明文の書き方ガイド"},{"@type":"ListItem","position":8,"url":"https://sedori-lab.github.io/sedorinouhau/guide/photo-guide/","name":"古着 写真の撮り方ガイド"},{"@type":"ListItem","position":9,"url":"https://sedori-lab.github.io/sedorinouhau/guide/size-guide/","name":"古着のサイズ・実寸の測り方ガイド"},{"@type":"ListItem","position":10,"url":"https://sedori-lab.github.io/sedorinouhau/guide/pricing-guide/","name":"相場の調べ方と値付けの考え方ガイド"},{"@type":"ListItem","position":11,"url":"https://sedori-lab.github.io/sedorinouhau/guide/search-visibility-guide/","name":"メルカリ検索で見つけてもらうコツガイド"},{"@type":"ListItem","position":12,"url":"https://sedori-lab.github.io/sedorinouhau/guide/listing-timing-guide/","name":"出品のタイミングガイド"},{"@type":"ListItem","position":13,"url":"https://sedori-lab.github.io/sedorinouhau/guide/relist-guide/","name":"売れないときの再出品・出品の見直しガイド"},{"@type":"ListItem","position":14,"url":"https://sedori-lab.github.io/sedorinouhau/guide/bundle-guide/","name":"まとめ売り・セット売りガイド"},{"@type":"ListItem","position":15,"url":"https://sedori-lab.github.io/sedorinouhau/guide/coordinate-guide/","name":"古着のコーディネート提案・着回しの書き方ガイド"},{"@type":"ListItem","position":16,"url":"https://sedori-lab.github.io/sedorinouhau/guide/negotiation-guide/","name":"メルカリ値下げ交渉・コメント対応ガイド"},{"@type":"ListItem","position":17,"url":"https://sedori-lab.github.io/sedorinouhau/guide/message-guide/","name":"メルカリ取引メッセージと評価の書き方ガイド"},{"@type":"ListItem","position":18,"url":"https://sedori-lab.github.io/sedorinouhau/guide/follower-guide/","name":"フォロワー・リピーター獲得ガイド"},{"@type":"ListItem","position":19,"url":"https://sedori-lab.github.io/sedorinouhau/guide/inspection-guide/","name":"古着仕入れ時の検品ガイド"},{"@type":"ListItem","position":20,"url":"https://sedori-lab.github.io/sedorinouhau/guide/sourcing-route-guide/","name":"古着仕入れの回り方ガイド"},{"@type":"ListItem","position":21,"url":"https://sedori-lab.github.io/sedorinouhau/guide/tag-era-guide/","name":"古着タグ判読の年代別ガイド"},{"@type":"ListItem","position":22,"url":"https://sedori-lab.github.io/sedorinouhau/guide/brand-guide/","name":"古着の人気ブランド別 見分け方ガイド"},{"@type":"ListItem","position":23,"url":"https://sedori-lab.github.io/sedorinouhau/guide/material-guide/","name":"古着の素材・生地の見分け方ガイド"},{"@type":"ListItem","position":24,"url":"https://sedori-lab.github.io/sedorinouhau/guide/era-item-guide/","name":"古着の年代別 人気アイテムガイド"},{"@type":"ListItem","position":25,"url":"https://sedori-lab.github.io/sedorinouhau/guide/genre-guide/","name":"古着のジャンル別ガイド"},{"@type":"ListItem","position":26,"url":"https://sedori-lab.github.io/sedorinouhau/guide/season-guide/","name":"季節・シーズン別の仕入れと出品のタイミングガイド"},{"@type":"ListItem","position":27,"url":"https://sedori-lab.github.io/sedorinouhau/guide/care-guide/","name":"古着の洗濯・お手入れガイド"},{"@type":"ListItem","position":28,"url":"https://sedori-lab.github.io/sedorinouhau/guide/storage-guide/","name":"古着の保管・在庫管理ガイド"},{"@type":"ListItem","position":29,"url":"https://sedori-lab.github.io/sedorinouhau/guide/beginner-guide/","name":"メルカリ古着せどりの始め方ガイド"},{"@type":"ListItem","position":30,"url":"https://sedori-lab.github.io/sedorinouhau/guide/rules-guide/","name":"メルカリ出品禁止物と規約の注意点ガイド"},{"@type":"ListItem","position":31,"url":"https://sedori-lab.github.io/sedorinouhau/guide/tax-guide/","name":"売上管理と確定申告の基礎ガイド"}]}]}</script>
 <meta name="google-site-verification" content="JD8nanL8pgvqcXyC4Btz2YSIKxAudhffGG449xTdGQY">
@@ -374,7 +386,6 @@ gtag('config', 'G-B7TS0MES9X');
 <header class="hero">
 <div class="hero-grid">
 <div>
-<div class="kicker">MERCARI VINTAGE CLOTHING ― FIELD NOTES</div>
 <h1>メルカリ 古着せどり<br>売れる見つけ方と、<br><em>損しない発送方法。</em></h1>
 <p class="lead">古着せどり初心者から経験者まで使える実践メモを、そのまま使える「型」と「道具」にしました。古着の仕入れの判断軸、タグでの年代判別、メルカリのタイトル40字・説明文950字の書き方、相場を見て下2桁を80円に止める値付け、コメント返信の型、メルカリ発送方法の選び方と梱包のコツ（ゆうパケットポストの袋は基本A3サイズ、TシャツはA4サイズ）まで——迷う順番に並べています。</p>
 <div class="chips">
@@ -390,7 +401,7 @@ gtag('config', 'G-B7TS0MES9X');
 <a class="btn btn-hot" href="#goods">最初に揃える道具（PR）</a>
 <a class="btn btn-ghost" href="#template">出品テンプレートを使う</a>
 </div>
-<p style="font-size:13px;color:var(--muted);margin:10px 0 0">迷ったら下の「レベル別ルート」で、今の段階に合った読む順番を選んでください。</p>
+<p style="font-size:13px;color:var(--muted);margin:8px 0 0">迷ったら下の「レベル別ルート」で、今の段階に合った読む順番を選んでください。</p>
 </div>
 <figure class="hero-photo">
 <img src="hero.jpg" alt="古着店の店内。年代物のシャツやジャケットがラックに並ぶ様子" width="1200" height="720">
@@ -405,9 +416,8 @@ gtag('config', 'G-B7TS0MES9X');
 </div>
 </header>
 
-<section class="sec" id="search-guide" style="margin-top:44px">
-<span class="num">GUIDE ― よくある悩みから探す</span>
-<h2>古着せどりの悩み別ガイド ― 知りたい手順へすぐ行く</h2>
+<section class="sec" id="search-guide" style="margin-top:48px">
+<h2>古着せどりの悩み別ガイド</h2>
 <p class="sec-lead">検索でよく探される具体的な悩みごとに、このページの該当箇所へまとめました。手順と数値で知りたい人は、ここから直接どうぞ。</p>
 <div class="grid3">
 <div class="card"><h3><a href="#shipping" style="text-decoration:none">ゆうパケットポストの袋はA3？ A4？</a></h3><p>基本はA3サイズ。ダウン・厚手コート・スウェット・パーカーはA3、Tシャツなどの薄手ものだけA4。「メルカリの梱包が不安」という人がつまずきやすい、ゆうパケットポストの厚さ3cmの収め方と、袋の折り返しの考え方も解説。</p><p class="rel">この悩みに関連する記事：<a href="guide/packing-guide/">梱包手順の詳説</a>／<a href="guide/trouble-guide/">発送トラブル対処</a></p></div>
@@ -420,14 +430,13 @@ gtag('config', 'G-B7TS0MES9X');
 </section>
 
 <section class="sec" id="levels">
-<span class="num">START HERE ― LEVEL ROUTES</span>
-<h2>レベル別ルート ― 今の段階に合った順番で進む</h2>
+<h2>レベル別ルート</h2>
 <p class="sec-lead"><strong>初心者・中級者・上級者</strong>それぞれに、「何を、どの順番で読んで、どのツールを使えばいいか」をまとめました。自分の段階が分からない人は、下の目安で選んでください。途中で段階が上がったら、次のルートに移ればOKです。</p>
 
 <div class="tool level-check" id="level-check">
 <h3>30秒チェック ― 自分はどのレベル？</h3>
 <p class="sub">いまの販売状況に一番近いものを選ぶと、おすすめのルートを表示します。目安なので、迷ったら1つ下のルートから始めてください。</p>
-<div class="seg" style="margin-top:12px" id="level-seg" role="group" aria-label="レベル診断">
+<div class="seg" style="margin-top:16px" id="level-seg" role="group" aria-label="レベル診断">
 <button type="button" data-level="beg">まだ数点だけ／これから始める</button>
 <button type="button" data-level="int">月10点前後売れるが、反応や作業時間に課題がある</button>
 <button type="button" data-level="adv">安定して売れている／回転・単価・利益率を上げたい</button>
@@ -435,7 +444,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="level-result" id="level-result" aria-live="polite"></div>
 </div>
 
-<div class="level-grid" style="margin-top:14px">
+<div class="level-grid" style="margin-top:16px">
 
 <article class="level-card beg" id="route-beginner">
 <div class="level-head"><div class="level-kicker">BEGINNER ― 初心者</div><h3>まず赤字を出さずに、最初の5点を売り切る</h3><p>対象：これから始める人／出品がまだ数点の人／仕入れで失敗したくない人。やることは「買わない判断」と「型どおりの出品」に絞ります。</p></div>
@@ -492,12 +501,11 @@ gtag('config', 'G-B7TS0MES9X');
 </article>
 
 </div>
-<p style="font-size:13px;color:var(--muted);margin:12px 0 0">※ レベルは固定ではありません。仕入れだけ初心者ルート、出品は中級者ルート、という混ぜ方でも大丈夫です。下の各セクションにも <span class="lv lv-b">初心者</span> <span class="lv lv-i">中級者</span> <span class="lv lv-a">上級者</span> の目印を付けているので、自分の段階のものから読んでください。</p>
+<p style="font-size:13px;color:var(--muted);margin:16px 0 0">※ レベルは固定ではありません。仕入れだけ初心者ルート、出品は中級者ルート、という混ぜ方でも大丈夫です。下の各セクションにも <span class="lv lv-b">初心者</span> <span class="lv lv-i">中級者</span> <span class="lv lv-a">上級者</span> の目印を付けているので、自分の段階のものから読んでください。</p>
 </section>
 
-<section class="sec" id="sourcing">
-<span class="num">01 ― SOURCING</span><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-a">上級者は相場判断</span>
-<h2>古着せどりの仕入れ方 ― ラックの前で迷わない、4つの判断軸</h2>
+<section class="sec" id="sourcing"><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-a">上級者は相場判断</span>
+<h2>古着せどりの仕入れ方</h2>
 <p class="sec-lead">仕入れは「安いから買う」ではなく「売れる根拠が言えるものだけ買う」。売れ筋の中心は、年代ワード（90s／00s・Y2K／70s）× 有名ブランド × ジャケット・スウェット・パーカー類の掛け算です。4つがそろうほど、相場に沿った価格付けがしやすくなります。価格帯自体に「おすすめ」はなく、最後は相場を見ての判断です。なお、ここで紹介する判断軸や診断はあくまで参考情報です。<strong>仕入れるかどうかは、最終的にはご自身の判断（自己判断）で決めてください。</strong></p>
 <div class="grid2">
 <div class="card"><span class="tag">軸 1</span><h3>年代ワードが立つか ― 鍵はタグ判別</h3><p>70s / 90s / 00s Y2K など、年代で検索されるアイテムは強い。判別の鍵はタグのデザイン、原産国表記、ケアラベルの表記・素材表示の書き方です。年代を特定できないものは、タイトルの頭に置く武器がなくなります。下の早見表を店頭で使ってください。</p></div>
@@ -514,8 +522,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">タグ判別・早見表（店頭メモ）</h3>
-<p class="sec-lead" style="margin-bottom:12px">年代は1つの手がかりでは決めず、タグ＋原産国＋ケア表記＋ディテールの複合で絞ります。断定できないときはタイトルに年代を書かないのが安全です。</p>
+<h3 style="margin:24px 0 8px">タグ判別・早見表（店頭メモ）</h3>
+<p class="sec-lead" style="margin-bottom:16px">年代は1つの手がかりでは決めず、タグ＋原産国＋ケア表記＋ディテールの複合で絞ります。断定できないときはタイトルに年代を書かないのが安全です。</p>
 <div class="tbl-scroll"><table>
 <thead><tr><th>見る場所</th><th>チェックポイント</th><th>年代推定への使い方</th></tr></thead>
 <tbody>
@@ -532,20 +540,20 @@ gtag('config', 'G-B7TS0MES9X');
 <p class="sub">店頭でその場で確認できる4つの軸だけをタップして、合計スコアを出します。利益見込みのように自分では分からない項目は入れていません。利益の確認は、下の計算機に任せてください。目安：<strong>10〜12点＝仕入れ候補として検討／6〜9点＝弱い項目を再確認／5点以下＝見送りが無難</strong>。</p>
 <div id="score-groups"></div>
 <div class="result-box" id="score-out"></div>
-<div style="background:var(--hot-soft);border-radius:8px;padding:14px 16px;margin-top:14px;font-size:14px">
+<div style="background:var(--hot-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14px">
 <strong>商品判断は、あくまで自己判断です。</strong>この診断は、店頭で確認できる情報を見落とさないための参考ツールです。スコアが高いことが売れることや利益を保証するわけではありませんし、低いものが絶対に売れないわけでもありません。商品の状態、売れた相場、ご自身の資金や販売方針を合わせて見て、<strong>仕入れるかどうかの最終判断はご自身で行ってください。</strong>当サイトは、診断結果をもとにした仕入れの結果について責任を負いません。
 </div>
 </div>
 
-<div class="tool" style="margin-top:14px">
+<div class="tool" style="margin-top:16px">
 <h3>利益かんたん計算機</h3>
 <p class="sub">販売手数料はメルカリの10%で計算します。送料は<strong>初期設定が「ゆうパケットポスト ¥215」</strong>になっています。下の「発送方法」から他の方法を選ぶと、その送料に切り替わります（金額は目安です）。仕入れ判断は「利益額」と「利益率」の両方で見ます。</p>
-<div class="calc-grid" style="margin-top:12px">
+<div class="calc-grid" style="margin-top:16px">
 <div><label for="c-price" style="margin-top:0">販売価格（円）</label><input type="number" id="c-price" value="3980" min="0"></div>
 <div><label for="c-cost" style="margin-top:0">仕入れ値（円）</label><input type="number" id="c-cost" value="1100" min="0"></div>
 <div><label for="c-ship" style="margin-top:0">送料（円）― 発送方法で自動入力</label><input type="number" id="c-ship" value="215" min="0"></div>
 </div>
-<div style="margin-top:12px"><label for="c-ship-method" style="margin-top:0">発送方法（オプション）― 基本はゆうパケットポスト</label>
+<div style="margin-top:16px"><label for="c-ship-method" style="margin-top:0">発送方法（オプション）― 基本はゆうパケットポスト</label>
 <select id="c-ship-method">
 <optgroup label="ゆうゆうメルカリ便（日本郵便）">
 <option value="160">ゆうパケットポストmini ― 目安 ¥160</option>
@@ -568,13 +576,12 @@ gtag('config', 'G-B7TS0MES9X');
 </optgroup>
 <option value="">その他 ― 送料欄に直接入力</option>
 </select>
-<p style="font-size:12px;color:var(--muted);margin:6px 0 0">※基本設定はゆうパケットポスト（¥215）です。ヘビーアウターも、まずはこの方法に収まらないか確かめてください。送料は目安で、専用箱・専用袋などの資材代が別途かかる方法もあります。最新の公式料金で必ず確認してください。送料欄の金額は手入力で上書きもできます（その場合は「その他」扱いになります）。</p></div>
+<p style="font-size:12px;color:var(--muted);margin:8px 0 0">※基本設定はゆうパケットポスト（¥215）です。ヘビーアウターも、まずはこの方法に収まらないか確かめてください。送料は目安で、専用箱・専用袋などの資材代が別途かかる方法もあります。最新の公式料金で必ず確認してください。送料欄の金額は手入力で上書きもできます（その場合は「その他」扱いになります）。</p></div>
 <div class="calc-out" id="calc-out"></div>
 </div>
 </section>
 
-<section class="sec" id="template">
-<span class="num">02 ― LISTING TEMPLATE</span><span class="lv lv-b">初心者は型どおり</span><span class="lv lv-i">中級者は写真起点で応用</span>
+<section class="sec" id="template"><span class="lv lv-b">初心者は型どおり</span><span class="lv lv-i">中級者は写真起点で応用</span>
 <h2>メルカリのタイトル40文字・説明文950字の書き方テンプレート</h2>
 <p class="sec-lead">タイトルの型は「年代＋ブランド＋アイテム名」を英語多めで先頭に。ただ、型に当てはめるだけでは他と並んだときに埋もれます。下のタイトルビルダーでは、商品写真を見ながら選んだ見た目の特徴（ロゴや柄などのデザイン要素、質感、雰囲気）を型に足して、フックの違う候補を複数パターン作れます。説明文は「年代 → 素材・特徴 → ディテール → 雰囲気 → 状態 → 検索キーワード」の流れで、1,000字制限のうち約950字まで使うのが目安です。</p>
 
@@ -584,8 +591,8 @@ gtag('config', 'G-B7TS0MES9X');
 
 <label for="tb-files">STEP 1 ― 商品写真を手元で開く（複数可・任意）</label>
 <input type="file" id="tb-files" accept="image/*" multiple>
-<p style="font-size:12.5px;color:var(--muted);margin:6px 0 0">1枚目のスタイリング写真に加えて、ロゴ・プリント・柄・素材感が分かるアップ写真を並べておくと、STEP 3の特徴選びが速く、正確になります。</p>
-<div id="tb-preview" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" aria-live="polite"></div>
+<p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">1枚目のスタイリング写真に加えて、ロゴ・プリント・柄・素材感が分かるアップ写真を並べておくと、STEP 3の特徴選びが速く、正確になります。</p>
+<div id="tb-preview" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px" aria-live="polite"></div>
 
 <label>STEP 2 ― 基本の型（年代・ブランド・アイテム・色）</label>
 <div class="calc-grid4" style="margin-top:4px">
@@ -600,17 +607,17 @@ gtag('config', 'G-B7TS0MES9X');
 
 <label>STEP 4 ― タイトル候補（パターン別・40字チェック付き）</label>
 <div id="builder-out"></div>
-<p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">「編集欄へ」を押すと、その候補が下の自由編集欄にセットされ、そのまま手直しできます。40字を超えた候補は後ろのワードから削るのがコツです。年代・原産国・「デッドストック」など事実に関わるワードは、タグやラベルで根拠を確認できた場合だけ使ってください。どの候補を採用するかも含め、出品の判断はご自身で行ってください。</p>
+<p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">「編集欄へ」を押すと、その候補が下の自由編集欄にセットされ、そのまま手直しできます。40字を超えた候補は後ろのワードから削るのがコツです。年代・原産国・「デッドストック」など事実に関わるワードは、タグやラベルで根拠を確認できた場合だけ使ってください。どの候補を採用するかも含め、出品の判断はご自身で行ってください。</p>
 </div>
 
-<div class="tool" style="margin-top:14px" id="photo-support">
+<div class="tool" style="margin-top:16px" id="photo-support">
 <h3>写真ガイド式 ― 商品詳細・検索キーワード作成サポート</h3>
 <p class="sub">手元の商品写真を見ながら、手がかりを選んでいくと、商品詳細メモ・タイトル案・検索キーワードのたたき台を組み立てます。写真はこのブラウザ内にだけ表示され、外部に送信されることはありません（ページを閉じると消えます）。このツールが写真からブランドや年代を自動で特定するわけではありません。タグやラベルは、写真を見てご自身で確認した内容を選んでください。分からない項目は「確認できない」のままにしておくのが安全です。</p>
 
 <label for="p-files">STEP 1 ― 商品写真を手元で開く（複数可・任意）</label>
 <input type="file" id="p-files" accept="image/*" multiple>
-<p style="font-size:12.5px;color:var(--muted);margin:6px 0 0">全体・ブランドタグ・ケアラベル・気になるディテールの写真を並べておくと、STEP 2の確認が速くなります。</p>
-<div id="p-preview" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px" aria-live="polite"></div>
+<p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">全体・ブランドタグ・ケアラベル・気になるディテールの写真を並べておくと、STEP 2の確認が速くなります。</p>
+<div id="p-preview" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px" aria-live="polite"></div>
 
 <label>STEP 2 ― 写真を見て確認できたことを選ぶ・書く</label>
 <div class="calc-grid" style="margin-top:4px">
@@ -618,29 +625,29 @@ gtag('config', 'G-B7TS0MES9X');
 <div><label for="p-brand-jp" style="margin-top:0">ブランド（カタカナ・任意）</label><input type="text" id="p-brand-jp" placeholder="例：ナイキ、チャンピオン"></div>
 <div><label for="p-item" style="margin-top:0">アイテムの種類</label><select id="p-item"><option value="パーカー|フーディー|Hoodie|パーカー フーディー">パーカー／フーディー</option><option value="スウェット|トレーナー|Sweatshirt|スウェット トレーナー">スウェット</option><option value="ナイロンジャケット|ジャケット|Nylon Jacket|ナイロンジャケット ジャケット">ナイロンジャケット</option><option value="デニムジャケット|ジージャン|Denim Jacket|デニムジャケット ジージャン">デニムジャケット</option><option value="Tシャツ|ティーシャツ|Tee|Tシャツ">Tシャツ</option><option value="ロンT|長袖Tシャツ|Long Sleeve Tee|ロンT 長袖">ロンT</option><option value="ニット帽|ビーニー|Knit Cap|ニット帽 ビーニー">ニット帽／ビーニー</option><option value="ワイドスラックス|スラックス|Wide Slacks|ワイドパンツ スラックス">ワイドスラックス</option><option value="ハーフジップスウェット|ハーフジップ|Half Zip Sweat|ハーフジップ スウェット">ハーフジップスウェット</option><option value="コート|コート|Coat|コート">コート</option><option value="ダウンジャケット|ダウン|Down Jacket|ダウンジャケット ダウン">ダウンジャケット</option></select></div>
 </div>
-<div class="calc-grid" style="margin-top:12px">
+<div class="calc-grid" style="margin-top:16px">
 <div><label for="p-tag" style="margin-top:0">タグの種類</label><select id="p-tag"><option value="">確認できない／選ばない</option><option value="織りタグ（大きめ）">織りタグ（大きめ）</option><option value="織りタグ（小さめ）">織りタグ（小さめ）</option><option value="プリントタグ">プリントタグ</option><option value="首元プリントのみ">首元プリントのみ（タグなし）</option><option value="紙タグ付き">紙タグ付き</option></select></div>
 <div><label for="p-country" style="margin-top:0">原産国表記</label><select id="p-country"><option value="">確認できない／選ばない</option><option value="Made in USA（アメリカ製）">Made in USA（アメリカ製）</option><option value="Made in Japan（日本製）">Made in Japan（日本製）</option><option value="その他海外製">その他海外製</option><option value="原産国表記なし">原産国表記なし</option></select></div>
 <div><label for="p-care" style="margin-top:0">ケアラベルの表記</label><select id="p-care"><option value="">確認できない／選ばない</option><option value="文章中心の旧表記">文章中心の旧表記</option><option value="記号中心の現行表記">記号中心の現行表記</option><option value="ケアラベルなし／読めない">なし／読めない</option></select></div>
 </div>
-<div class="calc-grid" style="margin-top:12px">
+<div class="calc-grid" style="margin-top:16px">
 <div><label for="p-detail" style="margin-top:0">縫製・金具などの手がかり</label><select id="p-detail"><option value="">確認できない／選ばない</option><option value="シングルステッチ">シングルステッチ（裾・袖口）</option><option value="ダブルステッチ">ダブルステッチ（裾・袖口）</option><option value="ジップ・金具にメーカー刻印あり">ジップ・金具にメーカー刻印あり</option><option value="プリントにコピーライト表記あり">プリントに © 表記あり</option></select></div>
 <div><label for="p-era" style="margin-top:0">年代（手がかりから自分で判断できた場合のみ）</label><select id="p-era"><option value="">断定しない</option><option>70s</option><option>80s</option><option>90s</option><option>00s Y2K</option><option>Vintage</option></select></div>
 <div><label for="p-condition" style="margin-top:0">状態（正直に）</label><select id="p-condition"><option value="目立つ傷・汚れなし">目立つ傷・汚れなし</option><option value="軽微な使用感あり">軽微な使用感あり</option><option value="汚れ・穴・色あせあり（説明文に明記が必要）">汚れ・穴・色あせあり（明記が必要）</option><option value="">未確認</option></select></div>
 </div>
-<div class="calc-grid" style="margin-top:12px">
+<div class="calc-grid" style="margin-top:16px">
 <div><label for="p-color" style="margin-top:0">色</label><input type="text" id="p-color" placeholder="例：グレー、ブラック、ネイビー"></div>
 <div><label for="p-material" style="margin-top:0">素材感（任意）</label><input type="text" id="p-material" placeholder="例：厚手スウェット、ナイロン"></div>
 <div><label for="p-style" style="margin-top:0">スタイルの印象（任意）</label><input type="text" id="p-style" placeholder="例：ストリート、アメカジ、テック"></div>
 </div>
 
 <label>STEP 3 ― 組み立て結果（そのままコピーして、実測値などを書き加えてください）</label>
-<div class="reply" id="photo-out" style="margin-top:6px"></div>
+<div class="reply" id="photo-out" style="margin-top:8px"></div>
 <button class="copybtn" id="copy-photo" type="button">商品詳細・キーワードをコピー</button>
-<p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">※ 年代やブランドは、選んだ手がかりをもとにした「たたき台」です。根拠が弱いときは年代をタイトルに入れないでください。採寸は必ず実測してから書き換えてください。ここで作った内容を使うかどうかも含め、出品・仕入れの判断はご自身で行ってください。</p>
+<p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">※ 年代やブランドは、選んだ手がかりをもとにした「たたき台」です。根拠が弱いときは年代をタイトルに入れないでください。採寸は必ず実測してから書き換えてください。ここで作った内容を使うかどうかも含め、出品・仕入れの判断はご自身で行ってください。</p>
 </div>
 
-<div class="tool" style="margin-top:14px">
+<div class="tool" style="margin-top:16px">
 <label for="t-title" style="margin-top:0">タイトル（40字以内）― 自由編集欄</label>
 <input type="text" id="t-title" value="90s NIKE Logo Hoodie Gray Vintage">
 <div class="count" id="t-title-count"></div>
@@ -670,19 +677,18 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="count" id="t-desc-count"></div>
 <button class="copybtn" id="copy-desc" type="button">説明文をコピー</button>
 <button class="copybtn light" id="copy-title" type="button">タイトルをコピー</button>
-<p style="font-size:12.5px;color:var(--muted);margin:10px 0 0">※ ○○cm は実測値に置き換えてから出品してください。数値を推測で埋めるのはトラブルの元です。キーワードは実際に関連するものだけに絞ってください。</p>
+<p style="font-size:12.5px;color:var(--muted);margin:8px 0 0">※ ○○cm は実測値に置き換えてから出品してください。数値を推測で埋めるのはトラブルの元です。キーワードは実際に関連するものだけに絞ってください。</p>
 </div>
 
-<div class="grid3" style="margin-top:14px">
+<div class="grid3" style="margin-top:16px">
 <div class="card"><span class="tag g">写真</span><h3>1枚目はスタイリング写真</h3><p>平置きより「着たらどう見えるか」が伝わる写真が先。平置き・タグ・傷のアップは2枚目以降に。写真は最大枚数まで使い、タグ写真は年代の証拠として必ず入れます。</p></div>
 <div class="card"><span class="tag g">採寸</span><h3>採寸は先に書く</h3><p>着丈・身幅・袖丈（パンツはウエスト・股上・股下・裾幅）を最初から書くと質問が減ります。オークション形式では特に、終了間際の質問に答えられない事故を防げます。</p></div>
 <div class="card"><span class="tag g">キーワード</span><h3>優先順位つきで多く</h3><p>①モデル・仕様名 ②ブランド（英語＋カタカナ） ③年代・原産 ④スタイル・状態、の順に優先して入れます。無関係な人気ワードの詰め込みは逆効果です。</p></div>
 </div>
 </section>
 
-<section class="sec" id="replies">
-<span class="num">03 ― COMMENT REPLIES</span><span class="lv lv-b">初心者も使える</span><span class="lv lv-i">中級者メイン</span>
-<h2>メルカリのコメント返信テンプレート集 ― 採寸・値下げ交渉・フォロー割</h2>
+<section class="sec" id="replies"><span class="lv lv-b">初心者も使える</span><span class="lv lv-i">中級者メイン</span>
+<h2>メルカリのコメント返信テンプレート集</h2>
 <p class="sec-lead">メルカリのコメント対応は「速さ」と「丁寧さ」で評価が決まります。よくある4パターンの型を用意しました。数値が入るものは、実測してから書き換えて使ってください（未実測のまま数値を送るのは厳禁）。</p>
 <div class="grid2">
 <div class="card"><span class="tag">採寸質問</span><h3>寸法を聞かれたら</h3>
@@ -713,9 +719,8 @@ gtag('config', 'G-B7TS0MES9X');
 </div>
 </section>
 
-<section class="sec" id="checklist">
-<span class="num">04 ― IN-STORE CHECK</span><span class="lv lv-b">初心者必須</span><span class="lv lv-all">全レベル</span>
-<h2>古着せどり店頭チェックリスト ― 買う前に、その場で確認すること</h2>
+<section class="sec" id="checklist"><span class="lv lv-b">初心者必須</span><span class="lv lv-all">全レベル</span>
+<h2>古着せどり店頭チェックリスト</h2>
 <p class="sec-lead">店舗で1点30秒、この順番で見ます。ひとつでも致命的なものがあれば見送りが正解です。</p>
 <ul class="checklist">
 <li><b>タグで年代を判別する</b><span>タグのデザイン、原産国表記、ケアラベルの表記・素材表示の書き方を合わせて年代を推定。タイトルに入れられる形でメモする。</span></li>
@@ -725,7 +730,7 @@ gtag('config', 'G-B7TS0MES9X');
 <li><b>におい</b><span>タバコ・防虫剤・カビのにおいは自宅ケアで落とせる範囲か。落とせないものはクレームの元。</span></li>
 <li><b>送料サイズの見積もり</b><span>畳んだ状態の厚みと重さを想像し、どの発送方法に入るか決めてから買う。宅配ビニール袋は基本A3サイズで入るか、Tシャツなどの薄手ものならA4サイズで足りるかも、この時点で振り分ける。</span></li>
 </ul>
-<h3 style="margin:24px 0 10px">逆に、買いがちな失敗パターン</h3>
+<h3 style="margin:24px 0 8px">逆に、買いがちな失敗パターン</h3>
 <ul class="checklist ng">
 <li><b>「安いから」でブランド無名・年代不明を買う</b><span>タイトルの武器がなく、相場に沿った価格付けもしにくく在庫化しやすい。</span></li>
 <li><b>高額品（1万円超）を根拠なく仕入れる</b><span>素材・希少性の説明ができない高額品は回転が落ちる。一点物に絞る。</span></li>
@@ -733,13 +738,12 @@ gtag('config', 'G-B7TS0MES9X');
 </ul>
 </section>
 
-<section class="sec" id="shipping">
-<span class="num">05 ― SHIPPING</span><span class="lv lv-b">初心者は基本だけ</span><span class="lv lv-a">上級者は最適化</span>
-<h2>メルカリ発送方法と梱包の選び方 ― ヘビーアウターはゆうパケットポスト</h2>
+<section class="sec" id="shipping"><span class="lv lv-b">初心者は基本だけ</span><span class="lv lv-a">上級者は最適化</span>
+<h2>メルカリ発送方法と梱包の選び方</h2>
 <p class="sec-lead">送料は利益を直接削ります。衣類せどりの軸は、メルカリ便（匿名配送）のサイズに収める梱包です。なかでも<strong>ダウン・厚手コートなどのヘビーアウターは、基本的に「ゆうパケットポスト」で発送する</strong>のがおすすめです。段ボールで送るより送料を抑えやすく、ポスト投函で完結するので発送の手間も減ります。そのために欠かせないのが、アウターを丸ごと入れられる<strong>宅配ビニール袋</strong>です。サイズ選びの基本は<strong>A3サイズ</strong>で、ほとんどの衣類はまずA3で進めます。例外はTシャツなどの薄手ものだけで、そちらは<strong>A4サイズ</strong>で十分です。料金・サイズ条件は改定されることがあるため、出品前にメルカリ公式の最新情報で確認してください。</p>
 <figure style="margin:0 0 16px">
 <img loading="lazy" decoding="async" src="packing.jpg" alt="段ボール、プチプチ、テープなどの梱包資材が並んだ作業風景" width="1024" height="683" style="border-radius:10px;width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:var(--shadow)">
-<figcaption style="font-size:12px;color:var(--muted);margin-top:6px">梱包は「サイズ設計」から。資材を手元に揃えておくことが、発送遅延とサイズオーバーを防ぎます。</figcaption>
+<figcaption style="font-size:12px;color:var(--muted);margin-top:8px">梱包は「サイズ設計」から。資材を手元に揃えておくことが、発送遅延とサイズオーバーを防ぎます。</figcaption>
 </figure>
 
 <div class="card" style="border:2px solid var(--hot);margin-bottom:16px">
@@ -753,15 +757,15 @@ gtag('config', 'G-B7TS0MES9X');
 <li><strong>A4サイズでいいもの：</strong> Tシャツ、ロンT、薄手シャツなど、畳めば小さくなる薄手ものだけは<strong>A4サイズ</strong>で十分。A3を使うと袋が余ってかさばるので、薄手ものはA4に振り分けます</li>
 <li><strong>素材の目安：</strong> どちらのサイズも、厚みのある素材・テープ付きで雨にも強いタイプを選ぶと安心です</li>
 </ul>
-<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:12px">Amazonで「宅配ビニール袋 A3サイズ」を探す<small>PR ― 基本サイズはこちら／価格はリンク先で確認</small></a>
-<p style="margin:10px 0 0;font-size:14px">Tシャツなどの薄手もの用はこちら：<a href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで「宅配ビニール袋 A4サイズ」を探す（PR）</a></p>
-<p style="font-size:12.5px;margin:10px 0 0">※ゆうパケットポストのサイズ・重量・発送条件は、メルカリ／日本郵便の公式情報で最新の内容を確認してから発送してください。</p>
+<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:16px">Amazonで「宅配ビニール袋 A3サイズ」を探す<small>PR ― 基本サイズはこちら／価格はリンク先で確認</small></a>
+<p style="margin:8px 0 0;font-size:14px">Tシャツなどの薄手もの用はこちら：<a href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで「宅配ビニール袋 A4サイズ」を探す（PR）</a></p>
+<p style="font-size:12.5px;margin:8px 0 0">※ゆうパケットポストのサイズ・重量・発送条件は、メルカリ／日本郵便の公式情報で最新の内容を確認してから発送してください。</p>
 </div>
 
 <div class="tool">
 <h3>発送方法アドバイザー</h3>
 <p class="sub">アイテムと厚み・重さの見込みを選ぶと、第一候補を表示します。最終判断は実測と公式条件で。</p>
-<div class="calc-grid" style="margin-top:10px">
+<div class="calc-grid" style="margin-top:8px">
 <div><label for="s-item" style="margin-top:0">アイテム</label><select id="s-item"><option value="thin">Tシャツ・ロンT・シャツ（薄手）</option><option value="mid">スウェット・パーカー・薄手ニット</option><option value="thick">ジャケット・コート（厚手）</option><option value="small">小物・帽子など軽量品</option></select></div>
 <div><label for="s-thick" style="margin-top:0">畳んだ厚みの見込み</label><select id="s-thick"><option value="le3">3cm以内に収まりそう</option><option value="gt3">3cmを超えそう</option></select></div>
 <div><label for="s-when" style="margin-top:0">発送タイミング</label><select id="s-when"><option value="any">いつでもよい</option><option value="night">夜間・早朝に投函したい</option></select></div>
@@ -786,15 +790,14 @@ gtag('config', 'G-B7TS0MES9X');
 <span class="step">宛名はメルカリ便で自動化</span><span class="arr">→</span>
 <span class="step">発送通知は当日中に</span>
 </div>
-<div class="grid2" style="margin-top:14px">
+<div class="grid2" style="margin-top:16px">
 <div class="card"><h3>梱包で評価を落とさないために</h3><ul><li>雨濡れ対策にOPP袋は必須（段ボール直入れは梅雨時に事故る）</li><li>白・淡色アイテムは汚れ移り防止に不織布や薄紙を一枚</li><li>においの強い柔軟剤は避ける。無香料が無難</li><li>発送前に重さを量る。スケール1台でサイズ見積もりの精度が上がる</li></ul></div>
 <div class="card"><h3>送料で損するパターン</h3><ul><li>畳み方が甘く、ネコポスのはずが宅急便サイズに上がる</li><li>ヘビーアウターを段ボール＋宅急便で送り、サイズが上がって送料で赤字化</li><li>A3サイズの宅配ビニール袋を切らして、ゆうパケットポストで送れるはずのアウターを高い方法で送る</li><li>アウターをA4サイズの袋に無理に入れようとして入らず、畳み直しで時間を溶かす（薄手もの以外は最初からA3）</li><li>専用BOXの在庫切れで発送が遅れ、評価に響く</li><li>圧縮せず、パーカーが毎回ワンサイズ上になる</li></ul></div>
 </div>
 </section>
 
-<section class="sec" id="routine">
-<span class="num">06 ― WEEKLY ROUTINE</span><span class="lv lv-i">中級者</span><span class="lv lv-a">上級者</span>
-<h2>1週間の回し方 ― 仕入れから発送まで</h2>
+<section class="sec" id="routine"><span class="lv lv-i">中級者</span><span class="lv lv-a">上級者</span>
+<h2>1週間の回し方</h2>
 <p class="sec-lead">副業として続けるコツは「毎日少しずつ」より「曜日ごとに役割を固定する」こと。学生生活や本業と両立しやすい型です。</p>
 <div class="week">
 <div class="day"><div class="d">MON</div><h4>コメント一掃</h4><p>週末に溜まった採寸・交渉コメントに返信。未回答をゼロにする日。</p></div>
@@ -805,15 +808,14 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="day"><div class="d">SAT</div><h4>仕入れ</h4><p>リサイクルショップ巡り。スコア診断とチェックリストを店頭で使う日。</p></div>
 <div class="day"><div class="d">SUN</div><h4>集計と次週準備</h4><p>売上と利益率を記録。在庫の滞留をチェックし、来週の出品分を選ぶ。</p></div>
 </div>
-<div class="grid2" style="margin-top:14px">
+<div class="grid2" style="margin-top:16px">
 <div class="card"><span class="tag g">オークション運用</span><h3>終了日当日の鉄則</h3><p>オークションは終了数時間前に質問が集中します。採寸質問が来たら、その日のうちに実測して返すこと。終了間際の未回答は、そのまま入札の伸びを止めます。測れない事情がある場合も「実測して追記します」の一報だけは必ず入れます。</p></div>
 <div class="card"><span class="tag g">値下げ判断</span><h3>値下げは「理由つき」で</h3><p>いいねが付くのに売れない＝価格か写真の問題。まず1枚目の写真を疑い、次に同じ条件で売れた相場を確認し直します。付け直すときも金額の下2桁は「80」に止めて、お得感を残すのがコツ。短期間に何度も下げるより、フォロワー記念などの節目にオークション化する方が注目を集められます。</p></div>
 </div>
 </section>
 
 <section class="sec" id="guides">
-<span class="num">GUIDES ― 31 TOPICS</span>
-<h2>メルカリ古着せどり 実践ガイド一覧 ― 梱包・発送・出品・仕入れ・確定申告まで</h2>
+<h2>メルカリ古着せどり 実践ガイド一覧</h2>
 <p class="sec-lead">知りたいテーマを1ページずつ詳しくまとめた実践ガイドです。どのガイドも前提は同じで、おすすめ価格帯は出さず「売れた相場」で判断し、値付けは下2桁を80に止めます。商品判断はご自身で行ってください。</p>
 <h3 class="guide-group">発送・梱包</h3><div class="grid3">
 <div class="card" id="packing-guide"><h3><a href="guide/packing-guide/" style="text-decoration:none">メルカリ梱包方法の詳説</a></h3><p>「メルカリ 梱包 方法」「服 梱包」「ゆうパケットポスト 梱包」で探す人がつまずくのは、発送方法の選び方そのものよりも、実際に手を動かす順番です。</p></div>
@@ -861,12 +863,12 @@ gtag('config', 'G-B7TS0MES9X');
 </section>
 
 <section class="sec" id="goods">
-<span class="num">07 ― TOOLS &amp; GOODS（PR）</span><span class="lv lv-b">初心者は3点セットのみ</span><span class="lv lv-i">中級者〜</span>
-<h2>メルカリ梱包・発送が速くなる便利グッズ ― 宅配ビニール袋は基本A3</h2>
+<span class="num">PR（広告）</span><span class="lv lv-b">初心者は3点セットのみ</span><span class="lv lv-i">中級者〜</span>
+<h2>メルカリ梱包・発送が速くなる便利グッズ</h2>
 <p class="sec-lead">選定基準は「100円の節約より10分の時短」。各ボタンは Amazon の検索結果へのリンク（PR）で、価格はリンク先で確認してください。まずは下の「最初に揃える3点」からで十分です。まず揃えるのは宅配ビニール袋で、基本はA3サイズです。Tシャツなどの薄手もの用に、A4サイズもあわせて用意してください。</p>
 
 <div class="aff-note" style="border:2px solid var(--hot);margin-bottom:16px" role="note">
-<p style="margin:0 0 6px"><strong>最終確認：2026年11月9日</strong></p>
+<p style="margin:0 0 8px"><strong>最終確認：2026年11月9日</strong></p>
 <p style="margin:0"><strong>価格や在庫は変動します。購入前にAmazonの商品ページで最新価格と在庫をご確認ください。売り切れの場合は類似品の検討をお願いします。</strong>なお、どの商品を購入するかは、ご自身の用途や予算に照らして<strong>自己判断</strong>で決めてください。</p>
 </div>
 
@@ -882,9 +884,9 @@ gtag('config', 'G-B7TS0MES9X');
 <a class="btn" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-left:8px">Tシャツ用にA4サイズを探す（PR）</a>
 </div>
 
-<div class="grid2" style="margin-bottom:14px">
-<div class="card"><span class="tag">サイズ選び ― 基本</span><h3>A3サイズ ― まずはこちら</h3><p>ダウン、厚手コート、スウェット、パーカー、ジャケット類まで、衣類のほとんどはA3サイズで進めます。在庫として厚めに持つのはA3の方。迷ったときもA3を選べば、入らなくて畳み直す事故がほぼ起きません。</p><a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:10px">AmazonでA3サイズを探す<small>PR ― 基本サイズ</small></a></div>
-<div class="card"><span class="tag g">サイズ選び ― 薄手もの</span><h3>A4サイズ ― Tシャツはこちら</h3><p>Tシャツ、ロンT、薄手のシャツなど、畳めば小さくなるものだけA4サイズで十分です。A3を使うと袋が余ってかさばり、厚みの判定でも損をします。A4は少量常備で足ります。</p><a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:10px">AmazonでA4サイズを探す<small>PR ― Tシャツ・薄手もの用</small></a></div>
+<div class="grid2" style="margin-bottom:16px">
+<div class="card"><span class="tag">サイズ選び ― 基本</span><h3>A3サイズ ― まずはこちら</h3><p>ダウン、厚手コート、スウェット、パーカー、ジャケット類まで、衣類のほとんどはA3サイズで進めます。在庫として厚めに持つのはA3の方。迷ったときもA3を選べば、入らなくて畳み直す事故がほぼ起きません。</p><a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:8px">AmazonでA3サイズを探す<small>PR ― 基本サイズ</small></a></div>
+<div class="card"><span class="tag g">サイズ選び ― 薄手もの</span><h3>A4サイズ ― Tシャツはこちら</h3><p>Tシャツ、ロンT、薄手のシャツなど、畳めば小さくなるものだけA4サイズで十分です。A3を使うと袋が余ってかさばり、厚みの判定でも損をします。A4は少量常備で足ります。</p><a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:8px">AmazonでA4サイズを探す<small>PR ― Tシャツ・薄手もの用</small></a></div>
 </div>
 
 <div class="grid3">
@@ -896,7 +898,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="card good"><span class="rank">CARE ― 06</span><span class="tag">ケア</span><h3>電動毛玉取り器</h3><p>出品前の5分ケアで「状態が良い」側に寄せられます。ニット・スウェットの毛玉は写真で目立つ代表格。USB充電式だと電池切れで止まりません。</p><div class="scene">使う場面：ニット・スウェットの出品前ケア</div><p class="price-note">価格はリンク先で確認（価格・在庫は変動する場合があります）</p><a class="aff-link" href="https://www.amazon.co.jp/s?k=%E9%9B%BB%E5%8B%95+%E6%AF%9B%E7%8E%89%E5%8F%96%E3%82%8A%E5%99%A8&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで毛玉取りを探す<small>PR</small></a></div>
 </div>
 
-<div class="grid2" style="margin-top:14px">
+<div class="grid2" style="margin-top:16px">
 <div class="card"><span class="tag y">買い方のコツ</span><h3>100均でいいもの／まとめ買いすべきもの</h3><ul>
 <li><strong>100均で十分：</strong>粘着クリーナーの替え、結束バンド、養生テープなど単純な消耗品</li>
 <li><strong>Amazonまとめ買いが有利：</strong>宅配ビニール袋（基本のA3、薄手もの用のA4）・OPP袋・圧縮袋・段ボールなど、単価が下がりやすく、切らすと発送が止まるもの</li>
@@ -908,14 +910,13 @@ gtag('config', 'G-B7TS0MES9X');
 <li>ラベルプリンター ― 出品点数が増えて在庫管理が煩雑になってから</li>
 <li>古着・ヴィンテージ関連の書籍 ― タグ判別と年代知識の底上げに</li>
 </ul>
-<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%8F%A4%E7%9D%80+%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B8+%E6%9C%AC&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:12px">Amazonで古着の本を探す<small>PR</small></a></div>
+<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%8F%A4%E7%9D%80+%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%86%E3%83%BC%E3%82%B8+%E6%9C%AC&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:16px">Amazonで古着の本を探す<small>PR</small></a></div>
 </div>
 
 </section>
 
-<section class="sec" id="faq">
-<span class="num">08 ― TROUBLESHOOTING</span><span class="lv lv-all">全レベル</span><span class="lv lv-a">上級者は予防まで</span>
-<h2>メルカリ古着せどりのよくある質問 ― トラブル対応と手順の疑問</h2>
+<section class="sec" id="faq"><span class="lv lv-all">全レベル</span><span class="lv lv-a">上級者は予防まで</span>
+<h2>メルカリ古着せどりのよくある質問</h2>
 <details class="faq"><summary>ゆうパケットポストの袋は、A3とA4のどちらを選べばいいですか？</summary><div class="a">基本はA3サイズです。ダウンや厚手コート、スウェット、パーカー、ジャケット類はA3サイズの宅配ビニール袋に入れて空気を抜き、厚みを圧縮して送ります。袋が大きい場合は余りを折り返して使います。Tシャツ、ロンT、薄手シャツなど畳めば小さくなる薄手ものだけは、A4サイズで十分です。迷ったらA3を選んでください。</div></details>
 <details class="faq"><summary>メルカリの出品タイトルは40文字以内でどう付ければいいですか？</summary><div class="a">型は「年代＋ブランド＋アイテム名」を先頭に置くことです（例：90s NIKE Logo Hoodie）。そこへ写真で見える特徴――ビッグロゴや刺繍などのデザイン要素、フェード感などの質感、Y2Kやアーカイブといった雰囲気――を足すと、型だけのタイトルより目に留まります。このページのタイトルビルダーで、40字チェック付きの候補を複数パターン作れます。写真に写っていない特徴を盛るのは避けてください。</div></details>
 <details class="faq"><summary>価格の下2桁を80円にする値付けは、なぜ売れやすいのですか？</summary><div class="a">2,980円、3,980円、4,580円のように下2桁を「80」に止めると、3,000円や5,000円のキリのいい金額よりお得感が演出できるためです。ただし価格帯そのものにおすすめはありません。同ブランド・同年代・同アイテムで実際に売れた価格（相場）を複数確認し、その範囲の中で末尾を80に止めて付けるのが基本です。</div></details>

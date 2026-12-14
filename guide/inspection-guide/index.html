@@ -46,13 +46,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--accent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 72px}
 h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
-h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:8px}
 h3{font-size:19px}
 .sec{margin-top:64px;scroll-margin-top:76px}
-.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
-.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 24px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
 .num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
 strong{color:var(--ink)}
 .card p,.card li{color:var(--muted)}
@@ -61,62 +61,62 @@ strong{color:var(--ink)}
 .prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
 .prbar b{color:var(--gold)}
 .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .topnav-in::-webkit-scrollbar{display:none}
-.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
-.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:8px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
 
 /* Hero */
-.hero{padding:38px 0 0}
-.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+.hero{padding:40px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:32px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,6vw,54px)}
 .hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
-.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 8px}
 .hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
 .hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
-.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:8px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 16px;font-size:13.5px;font-weight:700}
 .chip b{color:var(--hot)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:16px 24px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--accent);color:var(--accent-ink)}
 .btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
 .btn-ghost{background:transparent;color:var(--accent)}
 
 /* facts */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
-.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 16px;box-shadow:var(--shadow)}
 .fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
-.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.fact p{margin:8px 0 0;font-size:13px;color:var(--muted)}
 
 /* purpose routes */
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
 .route:hover{border-top-color:var(--hot)}
 .route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
-.route h3{margin:8px 0 6px}
+.route h3{margin:8px 0 8px}
 .route p{margin:0;font-size:14px;color:var(--muted)}
-.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+.route.go{margin-top:16px;font-weight:900;color:var(--accent);font-size:14px}
 
 /* level routes */
-.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 8px;vertical-align:2px;margin-left:8px;white-space:nowrap}
 .lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
 .lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
 .lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.level-grid{grid-template-columns:1fr}}
 .level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
-.level-head{padding:20px 20px 14px}
+.level-head{padding:24px 24px 16px}
 .level-card.beg .level-head{background:var(--accent-soft)}
 .level-card.int .level-head{background:var(--gold-soft)}
 .level-card.adv .level-head{background:var(--hot-soft)}
@@ -124,12 +124,12 @@ strong{color:var(--ink)}
 .level-card.beg .level-kicker{color:var(--accent)}
 .level-card.int .level-kicker{color:var(--gold)}
 .level-card.adv .level-kicker{color:var(--hot)}
-.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head h3{font-size:22px;margin:8px 0 8px}
 .level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
-.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-body{padding:16px 24px 24px;display:flex;flex-direction:column;flex:1}
 .level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
-.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li{counter-increment:rs;position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
 .route-steps li:last-child{border-bottom:none}
 .route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
 .level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
@@ -138,39 +138,39 @@ strong{color:var(--ink)}
 .route-steps a{font-weight:700;text-decoration:none}
 .route-steps a:hover{text-decoration:underline}
 .route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:8px 8px}
 .tool-tags a:hover{background:var(--line)}
-.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:16px 16px;font-size:13px;line-height:1.6}
 .level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
-.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:16px 16px;margin-top:16px}
 .level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
 .level-card.int .level-start{background:var(--gold);color:#fff}
 .level-card.adv .level-start{background:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
-.level-check{margin-top:14px}
-.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-check{margin-top:16px}
+.level-result{margin-top:16px;border-radius:8px;padding:16px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
 .level-result.show{display:block}
 
 /* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card h3{margin-bottom:8px}
 .card p,.card li{font-size:14.5px}
-.card ul{margin:8px 0 0;padding-left:20px}
-.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card ul{margin:8px 0 0;padding-left:24px}
+.card .rel{margin:16px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
 .card .rel a{font-weight:700;text-decoration:none}
 .card .rel a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .tag.g{background:var(--accent-soft);color:var(--accent)}
 .tag.y{background:var(--gold-soft);color:var(--gold)}
 .tag.n{background:var(--surface2);color:var(--muted)}
 
 /* tables */
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
 tr:last-child td{border-bottom:none}
 td.m-name{font-weight:900}
@@ -186,60 +186,60 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 }
 
 /* checklist */
-.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
 .checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .checklist li b{display:block}
 .checklist li span{color:var(--muted);font-size:13.5px}
 .checklist.ng li::before{content:"✕";background:var(--hot)}
 
 /* tools */
-.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool{background:var(--surface);border-radius:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
 .tool h3{margin-bottom:4px}
-.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
-.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
-.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 8px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 .tool textarea{min-height:150px;resize:vertical}
 .count{font-size:13px;color:var(--muted);margin-top:4px}
 .count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
-.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn{margin-top:8px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .copybtn.done{background:var(--accent);color:var(--accent-ink)}
 .copybtn.light{background:var(--surface2);color:var(--ink)}
 .calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
-.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
 .result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
 .result-box.warn{background:var(--hot-soft)}
 .score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
 .score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 16px;margin-top:8px}
 .cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
 .cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
 .cand .ccount{font-size:12.5px;color:var(--muted)}
 .cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
 .cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.cand .copybtn{margin-top:0;padding:8px 16px;font-size:13px}
 .tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
-.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
 
 /* flow */
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
-.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:700}
 .flow.arr{color:var(--muted)}
 
 /* goods */
-.good{display:flex;flex-direction:column;gap:7px}
+.good{display:flex;flex-direction:column;gap:8px}
 .good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
-.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 8px;color:var(--ink)}
 .good.price-note{font-size:12.5px;color:var(--muted)}
-.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:16px 16px;font-size:14.5px;text-align:center}
 .aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
 @media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
-.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta{display:block;margin-top:16px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:16px 24px 16px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
 .adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
 .adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
@@ -247,48 +247,48 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 .adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
 @media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
 @media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
-.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
-.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
-code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:16px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 8px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:16px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:8px;font-family:var(--mono)}
 .starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
 .starter h3{color:var(--bg)}
 .starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
 .starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
-.starter ol{margin:10px 0;padding-left:22px}
+.starter ol{margin:8px 0;padding-left:24px}
 
 /* steps / timeline */
-.steps{display:grid;gap:12px;counter-reset:st}
-.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.steps{display:grid;gap:16px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 64px;position:relative;box-shadow:var(--shadow)}
 .step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
 .step-card h3{margin-bottom:4px}
 .step-card p{margin:0;font-size:14.5px;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
 @media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.week{grid-template-columns:1fr}}
-.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day{background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
 .day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
-.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day h4{margin:8px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
 .day p{margin:0;font-size:12.5px;color:var(--muted)}
 
 /* FAQ */
-details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
-details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 16px;font-size:15.5px;list-style:none}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
 details.faq[open] summary::after{content:"−"}
-details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+details.faq.a{padding:0 16px 16px;font-size:14.5px;color:var(--muted)}
 
 /* reply templates */
-.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.reply{background:var(--surface2);border-radius:8px;padding:16px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
 
 /* bottom CTA */
-.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
-.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
-@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:8px 16px;display:none;gap:8px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:8px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:56px}}
 @media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
-.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:24px}
 .advice h3{margin-bottom:8px}
 .advice p,.advice li{font-size:14.5px}
 </style>
@@ -297,12 +297,24 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <link rel="sitemap" type="application/xml" href="https://sedori-lab.github.io/sedorinouhau/sitemap.xml">
 <style>
 .topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
-.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb{font-size:13px;color:var(--muted);margin:24px 0 0}
 .breadcrumb a{color:inherit}
-.guide-group{margin:26px 0 8px;font-size:15px}
-.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
-.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-group{margin:24px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:32px 0 8px}
+.guide-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
 .guide-pager .hub{font-weight:700}
+
+/* AIっぽさ対策: 色は1色+濃淡、影なしの控えめなカード */
+:root{--hot:#0b6b57;--hot-soft:#e2efe9;--gold:#5c6862;--gold-soft:#eceee6;--shadow:none}
+@media (prefers-color-scheme: dark){:root{--hot:#3ec7a5;--hot-soft:#1d2f2a;--gold:#a7b3ac;--gold-soft:#262e2a;--shadow:none}}
+.card,.fact,.route,.checklist li,.step-card,.day,details.faq,table,.hero-photo{border:1px solid var(--line)}
+.fact{border-radius:var(--radius)}
+.adv-cta,.adv-cta:active{box-shadow:none;border-radius:8px}
+.prbar b{color:inherit}
+.topnav a.cta,.btn-hot,.aff-link,.bottom-cta a{color:var(--accent-ink)}
+.num::after{display:none}
+.sec>.lv:first-child,.num+.lv{margin-left:0}
+.sec>.lv:first-child{margin-left:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"古着仕入れ時の検品ガイド","description":"「古着 検品 方法」「せどり 検品 チェック」で探す人が仕入れで失敗する典型は、家に帰ってから傷や汚れに気づくことです。古着の仕入れは、店頭で手に取ったその場が唯一の確認チャンス。","inLanguage":"ja","image":"https://sedori-lab.github.io/sedorinouhau/hero.jpg","datePublished":"2026-11-09","dateModified":"2026-12-14","author":{"@type":"Organization","name":"せどりノウハウ","url":"https://sedori-lab.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://sedori-lab.github.io/sedorinouhau/favicon.jpg"}},"mainEntityOfPage":"https://sedori-lab.github.io/sedorinouhau/guide/inspection-guide/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"せどりノウハウ","item":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"ListItem","position":2,"name":"実践ガイド一覧","item":"https://sedori-lab.github.io/sedorinouhau/#guides"},{"@type":"ListItem","position":3,"name":"古着仕入れ時の検品ガイド","item":"https://sedori-lab.github.io/sedorinouhau/guide/inspection-guide/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -368,13 +380,12 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="wrap">
 <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">せどりノウハウ</a> › <a href="../../#guides">実践ガイド一覧</a> › 仕入れ・目利き › 古着仕入れ時の検品ガイド</nav>
 <main>
-<section class="sec" style="margin-top:26px" id="inspection-guide">
-<span class="num">GUIDE ― INSPECTION GUIDE</span><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
-<h1>古着仕入れ時の検品ガイド ― 店頭で済ませる「古着 検品 方法」の基本</h1>
+<section class="sec" style="margin-top:24px" id="inspection-guide"><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
+<h1>古着仕入れ時の検品ガイド</h1>
 <p class="sec-lead">「古着 検品 方法」「せどり 検品 チェック」で探す人が仕入れで失敗する典型は、<strong>家に帰ってから傷や汚れに気づくこと</strong>です。古着の仕入れは、店頭で手に取ったその場が唯一の確認チャンス。あとから気づいたダメージは、値下げ交渉も返品も難しいのが実情です。この記事では「古着 仕入れ 傷 確認」の順番と、「メルカリ 検品 ポイント」として出品後のクレームを防ぐ記録の残し方までを、店頭でそのまま使える順番で解説します。年代やブランドの裏取りは<a href="../tag-era-guide/">タグ判読の年代別ガイド</a>、洗えるかどうかの判断は<a href="../care-guide/">古着の洗濯・お手入れガイド</a>とあわせて確認してください。なお、ここで紹介するチェックはあくまで目安であり、<strong>仕入れるかどうかの商品判断は自己判断</strong>で行ってください。</p>
 
-<h3 style="margin:0 0 10px">① 検品の基本姿勢 ― 買う前に、その場で確認を済ませる</h3>
-<p class="sec-lead" style="margin-bottom:12px">せどり 検品 チェックの原則はシンプルで、<strong>「買う前に、その場で、最後まで見る」</strong>こと。レジに持っていく前に確認を済ませるかどうかで、仕入れの失敗率は大きく変わります。</p>
+<h3 style="margin:0 0 8px">① 検品の基本姿勢 ― 買う前に、その場で確認を済ませる</h3>
+<p class="sec-lead" style="margin-bottom:16px">せどり 検品 チェックの原則はシンプルで、<strong>「買う前に、その場で、最後まで見る」</strong>こと。レジに持っていく前に確認を済ませるかどうかで、仕入れの失敗率は大きく変わります。</p>
 <div class="grid2">
 <div class="card"><span class="tag">原則</span><h3>後で気づいた傷・汚れは、取り返しが難しい</h3><ul>
 <li><strong>店頭で確認を済ませる：</strong>シミ・穴・色あせ・におい・付属品の動作まで、買う前にその場で一通り確認します。「帰ってからゆっくり見よう」は検品の先送りで、見落としの温床です</li>
@@ -388,8 +399,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">② シミ・汚れのチェック ― 広げて、光にかざして、裏地まで見る</h3>
-<p class="sec-lead" style="margin-bottom:12px">古着 仕入れ 傷 確認で最初に見るべきはシミ・汚れです。畳まれた状態やハンガーに掛かった状態では見えない汚れが多く、<strong>広げて光にかざす</strong>のが基本動作になります。</p>
+<h3 style="margin:24px 0 8px">② シミ・汚れのチェック ― 広げて、光にかざして、裏地まで見る</h3>
+<p class="sec-lead" style="margin-bottom:16px">古着 仕入れ 傷 確認で最初に見るべきはシミ・汚れです。畳まれた状態やハンガーに掛かった状態では見えない汚れが多く、<strong>広げて光にかざす</strong>のが基本動作になります。</p>
 <div class="grid2">
 <div class="card"><span class="tag g">重点部位</span><h3>汚れが残りやすい5カ所を順番に</h3><ul>
 <li><strong>脇：</strong>汗ジミや黄ばみが出やすい場所。袖を上げて脇の下まで広げて確認します</li>
@@ -405,8 +416,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">③ 穴・ほつれ・破れのチェック ― 縫い目と「角」を狙って見る</h3>
-<p class="sec-lead" style="margin-bottom:12px">穴やほつれは、平らな面より<strong>縫い目・付け根・角</strong>に集中します。メルカリ 検品 ポイントとして、購入後に「小さな穴がありました」と言われやすい場所でもあるので、店頭で先回りして確認します。</p>
+<h3 style="margin:24px 0 8px">③ 穴・ほつれ・破れのチェック ― 縫い目と「角」を狙って見る</h3>
+<p class="sec-lead" style="margin-bottom:16px">穴やほつれは、平らな面より<strong>縫い目・付け根・角</strong>に集中します。メルカリ 検品 ポイントとして、購入後に「小さな穴がありました」と言われやすい場所でもあるので、店頭で先回りして確認します。</p>
 <div class="grid2">
 <div class="card"><span class="tag">縫い目</span><h3>縫い目・ボタン付け根を軽く引いて確認</h3><ul>
 <li><strong>縫い目全般：</strong>脇・肩・股下・袖付けの縫い目を、軽く引っ張ってほつれや糸切れがないか見ます。強く引く必要はなく、隙間が開くかどうかが目安です</li>
@@ -420,16 +431,16 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">④ ファスナー・ボタン・スナップなど付属品の動作確認</h3>
-<p class="sec-lead" style="margin-bottom:12px">付属品の不具合は、見た目がきれいな服ほど見落とします。せどり 検品 チェックでは、<strong>「動くものは全部動かす」</strong>が鉄則です。不具合は仕入れ判断だけでなく、値付けや説明文の材料にもなります。</p>
+<h3 style="margin:24px 0 8px">④ ファスナー・ボタン・スナップなど付属品の動作確認</h3>
+<p class="sec-lead" style="margin-bottom:16px">付属品の不具合は、見た目がきれいな服ほど見落とします。せどり 検品 チェックでは、<strong>「動くものは全部動かす」</strong>が鉄則です。不具合は仕入れ判断だけでなく、値付けや説明文の材料にもなります。</p>
 <div class="grid3">
 <div class="card"><span class="tag">ファスナー</span><h3>ファスナーは端から端まで開閉する</h3><p>途中で引っかかる、噛み合わせがずれる、一部だけ開かない——ファスナーの不具合は実際に動かさないと分かりません。ジャケット・パンツ・バッグ類は、必ず全開・全閉を1回試します。引手（スライダー）の欠けや欠損もあわせて確認します。</p></div>
 <div class="card"><span class="tag">ボタン</span><h3>ボタンの欠け・ゆるみ・欠品を見る</h3><p>ボタンそのものの欠け・割れ、前立てやカフスのボタンの欠品、糸のゆるみを1つずつ確認します。ゆるいだけなら補強できますが、特殊なデザインのボタンは代替が効かないため、欠品は仕入れ判断に直結します。</p></div>
 <div class="card"><span class="tag">その他</span><h3>スナップ・予備ボタン・ベルト類</h3><p>スナップボタンはパチッと留まるか、ホックは曲がっていないか。内側の袋やタグ横に<strong>予備ボタン</strong>が残っているかも確認します。予備ボタン付きは説明文で伝えられるプラス材料です。ベルト・紐・取り外しライナーなど付属品の有無もこのタイミングでそろえて見ます。</p></div>
 </div>
 
-<h3 style="margin:26px 0 10px">⑤ 色あせ・日焼け・変色の見分け方 ― 「左右・表裏・折り目」で比べる</h3>
-<p class="sec-lead" style="margin-bottom:12px">色あせは1カ所だけ見ても分かりません。<strong>基準になる色と比べる</strong>ことで初めて見えてきます。古着 検品 方法の中でも、慣れるまで一番見落としやすい項目です。</p>
+<h3 style="margin:24px 0 8px">⑤ 色あせ・日焼け・変色の見分け方 ― 「左右・表裏・折り目」で比べる</h3>
+<p class="sec-lead" style="margin-bottom:16px">色あせは1カ所だけ見ても分かりません。<strong>基準になる色と比べる</strong>ことで初めて見えてきます。古着 検品 方法の中でも、慣れるまで一番見落としやすい項目です。</p>
 <div class="grid2">
 <div class="card"><span class="tag y">比べ方</span><h3>左右・表裏の色の違いを比べる</h3><ul>
 <li><strong>左右で比べる：</strong>左右の袖、左右の身頃を並べて見ます。片側だけ日焼けしている服は、片面を展示や保管で光に当て続けた跡です</li>
@@ -443,8 +454,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">⑥ においの確認 ― カビ臭・タバコ臭・香水の残り香</h3>
-<p class="sec-lead" style="margin-bottom:12px">においは写真にもサイズ表記にも出てこない、<strong>鼻でしか確認できない項目</strong>です。メルカリではにおいを理由にした低評価やクレームが起きやすいため、検品の最後に必ず嗅いで確認します。</p>
+<h3 style="margin:24px 0 8px">⑥ においの確認 ― カビ臭・タバコ臭・香水の残り香</h3>
+<p class="sec-lead" style="margin-bottom:16px">においは写真にもサイズ表記にも出てこない、<strong>鼻でしか確認できない項目</strong>です。メルカリではにおいを理由にした低評価やクレームが起きやすいため、検品の最後に必ず嗅いで確認します。</p>
 <div class="grid2">
 <div class="card"><span class="tag">種類</span><h3>においの種類で「取れるか」を分ける</h3><ul>
 <li><strong>カビ臭・保管臭：</strong>湿った場所での長期保管で付くにおい。洗濯と風干しでかなり改善しますが、強いものは残ります</li>
@@ -459,8 +470,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">⑦ その場で使える検品チェックリストと、傷・汚れの記録方法</h3>
-<p class="sec-lead" style="margin-bottom:12px">最後に、①〜⑥を店頭でそのまま使える<strong>せどり 検品 チェックリスト</strong>にまとめます。レジに進む前に、この順番で1周する習慣にしてください。</p>
+<h3 style="margin:24px 0 8px">⑦ その場で使える検品チェックリストと、傷・汚れの記録方法</h3>
+<p class="sec-lead" style="margin-bottom:16px">最後に、①〜⑥を店頭でそのまま使える<strong>せどり 検品 チェックリスト</strong>にまとめます。レジに進む前に、この順番で1周する習慣にしてください。</p>
 <ul class="checklist">
 <li><b>シミ・汚れを見たか</b><span>脇・襟・袖口・裾・ポケット周りを広げて光にかざし、裏地側まで確認したか</span></li>
 <li><b>穴・ほつれ・破れを見たか</b><span>縫い目・ボタン付け根・ポケットの角・裾の擦れを、軽く引く・透かすで確認したか</span></li>
@@ -476,11 +487,11 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card"><h3>メモは「場所＋程度＋対処」で残す</h3><p>写真とあわせて、「脇に黄ばみ・洗濯で対応」「裾にほつれ・説明文に明記」のように、場所・程度・対処（洗う／補修する／そのまま明記する）を短くメモしておくと、帰宅後の洗濯・撮影・出品の流れが迷いません。洗濯・ケアに回すものは<a href="../care-guide/">古着の洗濯・お手入れガイド</a>の手順で進めます。</p></div>
 </div>
 
-<div style="background:var(--accent-soft);border-radius:8px;padding:16px 18px;margin-top:16px;font-size:14.5px">
+<div style="background:var(--accent-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14.5px">
 <strong>この記事の前提です。</strong>ここで紹介した検品項目は一般的な目安であり、すべてのダメージを店頭で見つけられるわけではありません。<strong>仕入れるかどうかの商品判断は、あくまで自己判断</strong>で行ってください。このサイトでは価格帯のおすすめは出しておらず、値付けは同ブランド・同年代の「売れた相場」を自分で調べて判断するのが前提です（金額を付けるときは、2,980円・4,580円のように下2桁を「80」に止めるとお得感が出ます）。検品を終えたヘビーアウターなどかさばる品の発送は、<strong>ゆうパケットポスト</strong>が基本の推奨で、宅配ビニール袋は<strong>A3サイズが基本、Tシャツなど薄手ものだけA4サイズ</strong>です。畳み方と厚さの収め方は<a href="../packing-guide/">梱包手順の詳説</a>へ。宅配ビニール袋は <a href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで宅配ビニール袋 A3サイズを探す（PR）</a> からも確認できます。
 </div>
 
-<p style="font-size:14px;color:var(--muted);margin:14px 0 0">関連ページ：タグで年代の裏を取るなら<a href="../tag-era-guide/">タグ判読の年代別ガイド</a>、ダメージの撮り方は<a href="../photo-guide/">写真の撮り方ガイド</a>、状態の書き方は<a href="../description-guide/">説明文の書き方ガイド</a>、検品後の洗濯・ケアは<a href="../care-guide/">古着の洗濯・お手入れガイド</a>、売れた後の梱包は<a href="../packing-guide/">梱包手順の詳説</a>へどうぞ。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">関連ページ：タグで年代の裏を取るなら<a href="../tag-era-guide/">タグ判読の年代別ガイド</a>、ダメージの撮り方は<a href="../photo-guide/">写真の撮り方ガイド</a>、状態の書き方は<a href="../description-guide/">説明文の書き方ガイド</a>、検品後の洗濯・ケアは<a href="../care-guide/">古着の洗濯・お手入れガイド</a>、売れた後の梱包は<a href="../packing-guide/">梱包手順の詳説</a>へどうぞ。</p>
 </section>
 </main>
 <nav class="guide-pager" aria-label="ガイド間の移動"><a href="../follower-guide/">← フォロワー・リピーター獲得ガイド</a><a class="hub" href="../../#guides">ガイド一覧へ</a><a href="../sourcing-route-guide/">古着仕入れの回り方ガイド →</a></nav>

@@ -46,13 +46,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--accent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 72px}
 h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
-h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:8px}
 h3{font-size:19px}
 .sec{margin-top:64px;scroll-margin-top:76px}
-.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
-.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 24px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
 .num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
 strong{color:var(--ink)}
 .card p,.card li{color:var(--muted)}
@@ -61,62 +61,62 @@ strong{color:var(--ink)}
 .prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
 .prbar b{color:var(--gold)}
 .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .topnav-in::-webkit-scrollbar{display:none}
-.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
-.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:8px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
 
 /* Hero */
-.hero{padding:38px 0 0}
-.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+.hero{padding:40px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:32px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,6vw,54px)}
 .hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
-.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 8px}
 .hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
 .hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
-.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:8px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 16px;font-size:13.5px;font-weight:700}
 .chip b{color:var(--hot)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:16px 24px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--accent);color:var(--accent-ink)}
 .btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
 .btn-ghost{background:transparent;color:var(--accent)}
 
 /* facts */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
-.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 16px;box-shadow:var(--shadow)}
 .fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
-.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.fact p{margin:8px 0 0;font-size:13px;color:var(--muted)}
 
 /* purpose routes */
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
 .route:hover{border-top-color:var(--hot)}
 .route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
-.route h3{margin:8px 0 6px}
+.route h3{margin:8px 0 8px}
 .route p{margin:0;font-size:14px;color:var(--muted)}
-.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+.route.go{margin-top:16px;font-weight:900;color:var(--accent);font-size:14px}
 
 /* level routes */
-.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 8px;vertical-align:2px;margin-left:8px;white-space:nowrap}
 .lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
 .lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
 .lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.level-grid{grid-template-columns:1fr}}
 .level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
-.level-head{padding:20px 20px 14px}
+.level-head{padding:24px 24px 16px}
 .level-card.beg .level-head{background:var(--accent-soft)}
 .level-card.int .level-head{background:var(--gold-soft)}
 .level-card.adv .level-head{background:var(--hot-soft)}
@@ -124,12 +124,12 @@ strong{color:var(--ink)}
 .level-card.beg .level-kicker{color:var(--accent)}
 .level-card.int .level-kicker{color:var(--gold)}
 .level-card.adv .level-kicker{color:var(--hot)}
-.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head h3{font-size:22px;margin:8px 0 8px}
 .level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
-.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-body{padding:16px 24px 24px;display:flex;flex-direction:column;flex:1}
 .level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
-.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li{counter-increment:rs;position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
 .route-steps li:last-child{border-bottom:none}
 .route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
 .level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
@@ -138,39 +138,39 @@ strong{color:var(--ink)}
 .route-steps a{font-weight:700;text-decoration:none}
 .route-steps a:hover{text-decoration:underline}
 .route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:8px 8px}
 .tool-tags a:hover{background:var(--line)}
-.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:16px 16px;font-size:13px;line-height:1.6}
 .level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
-.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:16px 16px;margin-top:16px}
 .level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
 .level-card.int .level-start{background:var(--gold);color:#fff}
 .level-card.adv .level-start{background:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
-.level-check{margin-top:14px}
-.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-check{margin-top:16px}
+.level-result{margin-top:16px;border-radius:8px;padding:16px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
 .level-result.show{display:block}
 
 /* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card h3{margin-bottom:8px}
 .card p,.card li{font-size:14.5px}
-.card ul{margin:8px 0 0;padding-left:20px}
-.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card ul{margin:8px 0 0;padding-left:24px}
+.card .rel{margin:16px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
 .card .rel a{font-weight:700;text-decoration:none}
 .card .rel a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .tag.g{background:var(--accent-soft);color:var(--accent)}
 .tag.y{background:var(--gold-soft);color:var(--gold)}
 .tag.n{background:var(--surface2);color:var(--muted)}
 
 /* tables */
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
 tr:last-child td{border-bottom:none}
 td.m-name{font-weight:900}
@@ -186,60 +186,60 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 }
 
 /* checklist */
-.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
 .checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .checklist li b{display:block}
 .checklist li span{color:var(--muted);font-size:13.5px}
 .checklist.ng li::before{content:"✕";background:var(--hot)}
 
 /* tools */
-.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool{background:var(--surface);border-radius:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
 .tool h3{margin-bottom:4px}
-.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
-.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
-.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 8px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 .tool textarea{min-height:150px;resize:vertical}
 .count{font-size:13px;color:var(--muted);margin-top:4px}
 .count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
-.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn{margin-top:8px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .copybtn.done{background:var(--accent);color:var(--accent-ink)}
 .copybtn.light{background:var(--surface2);color:var(--ink)}
 .calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
-.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
 .result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
 .result-box.warn{background:var(--hot-soft)}
 .score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
 .score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 16px;margin-top:8px}
 .cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
 .cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
 .cand .ccount{font-size:12.5px;color:var(--muted)}
 .cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
 .cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.cand .copybtn{margin-top:0;padding:8px 16px;font-size:13px}
 .tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
-.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
 
 /* flow */
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
-.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:700}
 .flow.arr{color:var(--muted)}
 
 /* goods */
-.good{display:flex;flex-direction:column;gap:7px}
+.good{display:flex;flex-direction:column;gap:8px}
 .good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
-.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 8px;color:var(--ink)}
 .good.price-note{font-size:12.5px;color:var(--muted)}
-.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:16px 16px;font-size:14.5px;text-align:center}
 .aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
 @media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
-.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta{display:block;margin-top:16px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:16px 24px 16px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
 .adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
 .adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
@@ -247,48 +247,48 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 .adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
 @media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
 @media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
-.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
-.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
-code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:16px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 8px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:16px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:8px;font-family:var(--mono)}
 .starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
 .starter h3{color:var(--bg)}
 .starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
 .starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
-.starter ol{margin:10px 0;padding-left:22px}
+.starter ol{margin:8px 0;padding-left:24px}
 
 /* steps / timeline */
-.steps{display:grid;gap:12px;counter-reset:st}
-.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.steps{display:grid;gap:16px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 64px;position:relative;box-shadow:var(--shadow)}
 .step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
 .step-card h3{margin-bottom:4px}
 .step-card p{margin:0;font-size:14.5px;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
 @media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.week{grid-template-columns:1fr}}
-.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day{background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
 .day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
-.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day h4{margin:8px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
 .day p{margin:0;font-size:12.5px;color:var(--muted)}
 
 /* FAQ */
-details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
-details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 16px;font-size:15.5px;list-style:none}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
 details.faq[open] summary::after{content:"−"}
-details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+details.faq.a{padding:0 16px 16px;font-size:14.5px;color:var(--muted)}
 
 /* reply templates */
-.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.reply{background:var(--surface2);border-radius:8px;padding:16px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
 
 /* bottom CTA */
-.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
-.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
-@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:8px 16px;display:none;gap:8px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:8px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:56px}}
 @media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
-.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:24px}
 .advice h3{margin-bottom:8px}
 .advice p,.advice li{font-size:14.5px}
 </style>
@@ -297,12 +297,24 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <link rel="sitemap" type="application/xml" href="https://sedori-lab.github.io/sedorinouhau/sitemap.xml">
 <style>
 .topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
-.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb{font-size:13px;color:var(--muted);margin:24px 0 0}
 .breadcrumb a{color:inherit}
-.guide-group{margin:26px 0 8px;font-size:15px}
-.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
-.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-group{margin:24px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:32px 0 8px}
+.guide-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
 .guide-pager .hub{font-weight:700}
+
+/* AIっぽさ対策: 色は1色+濃淡、影なしの控えめなカード */
+:root{--hot:#0b6b57;--hot-soft:#e2efe9;--gold:#5c6862;--gold-soft:#eceee6;--shadow:none}
+@media (prefers-color-scheme: dark){:root{--hot:#3ec7a5;--hot-soft:#1d2f2a;--gold:#a7b3ac;--gold-soft:#262e2a;--shadow:none}}
+.card,.fact,.route,.checklist li,.step-card,.day,details.faq,table,.hero-photo{border:1px solid var(--line)}
+.fact{border-radius:var(--radius)}
+.adv-cta,.adv-cta:active{box-shadow:none;border-radius:8px}
+.prbar b{color:inherit}
+.topnav a.cta,.btn-hot,.aff-link,.bottom-cta a{color:var(--accent-ink)}
+.num::after{display:none}
+.sec>.lv:first-child,.num+.lv{margin-left:0}
+.sec>.lv:first-child{margin-left:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"出品のタイミングガイド","description":"「メルカリ 出品 時間」「メルカリ 売れる 時間帯」で探す人が知りたいのは、何時・何曜日に出せば必ず売れるかという答えではありません。","inLanguage":"ja","image":"https://sedori-lab.github.io/sedorinouhau/hero.jpg","datePublished":"2026-11-09","dateModified":"2026-12-14","author":{"@type":"Organization","name":"せどりノウハウ","url":"https://sedori-lab.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://sedori-lab.github.io/sedorinouhau/favicon.jpg"}},"mainEntityOfPage":"https://sedori-lab.github.io/sedorinouhau/guide/listing-timing-guide/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"せどりノウハウ","item":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"ListItem","position":2,"name":"実践ガイド一覧","item":"https://sedori-lab.github.io/sedorinouhau/#guides"},{"@type":"ListItem","position":3,"name":"出品のタイミングガイド","item":"https://sedori-lab.github.io/sedorinouhau/guide/listing-timing-guide/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -368,40 +380,39 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="wrap">
 <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">せどりノウハウ</a> › <a href="../../#guides">実践ガイド一覧</a> › 出品・値付け・販売 › 出品のタイミングガイド</nav>
 <main>
-<section class="sec" style="margin-top:26px" id="listing-timing-guide">
-<span class="num">TIMING ― WHEN TO LIST</span><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
-<h1>出品のタイミングガイド ― メルカリ 出品 タイミングとメルカリ 売れる 時間帯の目安</h1>
+<section class="sec" style="margin-top:24px" id="listing-timing-guide"><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
+<h1>出品のタイミングガイド</h1>
 <p class="sec-lead">「メルカリ 出品 時間」「メルカリ 売れる 時間帯」で探す人が知りたいのは、何時・何曜日に出せば必ず売れるかという答えではありません。実際には、<strong>買い手がアプリを開きやすい生活リズムに合わせて出すことで、最初の閲覧やいいねが付きやすくなる傾向</strong>がある、という目安の話です。この記事では、①タイミングが売れ行きに影響する理由、②売れやすい時間帯の目安、③曜日ごとの傾向、④シーズン・イベント前のタイミング、⑤再出品との組み合わせ、⑥出品直後の対応、⑦見直しチェックリスト、の順に解説します。いずれも断定ではなく目安・傾向として読み、<strong>出品する商品や価格を含め、商品の判断は自己判断</strong>で行ってください。価格帯のおすすめは出しません。</p>
 
-<div class="flow" aria-label="出品タイミングを整える基本の流れ" style="margin:0 0 18px">
+<div class="flow" aria-label="出品タイミングを整える基本の流れ" style="margin:0 0 16px">
 <span class="step">時間帯の目安を決める</span><span class="arr">→</span>
 <span class="step">曜日とシーズンを合わせる</span><span class="arr">→</span>
 <span class="step">出品直後に対応する</span><span class="arr">→</span>
 <span class="step">反応を見て見直す</span>
 </div>
 
-<h3 style="margin:0 0 10px">① 出品のタイミングが売れ行きに影響する理由 ― 新着の流れと、見られやすい時間帯の考え方</h3>
-<p class="sec-lead" style="margin-bottom:12px">メルカリ 出品 タイミングが注目される理由は大きく2つあります。1つは<strong>出品した直後は新着として目に触れやすい流れがあるとされること</strong>、もう1つは<strong>買い手がアプリを見る時間帯には波があること</strong>です。ただし、表示順やおすすめ表示の仕組みはメルカリの内部仕様であり、外部から断定できるものではありません。ここでは「こういう傾向があると言われている」という目安として捉えてください。</p>
+<h3 style="margin:0 0 8px">① 出品のタイミングが売れ行きに影響する理由 ― 新着の流れと、見られやすい時間帯の考え方</h3>
+<p class="sec-lead" style="margin-bottom:16px">メルカリ 出品 タイミングが注目される理由は大きく2つあります。1つは<strong>出品した直後は新着として目に触れやすい流れがあるとされること</strong>、もう1つは<strong>買い手がアプリを見る時間帯には波があること</strong>です。ただし、表示順やおすすめ表示の仕組みはメルカリの内部仕様であり、外部から断定できるものではありません。ここでは「こういう傾向があると言われている」という目安として捉えてください。</p>
 <div class="grid2">
 <div class="card"><span class="tag g">理由 1 ― 新着の流れ</span><h3>出品直後は、検索や新着一覧で見つけてもらいやすい傾向</h3><p>新しく出品された商品は、カテゴリや検索結果の中で新しい順に並ぶ場面があり、そのタイミングでそのカテゴリを見ている買い手の目に留まりやすくなる傾向があります。逆に、誰も見ていない深夜に出すと、新着として目に触れる機会が少ないまま時間が過ぎてしまう可能性があります。検索で見つけてもらう土台自体は<a href="../search-visibility-guide/">メルカリ検索で見つけてもらうコツガイド</a>で、タイトルやカテゴリ設定とあわせて確認してください。</p></div>
 <div class="card"><span class="tag g">理由 2 ― 生活リズム</span><h3>買い手が「買うつもりで見る」時間に合わせる</h3><p>通勤・通学の移動中、昼休み、仕事や学校が終わった夜など、スマートフォンをゆっくり見る時間帯は人によって違いますが、生活リズムに一定のパターンがあるのも事実です。メルカリ 出品 時間を考えるときは、自分の都合だけでなく「買い手がいつ、どんな気持ちで見ているか」を想像することが出発点になります。平日夜はその日の疲れを癒やす買い物、週末はじっくり探す買い物、といった違いも目安になります。</p></div>
 </div>
-<p class="sec-lead" style="margin:12px 0 0">大切なのは、タイミングだけで売れるわけではない点です。タイトル・写真・相場に合った値付けが土台にあって初めて、タイミングの工夫が効いてきます。タイミングは「土台を整えた出品を、より見てもらいやすい瞬間に出す」ための補助線として考えてください。</p>
+<p class="sec-lead" style="margin:16px 0 0">大切なのは、タイミングだけで売れるわけではない点です。タイトル・写真・相場に合った値付けが土台にあって初めて、タイミングの工夫が効いてきます。タイミングは「土台を整えた出品を、より見てもらいやすい瞬間に出す」ための補助線として考えてください。</p>
 
-<h3 style="margin:26px 0 10px">② 売れやすい時間帯の目安 ― 平日の夜、週末の昼〜夜を生活リズムから考える</h3>
-<p class="sec-lead" style="margin-bottom:12px">メルカリ 売れる 時間帯としてよく挙がるのは、次のような時間帯です。あくまで「見る人が多い傾向がある」という目安であり、この時間に出せば必ず売れるというものではありません。自分の買い手層（学生、社会人、子育て世代など）によっても変わるため、自分の出品の反応を見ながら合う時間帯を探してください。</p>
+<h3 style="margin:24px 0 8px">② 売れやすい時間帯の目安 ― 平日の夜、週末の昼〜夜を生活リズムから考える</h3>
+<p class="sec-lead" style="margin-bottom:16px">メルカリ 売れる 時間帯としてよく挙がるのは、次のような時間帯です。あくまで「見る人が多い傾向がある」という目安であり、この時間に出せば必ず売れるというものではありません。自分の買い手層（学生、社会人、子育て世代など）によっても変わるため、自分の出品の反応を見ながら合う時間帯を探してください。</p>
 <div class="grid3">
 <div class="card"><span class="tag">平日 夜</span><h3>平日の夜（20時〜23時頃）がひとつの目安</h3><p>仕事や学校から帰宅し、夕食や家事が一段落した夜は、ゆっくりアプリを見る人が増える傾向があると言われます。1日の終わりに「今日はどんな古着が出ているか」を眺める時間帯でもあり、いいねやコメントが付きやすい目安のひとつです。ただし帰宅時間は人によって違うため、19時台が合う買い手層もいれば、22時以降が中心の層もいます。</p></div>
 <div class="card"><span class="tag">週末 昼〜夜</span><h3>週末の昼から夜は、じっくり探す買い手が多い傾向</h3><p>土日は平日より自由な時間が長く、昼過ぎから夜にかけて、着こなしを考えながらじっくり探す買い物がされやすい傾向があります。特にアウターやセットものなど、写真を何枚も見て比べたいアイテムは、週末のまとまった時間に見てもらいやすいという考え方もできます。</p></div>
 <div class="card"><span class="tag">昼休み・移動時間</span><h3>昼休みや移動時間は「下見」の時間帯として捉える</h3><p>平日の昼休み（12時〜13時頃）や通勤・通学の移動時間は、短時間でさっと眺めて「いいね」で印を付ける使われ方が多い傾向があります。すぐに購入に直結しなくても、いいねを付けた買い手が夜や週末に戻ってきて購入する流れも考えられるため、下見の時間帯として意識しておく価値はあります。</p></div>
 </div>
-<ul class="checklist" style="margin-top:12px">
+<ul class="checklist" style="margin-top:16px">
 <li><b>自分の生活リズムだけで決めない</b><span>出品作業がしやすい時間と、買い手が見やすい時間は別です。写真撮影や説明文の作成は昼間に済ませ、下書きや準備を整えたうえで、見てもらいやすい時間帯に出品する段取りも有効です</span></li>
 <li><b>反応を記録して、自分の目安を作る</b><span>出品した時間帯ごとに、最初の1時間・1日で付いた閲覧数やいいねの傾向をメモしておくと、自分のジャンル・買い手層に合ったメルカリ 出品 時間の目安が見えてきます。他人の目安は出発点にし、最終的には自分のデータで判断してください</span></li>
 </ul>
 
-<h3 style="margin:26px 0 10px">③ 曜日ごとの傾向 ― 週末・給料日前後と、ジャンルや買い手層で変わること</h3>
-<p class="sec-lead" style="margin-bottom:12px">「メルカリ 曜日 売れる」で探す人が気になる曜日ごとの傾向も、断定はできませんが、生活リズムとお金のリズムから目安を立てることはできます。</p>
+<h3 style="margin:24px 0 8px">③ 曜日ごとの傾向 ― 週末・給料日前後と、ジャンルや買い手層で変わること</h3>
+<p class="sec-lead" style="margin-bottom:16px">「メルカリ 曜日 売れる」で探す人が気になる曜日ごとの傾向も、断定はできませんが、生活リズムとお金のリズムから目安を立てることはできます。</p>
 <div class="steps">
 <div class="step-card"><h3>週末（土・日）は探す時間も、買う余裕も生まれやすい</h3><p>休日にまとまった時間ができる週末は、平日よりじっくり探して購入まで進みやすい傾向があると言われます。金曜の夜から週末モードに入る買い手もいるため、金曜夜〜日曜夜をひとつの山として捉える考え方があります。ただし、行楽シーズンの週末は外出が増えて見られにくくなるなど、時期によっても変わります。</p></div>
 <div class="step-card"><h3>給料日前後は、買い手の予算感が動きやすい目安</h3><p>多くの職場で給料日とされる25日前後や月末・月初は、買い手が新しい月の買い物を考え始めるタイミングとも重なります。この時期は比較的しっかりした価格のアイテムも検討されやすい傾向がある一方、給料日前は買い控えが起きやすいとも言われます。いずれも目安であり、買い手の勤め先や支払いサイクルによって大きく変わります。</p></div>
@@ -409,34 +420,34 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card"><h3>ジャンル・買い手層で変えるのが前提</h3><p>ストリート系やバンドTなど若い層が中心のジャンルは夜遅めの時間帯、ファミリー層が見る子供服や日用品に近い古着は昼間や夕方、といった違いが出る可能性があります。曜日と時間帯は「どのジャンルを、誰に向けて売るか」とセットで考え、反応が薄い場合は曜日から変えて試してください。</p></div>
 </div>
 
-<h3 style="margin:26px 0 10px">④ シーズン・イベント前のタイミング ― 季節に合ったアイテムを先に出す考え方</h3>
-<p class="sec-lead" style="margin-bottom:12px">古着は季節との結びつきが強いジャンルです。同じコートでも、寒くなってから出すのと、肌寒くなり始める少し前に出すのとでは、買い手の「今ちょうど探している」という熱量が変わります。季節ごとの出し方は<a href="../season-guide/">季節・出品タイミングガイド</a>が土台です。ここではイベントと組み合わせた考え方を整理します。</p>
+<h3 style="margin:24px 0 8px">④ シーズン・イベント前のタイミング ― 季節に合ったアイテムを先に出す考え方</h3>
+<p class="sec-lead" style="margin-bottom:16px">古着は季節との結びつきが強いジャンルです。同じコートでも、寒くなってから出すのと、肌寒くなり始める少し前に出すのとでは、買い手の「今ちょうど探している」という熱量が変わります。季節ごとの出し方は<a href="../season-guide/">季節・出品タイミングガイド</a>が土台です。ここではイベントと組み合わせた考え方を整理します。</p>
 <div class="grid2">
 <div class="card"><span class="tag y">季節の変わり目</span><h3>本格シーズンの少し前から出し始める</h3><p>春物は立春を過ぎて暖かさが見え始める頃、夏物はゴールデンウィーク前後、秋物は残暑が和らぎ始める頃、冬物・アウターは朝晩が冷え始める頃、といった「少し先取り」のタイミングが目安です。買い手はシーズン本番の前に揃えたいと考える傾向があるため、本番に入ってから慌てて出すより、変わり目の早めに出して閲覧期間を長く取る方が見つけてもらいやすくなります。</p></div>
 <div class="card"><span class="tag y">入学・新生活シーズン</span><h3>3月〜4月は「新しい生活に必要な服」が動く時期</h3><p>入学・入社・引っ越しが重なる新生活シーズンは、シャツやジャケット、きれいめのアイテム、バッグと合わせやすいベーシックな古着が探されやすい時期です。逆に卒業や転居で服を手放す人も増える時期でもあるため、競合も増えます。早めに出して、写真と説明文で差が伝わるようにしておくことが大切です。</p></div>
 <div class="card"><span class="tag y">連休前</span><h3>連休前は旅行・お出かけ用の服が注目されやすい</h3><p>ゴールデンウィーク、お盆、年末年始などの連休前は、旅行や帰省、お出かけに合わせた服を探す動きが出やすい傾向があります。連休が始まってからでは配送日数も含めて間に合わないと判断されやすいため、連休の1〜2週間前を目安に出しておくと、購入後の発送スケジュールにも余裕が生まれます。</p></div>
 <div class="card"><span class="tag y">イベント・セール時期</span><h3>セールやキャンペーン時期は閲覧自体が増える傾向</h3><p>フリマアプリ全体でキャンペーンが行われる時期や、実店舗のセール時期は、買い物自体への関心が高まり、閲覧が増える傾向があると言われます。ただし値下げ圧力も強くなりやすい時期でもあるため、相場から外れた値下げには応じず、<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>のとおり相場を見て判断する姿勢は崩さないでください。</p></div>
 </div>
-<p class="sec-lead" style="margin:12px 0 0">発送の段取りもシーズンとセットです。例えばヘビーアウターの単品発送は<strong>ゆうパケットポストが推奨</strong>で、その際に使う宅配ビニール袋は<strong>A3サイズが基本</strong>、Tシャツや薄手シャツなど<strong>薄手ものだけA4サイズ</strong>で足ります。シーズン前に在庫と資材を揃えておくと、売れた直後に慌てずに済みます。</p>
+<p class="sec-lead" style="margin:16px 0 0">発送の段取りもシーズンとセットです。例えばヘビーアウターの単品発送は<strong>ゆうパケットポストが推奨</strong>で、その際に使う宅配ビニール袋は<strong>A3サイズが基本</strong>、Tシャツや薄手シャツなど<strong>薄手ものだけA4サイズ</strong>で足ります。シーズン前に在庫と資材を揃えておくと、売れた直後に慌てずに済みます。</p>
 
-<h3 style="margin:26px 0 10px">⑤ 再出品とタイミングの組み合わせ ― 見直しとセットで出し直す</h3>
-<p class="sec-lead" style="margin-bottom:12px">長く出品していて反応が鈍くなった商品は、削除して出し直す「再出品」で再び新着として目に触れる機会を作る方法があります。詳しい手順と注意点は<a href="../relist-guide/">再出品のコツガイド</a>を確認してください。ここではタイミングとの組み合わせだけを押さえます。</p>
+<h3 style="margin:24px 0 8px">⑤ 再出品とタイミングの組み合わせ ― 見直しとセットで出し直す</h3>
+<p class="sec-lead" style="margin-bottom:16px">長く出品していて反応が鈍くなった商品は、削除して出し直す「再出品」で再び新着として目に触れる機会を作る方法があります。詳しい手順と注意点は<a href="../relist-guide/">再出品のコツガイド</a>を確認してください。ここではタイミングとの組み合わせだけを押さえます。</p>
 <div class="steps">
 <div class="step-card"><h3>出し直す前に、必ず見直しをセットにする</h3><p>まったく同じ写真・タイトル・価格のまま出し直しても、反応が戻らないことがほとんどです。再出品の前に、1枚目の写真、タイトル先頭の「年代＋ブランド＋アイテム名」、実寸や状態の記載、相場とのズレを点検し、直せる点を直してから出し直すのが基本です。見直しなしの繰り返しは、買い手にも「ずっと売れていない出品」という印象を与えかねません。</p></div>
 <div class="step-card"><h3>出し直す時間帯・曜日は、前回と変えて試す</h3><p>前回は平日の昼に出して反応が薄かったなら、次は平日の夜や週末に出し直す、というように、タイミングを変えること自体が検証になります。毎回同じ時間帯で出し直すより、時間帯と曜日をずらして反応の違いを見る方が、自分の買い手層に合うメルカリ 出品 タイミングが見つかりやすくなります。</p></div>
 <div class="step-card"><h3>シーズンが合っていないなら、時期まで待つ選択肢もある</h3><p>真夏に厚手のコートを何度出し直しても、探している買い手自体が少ない時期は反応が限られます。状態の良いシーズン外アイテムは、無理に値下げを重ねるより、シーズンが近づくまで保管してから出し直す方が、相場どおりに売れる可能性は残ります。保管の工夫は在庫管理とあわせて考えてください。</p></div>
 </div>
 
-<h3 style="margin:26px 0 10px">⑥ 出品直後の対応 ― コメント・いいねへの早めの対応と、発送までの日数の設定</h3>
-<p class="sec-lead" style="margin-bottom:12px">タイミングよく出しても、出品直後の対応が遅れると、その熱量は冷めてしまいます。出品直後は特に、次の2点を意識してください。取引連絡の型は<a href="../message-guide/">取引メッセージ・評価コメントガイド</a>もあわせてどうぞ。</p>
+<h3 style="margin:24px 0 8px">⑥ 出品直後の対応 ― コメント・いいねへの早めの対応と、発送までの日数の設定</h3>
+<p class="sec-lead" style="margin-bottom:16px">タイミングよく出しても、出品直後の対応が遅れると、その熱量は冷めてしまいます。出品直後は特に、次の2点を意識してください。取引連絡の型は<a href="../message-guide/">取引メッセージ・評価コメントガイド</a>もあわせてどうぞ。</p>
 <div class="grid2">
 <div class="card"><span class="tag">対応 1</span><h3>コメント・いいねには早めに反応する</h3><p>出品直後に付いたコメントは、買い手の関心が一番高い瞬間の連絡です。実寸の追加質問や値下げ交渉など、内容を問わず早めに丁寧に返すことで、購入につながりやすくなります。測っていない実寸を想像で答えるのはトラブルの元なので、実測してから答えてください。いいねが付いた場合は、その買い手が夜や週末に戻ってくることも考え、すぐに大幅な値下げをするのではなく、まずは数日様子を見る判断も大切です。</p></div>
 <div class="card"><span class="tag">対応 2</span><h3>発送までの日数は、無理のない設定にする</h3><p>出品時に設定する「発送までの日数」は、購入者が待つ目安そのものです。見てもらいやすい時間帯に出すほど購入のタイミングも読みにくくなるため、仕事や学業と両立できる、無理のない日数で設定してください。例えば夜に出品してそのまま売れた場合でも、翌日〜数日以内に梱包・発送できる段取りがあるかどうかが前提です。遅れそうになったら、期限前に取引メッセージで理由と発送予定日を正直に連絡することが、印象を守る対応です。</p></div>
 </div>
-<p class="sec-lead" style="margin:12px 0 0">梱包の段取りも先に決めておきます。ヘビーアウターはゆうパケットポストでの発送を推奨し、宅配ビニール袋はA3を基本に、薄手ものはA4を使い分けます。出品した時間帯に売れてもすぐ動けるよう、袋・テープ・メジャーなどの資材は出品前に手元へ揃えておいてください。</p>
+<p class="sec-lead" style="margin:16px 0 0">梱包の段取りも先に決めておきます。ヘビーアウターはゆうパケットポストでの発送を推奨し、宅配ビニール袋はA3を基本に、薄手ものはA4を使い分けます。出品した時間帯に売れてもすぐ動けるよう、袋・テープ・メジャーなどの資材は出品前に手元へ揃えておいてください。</p>
 
-<h3 style="margin:26px 0 10px">⑦ タイミングの見直しチェックリスト ― 売れないときに確認する順番</h3>
-<p class="sec-lead" style="margin-bottom:12px">売れないときは、いきなり値下げから入らず、次の順番で確認するのが基本です。タイミングの問題なのか、土台（タイトル・写真・相場）の問題なのかを切り分けるための流れです。</p>
+<h3 style="margin:24px 0 8px">⑦ タイミングの見直しチェックリスト ― 売れないときに確認する順番</h3>
+<p class="sec-lead" style="margin-bottom:16px">売れないときは、いきなり値下げから入らず、次の順番で確認するのが基本です。タイミングの問題なのか、土台（タイトル・写真・相場）の問題なのかを切り分けるための流れです。</p>
 <ul class="checklist">
 <li><b>1. 時間帯 ― 出した時間は買い手が見やすい時間だったか</b><span>深夜や早朝など、見る人が少ない時間帯に出していないかを確認します。次は平日の夜や週末の昼〜夜など、②の目安に寄せて出し直し・再出品を試してください</span></li>
 <li><b>2. 曜日 ― 曜日ごとの傾向と合っていたか</b><span>メルカリ 曜日 売れるの目安と照らし、週末や給料日前後など、買い手が動きやすい曜日に出せていたかを見直します。ジャンルや買い手層で合う曜日が違う点もあわせて考えてください</span></li>
@@ -445,13 +456,13 @@ gtag('config', 'G-B7TS0MES9X');
 <li><b>5. 写真 ― 1枚目は明るく、着たときのイメージが伝わるか</b><span>暗い・遠い・シワが目立つ1枚目は、良い時間帯に出してもクリックされません。撮り直しの基準は<a href="../photo-guide/">写真の撮り方ガイド</a>で確認してください</span></li>
 <li><b>6. 相場 ― 価格が売れた相場から外れていないか</b><span>最後に価格を確認します。相場の見方は<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>が土台です。価格帯のおすすめは出しませんが、付ける金額の例で言えば、2,980円や4,580円のように下2桁を80円に止める形がお得感の目安になります。値下げが必要な場合も、相場の範囲の中で段階的に進めてください</span></li>
 </ul>
-<p class="sec-lead" style="margin:12px 0 0">この順番で見直しても反応が戻らない場合は、⑤のとおり見直しとセットで再出品を検討します。それでも解決しない疑問やトラブルは<a href="../../#faq">トラブル対応FAQ</a>も確認してください。</p>
+<p class="sec-lead" style="margin:16px 0 0">この順番で見直しても反応が戻らない場合は、⑤のとおり見直しとセットで再出品を検討します。それでも解決しない疑問やトラブルは<a href="../../#faq">トラブル対応FAQ</a>も確認してください。</p>
 
-<div style="background:var(--hot-soft);border-radius:8px;padding:16px 18px;margin-top:16px;font-size:14.5px">
+<div style="background:var(--hot-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14.5px">
 <strong>この記事の前提です。</strong>ここで紹介した時間帯・曜日・シーズンの話は、すべて一般的な目安・傾向であり、メルカリの表示仕様やアルゴリズムを断定するものではありません。価格帯のおすすめは出しておらず、金額の例は2,980円・4,580円のように下2桁を「80」に止める形だけを使っています。ヘビーアウターの発送はゆうパケットポストを推奨し、宅配ビニール袋はA3が基本・薄手はA4です。<strong>どの商品を、いつ、いくらで出品するかの商品判断は自己判断</strong>で行ってください。発送方法や各種ルールの最新条件は、メルカリ公式の案内で確認してください。
 </div>
 
-<p style="font-size:14px;color:var(--muted);margin:14px 0 0">関連ページ：検索で見つけてもらう土台は<a href="../search-visibility-guide/">メルカリ検索で見つけてもらうコツガイド</a>、出し直しは<a href="../relist-guide/">再出品のコツガイド</a>、季節ごとの出し方は<a href="../season-guide/">季節・出品タイミングガイド</a>、相場は<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>、写真は<a href="../photo-guide/">写真の撮り方ガイド</a>、取引連絡は<a href="../message-guide/">取引メッセージ・評価コメントガイド</a>、トラブルは<a href="../../#faq">トラブル対応FAQ</a>へどうぞ。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">関連ページ：検索で見つけてもらう土台は<a href="../search-visibility-guide/">メルカリ検索で見つけてもらうコツガイド</a>、出し直しは<a href="../relist-guide/">再出品のコツガイド</a>、季節ごとの出し方は<a href="../season-guide/">季節・出品タイミングガイド</a>、相場は<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>、写真は<a href="../photo-guide/">写真の撮り方ガイド</a>、取引連絡は<a href="../message-guide/">取引メッセージ・評価コメントガイド</a>、トラブルは<a href="../../#faq">トラブル対応FAQ</a>へどうぞ。</p>
 </section>
 </main>
 <nav class="guide-pager" aria-label="ガイド間の移動"><a href="../search-visibility-guide/">← メルカリ検索で見つけてもらうコツガイド</a><a class="hub" href="../../#guides">ガイド一覧へ</a><a href="../relist-guide/">売れないときの再出品・出品の見直しガイド →</a></nav>

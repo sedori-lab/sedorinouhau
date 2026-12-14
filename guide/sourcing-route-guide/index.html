@@ -46,13 +46,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--accent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 72px}
 h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
-h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:8px}
 h3{font-size:19px}
 .sec{margin-top:64px;scroll-margin-top:76px}
-.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
-.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 24px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
 .num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
 strong{color:var(--ink)}
 .card p,.card li{color:var(--muted)}
@@ -61,62 +61,62 @@ strong{color:var(--ink)}
 .prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
 .prbar b{color:var(--gold)}
 .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .topnav-in::-webkit-scrollbar{display:none}
-.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
-.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:8px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
 
 /* Hero */
-.hero{padding:38px 0 0}
-.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+.hero{padding:40px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:32px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,6vw,54px)}
 .hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
-.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 8px}
 .hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
 .hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
-.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:8px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 16px;font-size:13.5px;font-weight:700}
 .chip b{color:var(--hot)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:16px 24px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--accent);color:var(--accent-ink)}
 .btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
 .btn-ghost{background:transparent;color:var(--accent)}
 
 /* facts */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
-.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 16px;box-shadow:var(--shadow)}
 .fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
-.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.fact p{margin:8px 0 0;font-size:13px;color:var(--muted)}
 
 /* purpose routes */
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
 .route:hover{border-top-color:var(--hot)}
 .route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
-.route h3{margin:8px 0 6px}
+.route h3{margin:8px 0 8px}
 .route p{margin:0;font-size:14px;color:var(--muted)}
-.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+.route.go{margin-top:16px;font-weight:900;color:var(--accent);font-size:14px}
 
 /* level routes */
-.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 8px;vertical-align:2px;margin-left:8px;white-space:nowrap}
 .lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
 .lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
 .lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.level-grid{grid-template-columns:1fr}}
 .level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
-.level-head{padding:20px 20px 14px}
+.level-head{padding:24px 24px 16px}
 .level-card.beg .level-head{background:var(--accent-soft)}
 .level-card.int .level-head{background:var(--gold-soft)}
 .level-card.adv .level-head{background:var(--hot-soft)}
@@ -124,12 +124,12 @@ strong{color:var(--ink)}
 .level-card.beg .level-kicker{color:var(--accent)}
 .level-card.int .level-kicker{color:var(--gold)}
 .level-card.adv .level-kicker{color:var(--hot)}
-.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head h3{font-size:22px;margin:8px 0 8px}
 .level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
-.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-body{padding:16px 24px 24px;display:flex;flex-direction:column;flex:1}
 .level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
-.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li{counter-increment:rs;position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
 .route-steps li:last-child{border-bottom:none}
 .route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
 .level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
@@ -138,39 +138,39 @@ strong{color:var(--ink)}
 .route-steps a{font-weight:700;text-decoration:none}
 .route-steps a:hover{text-decoration:underline}
 .route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:8px 8px}
 .tool-tags a:hover{background:var(--line)}
-.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:16px 16px;font-size:13px;line-height:1.6}
 .level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
-.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:16px 16px;margin-top:16px}
 .level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
 .level-card.int .level-start{background:var(--gold);color:#fff}
 .level-card.adv .level-start{background:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
-.level-check{margin-top:14px}
-.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-check{margin-top:16px}
+.level-result{margin-top:16px;border-radius:8px;padding:16px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
 .level-result.show{display:block}
 
 /* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card h3{margin-bottom:8px}
 .card p,.card li{font-size:14.5px}
-.card ul{margin:8px 0 0;padding-left:20px}
-.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card ul{margin:8px 0 0;padding-left:24px}
+.card .rel{margin:16px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
 .card .rel a{font-weight:700;text-decoration:none}
 .card .rel a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .tag.g{background:var(--accent-soft);color:var(--accent)}
 .tag.y{background:var(--gold-soft);color:var(--gold)}
 .tag.n{background:var(--surface2);color:var(--muted)}
 
 /* tables */
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
 tr:last-child td{border-bottom:none}
 td.m-name{font-weight:900}
@@ -186,60 +186,60 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 }
 
 /* checklist */
-.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
 .checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .checklist li b{display:block}
 .checklist li span{color:var(--muted);font-size:13.5px}
 .checklist.ng li::before{content:"✕";background:var(--hot)}
 
 /* tools */
-.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool{background:var(--surface);border-radius:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
 .tool h3{margin-bottom:4px}
-.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
-.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
-.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 8px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 .tool textarea{min-height:150px;resize:vertical}
 .count{font-size:13px;color:var(--muted);margin-top:4px}
 .count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
-.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn{margin-top:8px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .copybtn.done{background:var(--accent);color:var(--accent-ink)}
 .copybtn.light{background:var(--surface2);color:var(--ink)}
 .calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
-.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
 .result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
 .result-box.warn{background:var(--hot-soft)}
 .score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
 .score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 16px;margin-top:8px}
 .cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
 .cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
 .cand .ccount{font-size:12.5px;color:var(--muted)}
 .cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
 .cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.cand .copybtn{margin-top:0;padding:8px 16px;font-size:13px}
 .tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
-.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
 
 /* flow */
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
-.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:700}
 .flow.arr{color:var(--muted)}
 
 /* goods */
-.good{display:flex;flex-direction:column;gap:7px}
+.good{display:flex;flex-direction:column;gap:8px}
 .good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
-.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 8px;color:var(--ink)}
 .good.price-note{font-size:12.5px;color:var(--muted)}
-.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:16px 16px;font-size:14.5px;text-align:center}
 .aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
 @media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
-.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta{display:block;margin-top:16px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:16px 24px 16px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
 .adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
 .adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
@@ -247,48 +247,48 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 .adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
 @media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
 @media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
-.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
-.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
-code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:16px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 8px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:16px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:8px;font-family:var(--mono)}
 .starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
 .starter h3{color:var(--bg)}
 .starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
 .starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
-.starter ol{margin:10px 0;padding-left:22px}
+.starter ol{margin:8px 0;padding-left:24px}
 
 /* steps / timeline */
-.steps{display:grid;gap:12px;counter-reset:st}
-.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.steps{display:grid;gap:16px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 64px;position:relative;box-shadow:var(--shadow)}
 .step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
 .step-card h3{margin-bottom:4px}
 .step-card p{margin:0;font-size:14.5px;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
 @media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.week{grid-template-columns:1fr}}
-.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day{background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
 .day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
-.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day h4{margin:8px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
 .day p{margin:0;font-size:12.5px;color:var(--muted)}
 
 /* FAQ */
-details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
-details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 16px;font-size:15.5px;list-style:none}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
 details.faq[open] summary::after{content:"−"}
-details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+details.faq.a{padding:0 16px 16px;font-size:14.5px;color:var(--muted)}
 
 /* reply templates */
-.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.reply{background:var(--surface2);border-radius:8px;padding:16px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
 
 /* bottom CTA */
-.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
-.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
-@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:8px 16px;display:none;gap:8px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:8px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:56px}}
 @media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
-.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:24px}
 .advice h3{margin-bottom:8px}
 .advice p,.advice li{font-size:14.5px}
 </style>
@@ -297,12 +297,24 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <link rel="sitemap" type="application/xml" href="https://sedori-lab.github.io/sedorinouhau/sitemap.xml">
 <style>
 .topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
-.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb{font-size:13px;color:var(--muted);margin:24px 0 0}
 .breadcrumb a{color:inherit}
-.guide-group{margin:26px 0 8px;font-size:15px}
-.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
-.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-group{margin:24px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:32px 0 8px}
+.guide-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
 .guide-pager .hub{font-weight:700}
+
+/* AIっぽさ対策: 色は1色+濃淡、影なしの控えめなカード */
+:root{--hot:#0b6b57;--hot-soft:#e2efe9;--gold:#5c6862;--gold-soft:#eceee6;--shadow:none}
+@media (prefers-color-scheme: dark){:root{--hot:#3ec7a5;--hot-soft:#1d2f2a;--gold:#a7b3ac;--gold-soft:#262e2a;--shadow:none}}
+.card,.fact,.route,.checklist li,.step-card,.day,details.faq,table,.hero-photo{border:1px solid var(--line)}
+.fact{border-radius:var(--radius)}
+.adv-cta,.adv-cta:active{box-shadow:none;border-radius:8px}
+.prbar b{color:inherit}
+.topnav a.cta,.btn-hot,.aff-link,.bottom-cta a{color:var(--accent-ink)}
+.num::after{display:none}
+.sec>.lv:first-child,.num+.lv{margin-left:0}
+.sec>.lv:first-child{margin-left:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"古着仕入れの回り方ガイド","description":"「古着 仕入れ 回り方」「せどり 仕入れ先」で検索して最初につまずくのは、どこで買うか以前に「どう回るか」です。同じ店舗でも、行く曜日・時間帯・店内での見方が違うだけで、良い品に出会える確率は大きく変わります。","inLanguage":"ja","image":"https://sedori-lab.github.io/sedorinouhau/hero.jpg","datePublished":"2026-11-09","dateModified":"2026-12-14","author":{"@type":"Organization","name":"せどりノウハウ","url":"https://sedori-lab.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://sedori-lab.github.io/sedorinouhau/favicon.jpg"}},"mainEntityOfPage":"https://sedori-lab.github.io/sedorinouhau/guide/sourcing-route-guide/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"せどりノウハウ","item":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"ListItem","position":2,"name":"実践ガイド一覧","item":"https://sedori-lab.github.io/sedorinouhau/#guides"},{"@type":"ListItem","position":3,"name":"古着仕入れの回り方ガイド","item":"https://sedori-lab.github.io/sedorinouhau/guide/sourcing-route-guide/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -368,13 +380,12 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="wrap">
 <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">せどりノウハウ</a> › <a href="../../#guides">実践ガイド一覧</a> › 仕入れ・目利き › 古着仕入れの回り方ガイド</nav>
 <main>
-<section class="sec" style="margin-top:26px" id="sourcing-route-guide">
-<span class="num">GUIDE ― SOURCING ROUTE GUIDE</span><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
-<h1>古着仕入れの回り方ガイド ― 古着の仕入れを「巡回」で安定させる</h1>
+<section class="sec" style="margin-top:24px" id="sourcing-route-guide"><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
+<h1>古着仕入れの回り方ガイド</h1>
 <p class="sec-lead">「古着 仕入れ 回り方」「せどり 仕入れ先」で検索して最初につまずくのは、どこで買うか以前に「どう回るか」です。同じ店舗でも、行く曜日・時間帯・店内での見方が違うだけで、良い品に出会える確率は大きく変わります。この記事では、せどりの仕入れ先として定番の4タイプの店舗の使い分けから、効率のよい回り方、店内でのチェック順序、タグ判読と相場確認のその場での進め方、仕入れメモの取り方、店舗でのマナーまで、古着屋で仕入れるときのコツとリサイクルショップ仕入れの実務を6つのパートに分けて詳しく解説します。仕入れの判断軸そのものは<a href="../../#sourcing">仕入れ先早見表（仕入れの4つの判断軸）</a>にまとめているので、あわせて確認してください。</p>
 
-<h3 style="margin:0 0 10px">パート1 ― 店舗タイプ別の特徴と使い分け</h3>
-<p class="sec-lead" style="margin-bottom:12px">せどりの仕入れ先は大きく4タイプに分かれ、それぞれ「何が、どんな状態で、どんな価格付けで並ぶか」が違います。タイプごとの傾向を知っておくと、店に入った瞬間に「今日はどのラックから見るか」が決まります。</p>
+<h3 style="margin:0 0 8px">パート1 ― 店舗タイプ別の特徴と使い分け</h3>
+<p class="sec-lead" style="margin-bottom:16px">せどりの仕入れ先は大きく4タイプに分かれ、それぞれ「何が、どんな状態で、どんな価格付けで並ぶか」が違います。タイプごとの傾向を知っておくと、店に入った瞬間に「今日はどのラックから見るか」が決まります。</p>
 <div class="tbl-scroll"><table class="resp">
 <thead><tr><th>店舗タイプ</th><th>特徴</th><th>狙いやすいアイテムの傾向</th><th>使い分けのポイント</th></tr></thead>
 <tbody>
@@ -383,9 +394,9 @@ gtag('config', 'G-B7TS0MES9X');
 <tr><td class="m-name" data-l="店舗タイプ">リサイクルショップ</td><td data-l="特徴">衣類以外も扱う総合リサイクル店。衣類の査定が大まかな店では、ブランドや年代が価格に反映されていないことがある</td><td data-l="狙いやすい傾向">有名ブランドのジャケット・パンツ、状態の良いニット。リサイクルショップ仕入れの旨みはこの「値付けの粗さ」にある</td><td data-l="使い分け">タグ判読の知識がそのまま差になる店。衣類コーナーの回転は店によるので、良い店を見つけたら重点的に回る</td></tr>
 <tr><td class="m-name" data-l="店舗タイプ">フリマ系店舗</td><td data-l="特徴">フリーマーケット型の店舗や無人・半無人の古着店など、出品者ごとに価格が付く形式。状態・価格のばらつきが大きい</td><td data-l="狙いやすい傾向">出品者の相場観から外れたシャツ・パンツ類、まとめ買い向きのアイテム</td><td data-l="使い分け">1点ずつ状態確認が必須。掘る時間はかかるので、時間に余裕のある日にまとめて回る</td></tr>
 </tbody></table></div>
-<p style="font-size:14px;color:var(--muted);margin:12px 0 0">どのタイプでも共通するのは、<strong>相場は店舗が決めるのではなく、メルカリで実際に売れた価格が基準</strong>だということです。このサイトでは価格帯のおすすめは出しません。店頭の価格と「売れた相場」の差を見て、仕入れるかどうかは自己判断で決めてください。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">どのタイプでも共通するのは、<strong>相場は店舗が決めるのではなく、メルカリで実際に売れた価格が基準</strong>だということです。このサイトでは価格帯のおすすめは出しません。店頭の価格と「売れた相場」の差を見て、仕入れるかどうかは自己判断で決めてください。</p>
 
-<h3 style="margin:26px 0 10px">パート2 ― 効率のよい回り方（タイミング・順路・時間配分）</h3>
+<h3 style="margin:24px 0 8px">パート2 ― 効率のよい回り方（タイミング・順路・時間配分）</h3>
 <div class="grid2">
 <div class="card"><span class="tag">タイミング</span><h3>平日午前と「新入荷の直後」を押さえる</h3><p>古着屋で仕入れるコツの第一はタイミングです。週末は来客が多く、良い品は先に買われていきます。狙い目は次の2つです。</p><ul>
 <li><strong>平日午前：</strong>開店直後〜昼前は店内が空いていて、ラックを落ち着いて端から見られます。前日に値付け・陳列された品にも当たりやすい時間帯です</li>
@@ -407,24 +418,24 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="card"><span class="tag y">考え方</span><h3>「回る日」と「出品する日」を分ける</h3><p>仕入れ・撮影・出品・発送を同じ日に全部やろうとすると、どれも中途半端になります。仕入れの日は巡回と記録（パート5）に集中し、撮影と出品は別日にまとめるのが、<a href="../../#routine">週間ルーティン</a>でも採用している分け方です。帰宅後に写真を撮り直す手間を減らすためにも、店頭で確認すべきことは店頭で終える――これが次のパートのテーマです。</p></div>
 </div>
 
-<h3 style="margin:26px 0 10px">パート3 ― 店内でのチェック順序（ジャケット→シャツ→ニット→パンツ）</h3>
-<p class="sec-lead" style="margin-bottom:12px">店内では「入口から近い順」ではなく、<strong>単価と回転が高く、売り切れも早いカテゴリから順に見る</strong>のが基本です。おすすめの順序は ジャケット → シャツ → ニット → パンツ。理由はカテゴリごとの特性にあります。</p>
+<h3 style="margin:24px 0 8px">パート3 ― 店内でのチェック順序（ジャケット→シャツ→ニット→パンツ）</h3>
+<p class="sec-lead" style="margin-bottom:16px">店内では「入口から近い順」ではなく、<strong>単価と回転が高く、売り切れも早いカテゴリから順に見る</strong>のが基本です。おすすめの順序は ジャケット → シャツ → ニット → パンツ。理由はカテゴリごとの特性にあります。</p>
 <div class="steps">
 <div class="step-card"><h3>ジャケット ― 最初に見る。単価が高く、良い品から消える</h3><p>アウター類は1点あたりの単価が高く、サイズや状態の当たり外れも大きい分、良い品は真っ先に売れていきます。ブランドタグと年代を最初に確認し、候補を確保してから次へ進みます。なお、ヘビーアウターを仕入れる場合は発送方法までセットで考えるのが鉄則です。発送は<strong>ゆうパケットポスト</strong>に収める設計が基本で、宅配ビニール袋は<strong>A3サイズが基本</strong>です。畳み方と厚さの収め方は<a href="../packing-guide/">梱包手順の詳説</a>を確認してください。</p></div>
 <div class="step-card"><h3>シャツ ― プリントと柄で「一言で言える特徴」を探す</h3><p>シャツは点数が多い分、差別化できる柄・プリント・ブランドかどうかが鍵です。ロンTやプリントシャツはタイトルのフック（写真で見える特徴）になる要素があるかを見ます。襟・袖口の汚れとボタンの欠けもこの段階で確認します。</p></div>
 <div class="step-card"><h3>ニット ― 状態の確認比重が一番高いカテゴリ</h3><p>ニットは毛玉・虫食い穴・型崩れ・伸びが価値に直結します。光に透かして穴を確認し、脇や裾のほつれもチェック。状態が曖昧なニットは、写真で正直に伝えきれるかどうかまで含めて判断します（写真での伝え方は<a href="../photo-guide/">写真の撮り方ガイド</a>へ）。</p></div>
 <div class="step-card"><h3>パンツ ― サイズ表記と実寸のズレに注意して最後に</h3><p>パンツはウエスト表記と実寸がずれやすく、買い手からの採寸質問も多いカテゴリです。回転はアウターより穏やかなので最後で構いませんが、ワイドスラックスなど型が明確なものは優先度を上げてOKです。裾上げの有無と股下の状態も確認します。</p></div>
 </div>
-<p style="font-size:14.5px;margin:14px 0 0">どのカテゴリでも、<strong>手に取ったその場で「タグ確認（年代・ブランド・素材）」と「状態確認（汚れ・穴・ほつれ・におい）」をセットで済ませる</strong>のが流れです。カゴやキープ棚に「後でまとめて確認する品」を溜めると、確認が雑になるうえ、レジ前で悩んで時間を浪費します。1点ごとに「候補／見送り」を即決し、候補だけを残す――この即決の積み重ねが、パート2の時間配分を守るコツでもあります。</p>
+<p style="font-size:14.5px;margin:16px 0 0">どのカテゴリでも、<strong>手に取ったその場で「タグ確認（年代・ブランド・素材）」と「状態確認（汚れ・穴・ほつれ・におい）」をセットで済ませる</strong>のが流れです。カゴやキープ棚に「後でまとめて確認する品」を溜めると、確認が雑になるうえ、レジ前で悩んで時間を浪費します。1点ごとに「候補／見送り」を即決し、候補だけを残す――この即決の積み重ねが、パート2の時間配分を守るコツでもあります。</p>
 
-<h3 style="margin:26px 0 10px">パート4 ― タグ判読と相場確認を「その場で」進める</h3>
+<h3 style="margin:24px 0 8px">パート4 ― タグ判読と相場確認を「その場で」進める</h3>
 <div class="grid2">
 <div class="card"><span class="tag">タグ判読</span><h3>タグは店頭で読む ― 帰ってから調べ直さない</h3><p>年代ワードが立つかどうかはタグで決まります。ブランドタグの書体・原産国表記・ケアラベルの記号の世代・ジップの刻印をその場で複合チェックし、「年代をタイトルに書けるか」を店頭で確定させます。読み方の年代別の詳説は<a href="../tag-era-guide/">タグ判読ガイド</a>、店頭で使う要点版は<a href="../../#sourcing">仕入れ先早見表（タグ判別・早見表）</a>にあります。判読に迷うタグは写真に撮ってメモとセットで残し（パート5）、次回までに判別できるようにしておくと、巡回を重ねるほど即決が速くなります。</p></div>
 <div class="card"><span class="tag">相場確認</span><h3>相場確認も店頭で ― 「売れた価格」だけを見る</h3><p>候補を手に取ったら、その場でスマホからメルカリの「売り切れ」出品を同ブランド・同年代・近い状態で複数確認します。見るのは出品中の価格ではなく<strong>実際に売れた価格の範囲</strong>です。その範囲と店頭価格・状態を並べて、利益は<a href="../../#sourcing">利益かんたん計算機</a>の考え方（手数料10％と送料を差し引く）でその場で概算します。金額の例で言えば、相場が 4,580円 前後で売れている品が 2,980円 で置かれている、という「相場との差」が仕入れの根拠です。逆に、相場確認をせず「安そうだから」で買うのは、リサイクルショップ仕入れで一番多い失敗です。</p></div>
 </div>
 
-<h3 style="margin:26px 0 10px">パート5 ― 仕入れメモの取り方（その場で記録する習慣）</h3>
-<p class="sec-lead" style="margin-bottom:12px">巡回の精度は、メモで決まります。記憶は曖昧でも、記録は次回の順路・タイミング・即決スピードにそのまま効きます。買った品も、見送った品も、その場でスマホに残すのが習慣化のコツです。</p>
+<h3 style="margin:24px 0 8px">パート5 ― 仕入れメモの取り方（その場で記録する習慣）</h3>
+<p class="sec-lead" style="margin-bottom:16px">巡回の精度は、メモで決まります。記憶は曖昧でも、記録は次回の順路・タイミング・即決スピードにそのまま効きます。買った品も、見送った品も、その場でスマホに残すのが習慣化のコツです。</p>
 <ul class="checklist">
 <li><b>店名と日付は必ずセットで</b><span>「どの店で、いつ見たか」が分からないメモは、次回の巡回計画に使えません。品出しの曜日感（パート2）も日付の記録から見えてきます</span></li>
 <li><b>タグ情報をそのまま写す</b><span>ブランド・サイズ表記・原産国・素材表示は、タグの写真と一緒に残すと判読の練習にもなります。年代推定も添えておくと、<a href="../tag-era-guide/">タグ判読ガイド</a>と照らす復習ができます</span></li>
@@ -434,11 +445,11 @@ gtag('config', 'G-B7TS0MES9X');
 <li><b>見送った品も記録する</b><span>次回来たときにまだ残っていれば値下げの対象かもしれませんし、売れていれば「見送りの判断が早すぎたか」の検証材料になります</span></li>
 </ul>
 
-<h3 style="margin:26px 0 10px">パート6 ― 店舗でのマナーと注意点</h3>
+<h3 style="margin:24px 0 8px">パート6 ― 店舗でのマナーと注意点</h3>
 <div class="advice">
 <h3>長く通える関係が、一番の仕入れ力になる</h3>
 <p>仕入れは一度きりではなく、同じ店舗に通い続ける前提の活動です。マナーを守ることは、結果的に「良い品に出会い続ける」ための実務でもあります。</p>
-<ul style="margin:8px 0 0;padding-left:20px">
+<ul style="margin:8px 0 0;padding-left:24px">
 <li><strong>買い占めをしない：</strong>同じカテゴリを根こそぎ買うような行為は、店や他の客との関係を壊します。必要な分だけを仕入れるのが長く続ける前提です</li>
 <li><strong>店舗ルールを守る：</strong>撮影の可否、試着のルール、キープや取り置きの可否、セール品の扱いなどは店ごとに異なります。分からなければ確認し、禁止されていることはしないでください。タグの写真を撮る場合も、撮影が認められている範囲でのみ行います</li>
 <li><strong>店員への配慮：</strong>在庫の確認や入荷予定の質問は、混雑時を避けて簡潔に。丁寧なやり取りは、品出しの曜日などの情報を教えてもらえるきっかけにもなります</li>
@@ -447,11 +458,11 @@ gtag('config', 'G-B7TS0MES9X');
 </ul>
 </div>
 
-<div style="background:var(--hot-soft);border-radius:8px;padding:16px 18px;margin-top:16px;font-size:14.5px">
+<div style="background:var(--hot-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14.5px">
 <strong>最後に ― 仕入れの判断は、自己判断で締めてください。</strong>このガイドの回り方・順序・時間配分はあくまで実践の目安です。店舗の在庫状況や地域によって最適な回り方は変わりますし、<strong>どの商品を仕入れるかの商品判断は、あくまで自己判断</strong>で行ってください。値付けは同ブランド・同年代の「売れた相場」を見て決めるもので、このページでは価格帯のおすすめは出しません。仕入れたヘビーアウターなどかさばる品の発送は<strong>ゆうパケットポスト</strong>が基本で、宅配ビニール袋は<strong>A3が基本、薄手ものはA4</strong>です。帰宅後の流れは<a href="../photo-guide/">写真の撮り方ガイド</a>と<a href="../packing-guide/">梱包手順の詳説</a>へどうぞ。
 </div>
 
-<p style="font-size:14px;color:var(--muted);margin:14px 0 0">関連ページ：仕入れの判断軸と早見表は<a href="../../#sourcing">仕入れ先早見表（仕入れの4つの判断軸）</a>、タグの年代判別は<a href="../tag-era-guide/">タグ判読ガイド</a>、売る前の撮影は<a href="../photo-guide/">写真の撮り方ガイド</a>、売れた後の梱包は<a href="../packing-guide/">梱包手順の詳説</a>へどうぞ。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">関連ページ：仕入れの判断軸と早見表は<a href="../../#sourcing">仕入れ先早見表（仕入れの4つの判断軸）</a>、タグの年代判別は<a href="../tag-era-guide/">タグ判読ガイド</a>、売る前の撮影は<a href="../photo-guide/">写真の撮り方ガイド</a>、売れた後の梱包は<a href="../packing-guide/">梱包手順の詳説</a>へどうぞ。</p>
 </section>
 </main>
 <nav class="guide-pager" aria-label="ガイド間の移動"><a href="../inspection-guide/">← 古着仕入れ時の検品ガイド</a><a class="hub" href="../../#guides">ガイド一覧へ</a><a href="../tag-era-guide/">古着タグ判読の年代別ガイド →</a></nav>

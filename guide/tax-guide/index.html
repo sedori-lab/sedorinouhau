@@ -46,13 +46,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--accent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 72px}
 h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
-h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:8px}
 h3{font-size:19px}
 .sec{margin-top:64px;scroll-margin-top:76px}
-.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
-.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 24px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
 .num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
 strong{color:var(--ink)}
 .card p,.card li{color:var(--muted)}
@@ -61,62 +61,62 @@ strong{color:var(--ink)}
 .prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
 .prbar b{color:var(--gold)}
 .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .topnav-in::-webkit-scrollbar{display:none}
-.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
-.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:8px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
 
 /* Hero */
-.hero{padding:38px 0 0}
-.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+.hero{padding:40px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:32px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,6vw,54px)}
 .hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
-.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 8px}
 .hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
 .hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
-.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:8px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 16px;font-size:13.5px;font-weight:700}
 .chip b{color:var(--hot)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:16px 24px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--accent);color:var(--accent-ink)}
 .btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
 .btn-ghost{background:transparent;color:var(--accent)}
 
 /* facts */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
-.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 16px;box-shadow:var(--shadow)}
 .fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
-.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.fact p{margin:8px 0 0;font-size:13px;color:var(--muted)}
 
 /* purpose routes */
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
 .route:hover{border-top-color:var(--hot)}
 .route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
-.route h3{margin:8px 0 6px}
+.route h3{margin:8px 0 8px}
 .route p{margin:0;font-size:14px;color:var(--muted)}
-.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+.route.go{margin-top:16px;font-weight:900;color:var(--accent);font-size:14px}
 
 /* level routes */
-.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 8px;vertical-align:2px;margin-left:8px;white-space:nowrap}
 .lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
 .lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
 .lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.level-grid{grid-template-columns:1fr}}
 .level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
-.level-head{padding:20px 20px 14px}
+.level-head{padding:24px 24px 16px}
 .level-card.beg .level-head{background:var(--accent-soft)}
 .level-card.int .level-head{background:var(--gold-soft)}
 .level-card.adv .level-head{background:var(--hot-soft)}
@@ -124,12 +124,12 @@ strong{color:var(--ink)}
 .level-card.beg .level-kicker{color:var(--accent)}
 .level-card.int .level-kicker{color:var(--gold)}
 .level-card.adv .level-kicker{color:var(--hot)}
-.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head h3{font-size:22px;margin:8px 0 8px}
 .level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
-.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-body{padding:16px 24px 24px;display:flex;flex-direction:column;flex:1}
 .level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
-.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li{counter-increment:rs;position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
 .route-steps li:last-child{border-bottom:none}
 .route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
 .level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
@@ -138,39 +138,39 @@ strong{color:var(--ink)}
 .route-steps a{font-weight:700;text-decoration:none}
 .route-steps a:hover{text-decoration:underline}
 .route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:8px 8px}
 .tool-tags a:hover{background:var(--line)}
-.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:16px 16px;font-size:13px;line-height:1.6}
 .level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
-.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:16px 16px;margin-top:16px}
 .level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
 .level-card.int .level-start{background:var(--gold);color:#fff}
 .level-card.adv .level-start{background:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
-.level-check{margin-top:14px}
-.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-check{margin-top:16px}
+.level-result{margin-top:16px;border-radius:8px;padding:16px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
 .level-result.show{display:block}
 
 /* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card h3{margin-bottom:8px}
 .card p,.card li{font-size:14.5px}
-.card ul{margin:8px 0 0;padding-left:20px}
-.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card ul{margin:8px 0 0;padding-left:24px}
+.card .rel{margin:16px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
 .card .rel a{font-weight:700;text-decoration:none}
 .card .rel a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .tag.g{background:var(--accent-soft);color:var(--accent)}
 .tag.y{background:var(--gold-soft);color:var(--gold)}
 .tag.n{background:var(--surface2);color:var(--muted)}
 
 /* tables */
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
 tr:last-child td{border-bottom:none}
 td.m-name{font-weight:900}
@@ -186,60 +186,60 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 }
 
 /* checklist */
-.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
 .checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .checklist li b{display:block}
 .checklist li span{color:var(--muted);font-size:13.5px}
 .checklist.ng li::before{content:"✕";background:var(--hot)}
 
 /* tools */
-.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool{background:var(--surface);border-radius:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
 .tool h3{margin-bottom:4px}
-.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
-.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
-.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 8px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 .tool textarea{min-height:150px;resize:vertical}
 .count{font-size:13px;color:var(--muted);margin-top:4px}
 .count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
-.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn{margin-top:8px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .copybtn.done{background:var(--accent);color:var(--accent-ink)}
 .copybtn.light{background:var(--surface2);color:var(--ink)}
 .calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
-.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
 .result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
 .result-box.warn{background:var(--hot-soft)}
 .score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
 .score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 16px;margin-top:8px}
 .cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
 .cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
 .cand .ccount{font-size:12.5px;color:var(--muted)}
 .cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
 .cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.cand .copybtn{margin-top:0;padding:8px 16px;font-size:13px}
 .tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
-.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
 
 /* flow */
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
-.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:700}
 .flow.arr{color:var(--muted)}
 
 /* goods */
-.good{display:flex;flex-direction:column;gap:7px}
+.good{display:flex;flex-direction:column;gap:8px}
 .good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
-.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 8px;color:var(--ink)}
 .good.price-note{font-size:12.5px;color:var(--muted)}
-.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:16px 16px;font-size:14.5px;text-align:center}
 .aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
 @media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
-.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta{display:block;margin-top:16px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:16px 24px 16px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
 .adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
 .adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
@@ -247,48 +247,48 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 .adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
 @media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
 @media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
-.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
-.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
-code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:16px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 8px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:16px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:8px;font-family:var(--mono)}
 .starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
 .starter h3{color:var(--bg)}
 .starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
 .starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
-.starter ol{margin:10px 0;padding-left:22px}
+.starter ol{margin:8px 0;padding-left:24px}
 
 /* steps / timeline */
-.steps{display:grid;gap:12px;counter-reset:st}
-.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.steps{display:grid;gap:16px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 64px;position:relative;box-shadow:var(--shadow)}
 .step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
 .step-card h3{margin-bottom:4px}
 .step-card p{margin:0;font-size:14.5px;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
 @media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.week{grid-template-columns:1fr}}
-.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day{background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
 .day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
-.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day h4{margin:8px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
 .day p{margin:0;font-size:12.5px;color:var(--muted)}
 
 /* FAQ */
-details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
-details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 16px;font-size:15.5px;list-style:none}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
 details.faq[open] summary::after{content:"−"}
-details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+details.faq.a{padding:0 16px 16px;font-size:14.5px;color:var(--muted)}
 
 /* reply templates */
-.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.reply{background:var(--surface2);border-radius:8px;padding:16px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
 
 /* bottom CTA */
-.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
-.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
-@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:8px 16px;display:none;gap:8px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:8px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:56px}}
 @media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
-.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:24px}
 .advice h3{margin-bottom:8px}
 .advice p,.advice li{font-size:14.5px}
 </style>
@@ -297,12 +297,24 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <link rel="sitemap" type="application/xml" href="https://sedori-lab.github.io/sedorinouhau/sitemap.xml">
 <style>
 .topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
-.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb{font-size:13px;color:var(--muted);margin:24px 0 0}
 .breadcrumb a{color:inherit}
-.guide-group{margin:26px 0 8px;font-size:15px}
-.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
-.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-group{margin:24px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:32px 0 8px}
+.guide-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
 .guide-pager .hub{font-weight:700}
+
+/* AIっぽさ対策: 色は1色+濃淡、影なしの控えめなカード */
+:root{--hot:#0b6b57;--hot-soft:#e2efe9;--gold:#5c6862;--gold-soft:#eceee6;--shadow:none}
+@media (prefers-color-scheme: dark){:root{--hot:#3ec7a5;--hot-soft:#1d2f2a;--gold:#a7b3ac;--gold-soft:#262e2a;--shadow:none}}
+.card,.fact,.route,.checklist li,.step-card,.day,details.faq,table,.hero-photo{border:1px solid var(--line)}
+.fact{border-radius:var(--radius)}
+.adv-cta,.adv-cta:active{box-shadow:none;border-radius:8px}
+.prbar b{color:inherit}
+.topnav a.cta,.btn-hot,.aff-link,.bottom-cta a{color:var(--accent-ink)}
+.num::after{display:none}
+.sec>.lv:first-child,.num+.lv{margin-left:0}
+.sec>.lv:first-child{margin-left:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"売上管理と確定申告の基礎ガイド","description":"「メルカリ 確定申告」「せどり 確定申告」「副業 確定申告 20万円」で探す人が最初につまずくのは、税金の計算そのものより日々の記録が残っていないことです。","inLanguage":"ja","image":"https://sedori-lab.github.io/sedorinouhau/hero.jpg","datePublished":"2026-11-09","dateModified":"2026-12-14","author":{"@type":"Organization","name":"せどりノウハウ","url":"https://sedori-lab.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://sedori-lab.github.io/sedorinouhau/favicon.jpg"}},"mainEntityOfPage":"https://sedori-lab.github.io/sedorinouhau/guide/tax-guide/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"せどりノウハウ","item":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"ListItem","position":2,"name":"実践ガイド一覧","item":"https://sedori-lab.github.io/sedorinouhau/#guides"},{"@type":"ListItem","position":3,"name":"売上管理と確定申告の基礎ガイド","item":"https://sedori-lab.github.io/sedorinouhau/guide/tax-guide/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -368,13 +380,12 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="wrap">
 <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">せどりノウハウ</a> › <a href="../../#guides">実践ガイド一覧</a> › 始め方・ルール・お金 › 売上管理と確定申告の基礎ガイド</nav>
 <main>
-<section class="sec" style="margin-top:26px" id="tax-guide">
-<span class="num">GUIDE ― TAX GUIDE</span><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
-<h1>売上管理と確定申告の基礎ガイド ― メルカリ 確定申告・せどり 確定申告の前にやること</h1>
+<section class="sec" style="margin-top:24px" id="tax-guide"><span class="lv lv-b">初心者</span><span class="lv lv-i">中級者</span><span class="lv lv-all">全レベル</span>
+<h1>売上管理と確定申告の基礎ガイド</h1>
 <p class="sec-lead">「メルカリ 確定申告」「せどり 確定申告」「副業 確定申告 20万円」で探す人が最初につまずくのは、税金の計算そのものより<strong>日々の記録が残っていないこと</strong>です。売れた金額だけを追っていても、仕入れ・送料・手数料を分けていないと、年末に「結局いくら残ったのか」が分からなくなります。この記事では、メルカリ 売上管理の基本の付け方から、領収書・スクリーンショットの保管、確定申告が必要になる目安、白色申告と青色申告の違いの概要、経費として整理できるものの例、売上金の出金記録、申告前のチェックリストまでを順番に解説します。<strong>ここで書く内容は一般的な情報の整理であり、断定的な税務アドバイスではありません。</strong>制度は条件や年度で変わるため、最終判断の前に必ず<a href="https://www.nta.go.jp/" target="_blank" rel="noopener">国税庁の公式情報</a>で確認し、不明点は税理士や国税庁・税務署の相談窓口に相談してください。値付けの考え方は<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>、仕入れの動き方は<a href="../sourcing-route-guide/">仕入れの回り方ガイド</a>とあわせて読むと、日々の記録と申告準備がつながります。</p>
 
-<h3 style="margin:0 0 10px">① メルカリ 売上管理の基本 ― 売上・仕入れ・送料・手数料を「分けて」記録する</h3>
-<p class="sec-lead" style="margin-bottom:12px">売上管理の原則はシンプルで、<strong>お金の出入りを1つの数字にまとめず、売上・仕入れ・送料・手数料の4つに分けて記録すること</strong>です。たとえば4,580円で売れた1点なら、売上は4,580円としてそのまま記録し、仕入れ代金・発送の送料・メルカリの販売手数料はそれぞれ別欄に書きます。合計だけを残すと、後から「送料がいくらかかった取引か」「仕入れが高かっただけなのか」が検証できなくなります。記録は出品ごと・取引ごとに1行で残し、月末にまとめる形が続けやすい型です。入力の型そのものは<a href="../../#template">出品の型</a>のテンプレート管理とそろえると、商品情報と金額を二重に書かずに済みます。</p>
+<h3 style="margin:0 0 8px">① メルカリ 売上管理の基本 ― 売上・仕入れ・送料・手数料を「分けて」記録する</h3>
+<p class="sec-lead" style="margin-bottom:16px">売上管理の原則はシンプルで、<strong>お金の出入りを1つの数字にまとめず、売上・仕入れ・送料・手数料の4つに分けて記録すること</strong>です。たとえば4,580円で売れた1点なら、売上は4,580円としてそのまま記録し、仕入れ代金・発送の送料・メルカリの販売手数料はそれぞれ別欄に書きます。合計だけを残すと、後から「送料がいくらかかった取引か」「仕入れが高かっただけなのか」が検証できなくなります。記録は出品ごと・取引ごとに1行で残し、月末にまとめる形が続けやすい型です。入力の型そのものは<a href="../../#template">出品の型</a>のテンプレート管理とそろえると、商品情報と金額を二重に書かずに済みます。</p>
 <div class="grid2">
 <div class="card"><span class="tag">記録の型</span><h3>取引ごとに1行、4つの欄を分ける</h3><ul>
 <li><strong>売上：</strong>販売価格そのもの（例：2,980円、4,580円）。値引きやクーポンがあった場合は、実際に成立した価格で記録する</li>
@@ -389,7 +400,7 @@ gtag('config', 'G-B7TS0MES9X');
 <li>在庫として残っている商品の仕入れも、売れた商品とは分けて数えられるようにしておくと、月ごとの見え方がぶれません</li>
 </ul></div>
 </div>
-<p style="font-size:14.5px;margin:16px 0 10px"><strong>月ごとの集計表のイメージ</strong> ― 取引ごとの記録を月末にこの形へまとめると、確定申告の時期に慌てずに済みます。金額欄には実際の金額を転記してください（下表は項目の並び方のイメージです）。</p>
+<p style="font-size:14.5px;margin:16px 0 8px"><strong>月ごとの集計表のイメージ</strong> ― 取引ごとの記録を月末にこの形へまとめると、確定申告の時期に慌てずに済みます。金額欄には実際の金額を転記してください（下表は項目の並び方のイメージです）。</p>
 <div class="tbl-scroll"><table class="resp">
 <thead><tr><th>項目</th><th>記録する内容</th><th>もとになる資料</th><th>月末の確認ポイント</th></tr></thead>
 <tbody>
@@ -399,10 +410,10 @@ gtag('config', 'G-B7TS0MES9X');
 <tr><td class="m-name" data-l="項目">手数料</td><td data-l="内容">販売手数料など、売上から差し引かれた金額の合計</td><td data-l="資料">メルカリの売上金明細</td><td data-l="確認">売上合計から手数料・送料を引いた残りが、手元に残るイメージと合うか</td></tr>
 <tr><td class="m-name" data-l="項目">差し引きの目安</td><td data-l="内容">売上から仕入れ・送料・手数料を差し引いた残り</td><td data-l="資料">上の4項目の集計</td><td data-l="確認">マイナスの月は、価格・仕入れ・送料のどこに原因があるかを<a href="../pricing-guide/">相場・値付けの考え方</a>で振り返る</td></tr>
 </tbody></table></div>
-<p style="font-size:13px;color:var(--muted);margin:10px 0 0">※ 集計表は管理のための目安の形です。申告書の作成に使う区分や計算方法は、申告の種類や公式の様式で確認してください。</p>
+<p style="font-size:13px;color:var(--muted);margin:8px 0 0">※ 集計表は管理のための目安の形です。申告書の作成に使う区分や計算方法は、申告の種類や公式の様式で確認してください。</p>
 
-<h3 style="margin:26px 0 10px">② 領収書・レシート・取引画面のスクリーンショットの保管方法</h3>
-<p class="sec-lead" style="margin-bottom:12px">記録は「数字」と「裏付け資料」がそろって初めて意味を持ちます。仕入れのレシート、送料の伝票、メルカリの取引画面は、後から見返せる形で残しておくのが基本です。保管期間や必要な書類の扱いは申告の種類や条件で変わるため、公式情報で確認したうえで、迷ったら捨てずに残す側に倒してください。</p>
+<h3 style="margin:24px 0 8px">② 領収書・レシート・取引画面のスクリーンショットの保管方法</h3>
+<p class="sec-lead" style="margin-bottom:16px">記録は「数字」と「裏付け資料」がそろって初めて意味を持ちます。仕入れのレシート、送料の伝票、メルカリの取引画面は、後から見返せる形で残しておくのが基本です。保管期間や必要な書類の扱いは申告の種類や条件で変わるため、公式情報で確認したうえで、迷ったら捨てずに残す側に倒してください。</p>
 <div class="grid2">
 <div class="card"><span class="tag g">紙の資料</span><h3>レシート・領収書は月ごとにまとめる</h3><ul>
 <li>仕入れレシートは月ごとの封筒やファイルに分け、日付順に並べる。感熱紙は薄くなることがあるため、気になるものは早めに写真やスキャンでも残す</li>
@@ -416,8 +427,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">③ せどり 確定申告が必要になる目安 ― 「副業 確定申告 20万円」は条件で変わる目安</h3>
-<p class="sec-lead" style="margin-bottom:12px">よく知られているのが、<strong>会社などから給与を受けている人が、副業などの給与以外の所得が一定額を超えると確定申告が必要になる</strong>という目安で、その金額として<strong>20万円</strong>がよく挙げられます。ただし、これはあくまで代表的な目安の1つです。ここでいう金額は「売上」ではなく、売上から必要経費を差し引いた<strong>所得</strong>を指す点にも注意が必要です。</p>
+<h3 style="margin:24px 0 8px">③ せどり 確定申告が必要になる目安 ― 「副業 確定申告 20万円」は条件で変わる目安</h3>
+<p class="sec-lead" style="margin-bottom:16px">よく知られているのが、<strong>会社などから給与を受けている人が、副業などの給与以外の所得が一定額を超えると確定申告が必要になる</strong>という目安で、その金額として<strong>20万円</strong>がよく挙げられます。ただし、これはあくまで代表的な目安の1つです。ここでいう金額は「売上」ではなく、売上から必要経費を差し引いた<strong>所得</strong>を指す点にも注意が必要です。</p>
 <div class="grid2">
 <div class="card"><span class="tag">目安の読み方</span><h3>20万円は「売上」ではなく「所得」の目安</h3><ul>
 <li>たとえば売上が大きくても、仕入れ・送料・手数料などの経費を差し引いた所得で考えます。だからこそ①の「分けて記録」が申告判断の土台になります</li>
@@ -431,8 +442,8 @@ gtag('config', 'G-B7TS0MES9X');
 </ul></div>
 </div>
 
-<h3 style="margin:26px 0 10px">④ 白色申告と青色申告の違いの概要</h3>
-<p class="sec-lead" style="margin-bottom:12px">事業所得などとして申告する場合、大きく<strong>白色申告</strong>と<strong>青色申告</strong>があります。どちらが自分に当てはまるか、どちらを選ぶべきかは状況で変わるため、ここでは違いの概要だけを整理します。詳細と最新の要件は公式情報で確認してください。</p>
+<h3 style="margin:24px 0 8px">④ 白色申告と青色申告の違いの概要</h3>
+<p class="sec-lead" style="margin-bottom:16px">事業所得などとして申告する場合、大きく<strong>白色申告</strong>と<strong>青色申告</strong>があります。どちらが自分に当てはまるか、どちらを選ぶべきかは状況で変わるため、ここでは違いの概要だけを整理します。詳細と最新の要件は公式情報で確認してください。</p>
 <div class="tbl-scroll"><table class="resp">
 <thead><tr><th>項目</th><th>白色申告</th><th>青色申告</th></tr></thead>
 <tbody>
@@ -441,10 +452,10 @@ gtag('config', 'G-B7TS0MES9X');
 <tr><td class="m-name" data-l="項目">税制上の扱い</td><td data-l="白色">青色申告向けの特別な控除などは受けられません</td><td data-l="青色">要件を満たす場合に、控除などの特典が用意されている制度です。内容や金額、要件は年度や条件で変わるため公式情報で確認してください</td></tr>
 <tr><td class="m-name" data-l="項目">向いている考え方</td><td data-l="白色">まずは記録の習慣を付けたい段階の目安</td><td data-l="青色">継続的に販売し、帳簿をしっかり付ける前提で特典も検討したい段階の目安。申請期限があるため、年が明けてからでは間に合わない場合があります</td></tr>
 </tbody></table></div>
-<p style="font-size:13px;color:var(--muted);margin:10px 0 0">※ 上表は概要の目安です。所得の種類によっては青色申告の対象にならない場合もあります。自分の扱いは税務署・税理士に相談して確認してください。</p>
+<p style="font-size:13px;color:var(--muted);margin:8px 0 0">※ 上表は概要の目安です。所得の種類によっては青色申告の対象にならない場合もあります。自分の扱いは税務署・税理士に相談して確認してください。</p>
 
-<h3 style="margin:26px 0 10px">⑤ 経費として整理できるものの例 ― 迷うものは領収書を残して確認</h3>
-<p class="sec-lead" style="margin-bottom:12px">売上から差し引く「必要経費」として整理されることが多いものの例を挙げます。実際に経費になるかどうかは、販売との関係性や使い方で判断が分かれます。<strong>「これは経費になる」と断定はできないため、判断に迷うものほど領収書やメモを残し、申告前に公式情報や専門家への相談で確認する</strong>のが安全です。私的な支出と混ざるものは、業務分と分けて記録しておくことが大切です。</p>
+<h3 style="margin:24px 0 8px">⑤ 経費として整理できるものの例 ― 迷うものは領収書を残して確認</h3>
+<p class="sec-lead" style="margin-bottom:16px">売上から差し引く「必要経費」として整理されることが多いものの例を挙げます。実際に経費になるかどうかは、販売との関係性や使い方で判断が分かれます。<strong>「これは経費になる」と断定はできないため、判断に迷うものほど領収書やメモを残し、申告前に公式情報や専門家への相談で確認する</strong>のが安全です。私的な支出と混ざるものは、業務分と分けて記録しておくことが大切です。</p>
 <div class="grid2">
 <div class="card"><span class="tag">例 1</span><h3>販売に直接かかるもの</h3><ul>
 <li><strong>仕入れ代金：</strong>売れた商品の仕入れにかかった金額（①の仕入れ欄と対応させる）</li>
@@ -457,18 +468,18 @@ gtag('config', 'G-B7TS0MES9X');
 <li><strong>そのほか：</strong>撮影や出品作業に使う道具類などは、業務との関係を説明できる形で記録を残し、扱いに迷ったら確認する</li>
 </ul></div>
 </div>
-<p style="font-size:14px;color:var(--muted);margin:12px 0 0">逆に、自分の生活のための衣類代や私的な買い物は、販売と関係がない限り経費には整理できません。「売るための支出かどうか」を1行メモで添えておくと、後の確認がぐっと楽になります。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">逆に、自分の生活のための衣類代や私的な買い物は、販売と関係がない限り経費には整理できません。「売るための支出かどうか」を1行メモで添えておくと、後の確認がぐっと楽になります。</p>
 
-<h3 style="margin:26px 0 10px">⑥ メルカリの売上金の出金・振込の記録方法</h3>
-<p class="sec-lead" style="margin-bottom:12px">メルカリの売上金は、取引完了後に残高として貯まり、振込申請をすると銀行口座へ振り込まれます。売上管理で大事なのは、<strong>「売れた金額」と「口座に入った金額」を分けて記録すること</strong>です。振込のタイミングや手数料、申請期限などの条件は変更されることがあるため、最新の条件はメルカリ公式の案内で確認してください（関連：<a href="../../#faq">トラブル対応FAQ</a>の売上金の受け取り方も参照）。</p>
+<h3 style="margin:24px 0 8px">⑥ メルカリの売上金の出金・振込の記録方法</h3>
+<p class="sec-lead" style="margin-bottom:16px">メルカリの売上金は、取引完了後に残高として貯まり、振込申請をすると銀行口座へ振り込まれます。売上管理で大事なのは、<strong>「売れた金額」と「口座に入った金額」を分けて記録すること</strong>です。振込のタイミングや手数料、申請期限などの条件は変更されることがあるため、最新の条件はメルカリ公式の案内で確認してください（関連：<a href="../../#faq">トラブル対応FAQ</a>の売上金の受け取り方も参照）。</p>
 <div class="steps">
 <div class="step-card"><h3>売上は「取引完了日」で記録する</h3><p>①の売上は、振込日ではなく取引が完了した日で記録します。月ごとの集計と売上金明細を照らし合わせるとき、この基準をそろえておかないと月をまたいだ取引でズレが出ます。</p></div>
 <div class="step-card"><h3>出金のたびに「日付・金額・振込先」を残す</h3><p>振込申請をした日、申請金額、振り込まれる銀行口座を、集計表とは別の出金メモに残します。振込手数料がかかる場合は、その金額も分けて書いておくと、口座の入金額との差額が説明できるようになります。</p></div>
 <div class="step-card"><h3>月末に「明細」と「口座」を照合する</h3><p>月末の集計では、メルカリの売上金明細の合計と、実際の銀行口座への入金履歴を見比べます。売上金をメルカリでの購入やメルペイの支払いに使った場合は、その分も「売上金の使い道」としてメモしておくと、残高の動きが追えるようになります。</p></div>
 </div>
 
-<h3 style="margin:26px 0 10px">⑦ 年末・確定申告時期の前にやっておくチェックリスト</h3>
-<p class="sec-lead" style="margin-bottom:12px">確定申告の時期になってから記録を作り直すのは大変です。年末のうちに次を点検しておくと、申告時期は「確認と提出」に集中できます。分からない項目が残ったら、その時点で税務署の相談窓口や税理士へ相談するのがおすすめです。</p>
+<h3 style="margin:24px 0 8px">⑦ 年末・確定申告時期の前にやっておくチェックリスト</h3>
+<p class="sec-lead" style="margin-bottom:16px">確定申告の時期になってから記録を作り直すのは大変です。年末のうちに次を点検しておくと、申告時期は「確認と提出」に集中できます。分からない項目が残ったら、その時点で税務署の相談窓口や税理士へ相談するのがおすすめです。</p>
 <ul class="checklist">
 <li><b>月ごとの集計表が12か月分そろっているか</b><span>売上・仕入れ・送料・手数料の4項目で、抜けている月がないか確認する（①の集計表）</span></li>
 <li><b>レシート・領収書・スクリーンショットが月ごとに整理されているか</b><span>集計表の数字と裏付け資料が対応しているか、ランダムに数件照合してみる（②の保管方法）</span></li>
@@ -479,15 +490,15 @@ gtag('config', 'G-B7TS0MES9X');
 <li><b>経費の区分で迷うものをリスト化したか</b><span>判断に迷う支出は領収書とメモをそろえたうえで、相談時にまとめて確認できるよう一覧にしておく（⑤参照）</span></li>
 </ul>
 
-<div style="background:var(--accent-soft);border-radius:8px;padding:16px 18px;margin-top:16px;font-size:14.5px">
+<div style="background:var(--accent-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14.5px">
 <strong>この記事の前提です。</strong>ここで紹介した金額や手続きは、一般的な目安と概要であり、売上や節税の効果を保証するものではありません。確定申告が必要かどうか、経費の扱い、申告の種類は、条件や年度で変わります。<strong>最終確認は国税庁の公式情報で行い、不明点は税理士や税務署の相談窓口に相談してください。</strong>このサイトでは価格帯のおすすめは出しておらず、値付けは同ブランド・同年代の「売れた相場」を自分で調べて判断するのが前提です（金額を付けるときは、2,980円・4,580円のように下2桁を「80」に止めるとお得感が出ます）。発送は、ヘビーアウターなどかさばる品は<strong>ゆうパケットポスト</strong>が基本の推奨で、宅配ビニール袋は<strong>A3サイズが基本、Tシャツなど薄手ものだけA4サイズ</strong>です。どの商品を仕入れてどう売るかという<strong>商品判断は、あくまで自己判断</strong>で行ってください。
 </div>
 
-<div style="background:var(--gold-soft);border-radius:8px;padding:16px 18px;margin-top:12px;font-size:14.5px">
+<div style="background:var(--gold-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14.5px">
 <strong>梱包材の記録と買い足しはこちら（PR）。</strong>梱包材は経費として整理する場面が多い消耗品です。購入レシートを残しつつ、ヘビーアウターをゆうパケットポストで送るためのA3サイズの宅配ビニール袋を切らさないよう確認しておきましょう。畳み方と厚さ3cmの収め方は<a href="../packing-guide/">梱包手順の詳説</a>へ。宅配ビニール袋は <a href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで宅配ビニール袋 A3サイズを探す（PR）</a> からも確認できます。
 </div>
 
-<p style="font-size:14px;color:var(--muted);margin:14px 0 0">関連ページ：値付けと値下げの基準は<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>、仕入れる店の回り方は<a href="../sourcing-route-guide/">仕入れの回り方ガイド</a>、出品の入力の型は<a href="../../#template">出品の型</a>、梱包の手順は<a href="../packing-guide/">梱包手順の詳説</a>、取引で困ったときは<a href="../../#faq">トラブル対応FAQ</a>へどうぞ。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">関連ページ：値付けと値下げの基準は<a href="../pricing-guide/">相場・値付けの考え方ガイド</a>、仕入れる店の回り方は<a href="../sourcing-route-guide/">仕入れの回り方ガイド</a>、出品の入力の型は<a href="../../#template">出品の型</a>、梱包の手順は<a href="../packing-guide/">梱包手順の詳説</a>、取引で困ったときは<a href="../../#faq">トラブル対応FAQ</a>へどうぞ。</p>
 </section>
 </main>
 <nav class="guide-pager" aria-label="ガイド間の移動"><a href="../rules-guide/">← メルカリ出品禁止物と規約の注意点ガイド</a><a class="hub" href="../../#guides">ガイド一覧へ</a><span></span></nav>

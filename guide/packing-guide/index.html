@@ -46,13 +46,13 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:var(--accent)}
-.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px 72px}
 h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
-h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h2,.sec>h1{font-size:clamp(25px,4.6vw,36px);margin-bottom:8px}
 h3{font-size:19px}
 .sec{margin-top:64px;scroll-margin-top:76px}
-.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
-.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 24px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:16px}
 .num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
 strong{color:var(--ink)}
 .card p,.card li{color:var(--muted)}
@@ -61,62 +61,62 @@ strong{color:var(--ink)}
 .prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
 .prbar b{color:var(--gold)}
 .topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in{max-width:1080px;margin:0 auto;padding:8px 16px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
 .topnav-in::-webkit-scrollbar{display:none}
-.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
-.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:8px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
 
 /* Hero */
-.hero{padding:38px 0 0}
-.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+.hero{padding:40px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:32px;align-items:center}
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
-.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:16px}
 .hero h1{font-size:clamp(33px,6vw,54px)}
 .hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
-.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 8px}
 .hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
 .hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
-.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
-.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:8px 16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:8px 16px;font-size:13.5px;font-weight:700}
 .chip b{color:var(--hot)}
-.cta-row{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:16px 24px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
 .btn-solid{background:var(--accent);color:var(--accent-ink)}
 .btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
 .btn-ghost{background:transparent;color:var(--accent)}
 
 /* facts */
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:32px}
 @media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.facts{grid-template-columns:1fr}}
-.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 16px;box-shadow:var(--shadow)}
 .fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
-.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+.fact p{margin:8px 0 0;font-size:13px;color:var(--muted)}
 
 /* purpose routes */
-.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.routes{grid-template-columns:1fr}}
-.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
 .route:hover{border-top-color:var(--hot)}
 .route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
-.route h3{margin:8px 0 6px}
+.route h3{margin:8px 0 8px}
 .route p{margin:0;font-size:14px;color:var(--muted)}
-.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+.route.go{margin-top:16px;font-weight:900;color:var(--accent);font-size:14px}
 
 /* level routes */
-.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv{display:inline-flex;align-items:center;gap:8px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 8px;vertical-align:2px;margin-left:8px;white-space:nowrap}
 .lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
 .lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
 .lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
 .lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
-.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:900px){.level-grid{grid-template-columns:1fr}}
 .level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
-.level-head{padding:20px 20px 14px}
+.level-head{padding:24px 24px 16px}
 .level-card.beg .level-head{background:var(--accent-soft)}
 .level-card.int .level-head{background:var(--gold-soft)}
 .level-card.adv .level-head{background:var(--hot-soft)}
@@ -124,12 +124,12 @@ strong{color:var(--ink)}
 .level-card.beg .level-kicker{color:var(--accent)}
 .level-card.int .level-kicker{color:var(--gold)}
 .level-card.adv .level-kicker{color:var(--hot)}
-.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head h3{font-size:22px;margin:8px 0 8px}
 .level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
-.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-body{padding:16px 24px 24px;display:flex;flex-direction:column;flex:1}
 .level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
 .route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
-.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li{counter-increment:rs;position:relative;padding:8px 0 8px 32px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
 .route-steps li:last-child{border-bottom:none}
 .route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
 .level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
@@ -138,39 +138,39 @@ strong{color:var(--ink)}
 .route-steps a{font-weight:700;text-decoration:none}
 .route-steps a:hover{text-decoration:underline}
 .route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:8px 8px}
 .tool-tags a:hover{background:var(--line)}
-.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:16px 16px;font-size:13px;line-height:1.6}
 .level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
-.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:16px 16px;margin-top:16px}
 .level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
 .level-card.int .level-start{background:var(--gold);color:#fff}
 .level-card.adv .level-start{background:var(--hot);color:#fff}
 @media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
-.level-check{margin-top:14px}
-.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-check{margin-top:16px}
+.level-result{margin-top:16px;border-radius:8px;padding:16px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
 .level-result.show{display:block}
 
 /* cards */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 @media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
-.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
 .card h3{margin-bottom:8px}
 .card p,.card li{font-size:14.5px}
-.card ul{margin:8px 0 0;padding-left:20px}
-.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card ul{margin:8px 0 0;padding-left:24px}
+.card .rel{margin:16px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
 .card .rel a{font-weight:700;text-decoration:none}
 .card .rel a:hover{text-decoration:underline}
-.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:8px}
 .tag.g{background:var(--accent-soft);color:var(--accent)}
 .tag.y{background:var(--gold-soft);color:var(--gold)}
 .tag.n{background:var(--surface2);color:var(--muted)}
 
 /* tables */
 table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
-th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th,td{padding:16px 16px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
 th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
 tr:last-child td{border-bottom:none}
 td.m-name{font-weight:900}
@@ -186,60 +186,60 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 }
 
 /* checklist */
-.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
-.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
 .checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .checklist li b{display:block}
 .checklist li span{color:var(--muted);font-size:13.5px}
 .checklist.ng li::before{content:"✕";background:var(--hot)}
 
 /* tools */
-.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool{background:var(--surface);border-radius:12px;padding:24px;box-shadow:var(--shadow);border:1px solid var(--line)}
 .tool h3{margin-bottom:4px}
-.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
-.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
-.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 8px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 8px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:8px 16px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
 .tool textarea{min-height:150px;resize:vertical}
 .count{font-size:13px;color:var(--muted);margin-top:4px}
 .count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
-.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn{margin-top:8px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:8px 16px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
 .copybtn.done{background:var(--accent);color:var(--accent-ink)}
 .copybtn.light{background:var(--surface2);color:var(--ink)}
 .calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
-.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 @media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
 .result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
 .result-box.warn{background:var(--hot-soft)}
 .score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
 .score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
 .seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px 16px;margin-top:8px}
 .cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
 .cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
 .cand .ccount{font-size:12.5px;color:var(--muted)}
 .cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
 .cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.cand .copybtn{margin-top:0;padding:8px 16px;font-size:13px}
 .tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
-.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:8px}
 
 /* flow */
 .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
-.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 16px;font-weight:700}
 .flow.arr{color:var(--muted)}
 
 /* goods */
-.good{display:flex;flex-direction:column;gap:7px}
+.good{display:flex;flex-direction:column;gap:8px}
 .good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
-.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 8px;color:var(--ink)}
 .good.price-note{font-size:12.5px;color:var(--muted)}
-.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:16px 16px;font-size:14.5px;text-align:center}
 .aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
 @media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
-.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta{display:block;margin-top:16px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:16px 24px 16px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
 .adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
 .adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
 .adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
@@ -247,48 +247,48 @@ table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-w
 .adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
 @media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
 @media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
-.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
-.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
-code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:16px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 8px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:16px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:8px;font-family:var(--mono)}
 .starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
 .starter h3{color:var(--bg)}
 .starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
 .starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
-.starter ol{margin:10px 0;padding-left:22px}
+.starter ol{margin:8px 0;padding-left:24px}
 
 /* steps / timeline */
-.steps{display:grid;gap:12px;counter-reset:st}
-.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.steps{display:grid;gap:16px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:16px 16px 16px 64px;position:relative;box-shadow:var(--shadow)}
 .step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
 .step-card h3{margin-bottom:4px}
 .step-card p{margin:0;font-size:14.5px;color:var(--muted)}
 .week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
 @media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.week{grid-template-columns:1fr}}
-.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day{background:var(--surface);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
 .day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
-.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day h4{margin:8px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
 .day p{margin:0;font-size:12.5px;color:var(--muted)}
 
 /* FAQ */
-details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
-details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:8px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 16px;font-size:15.5px;list-style:none}
 details.faq summary::-webkit-details-marker{display:none}
 details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
 details.faq[open] summary::after{content:"−"}
-details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+details.faq.a{padding:0 16px 16px;font-size:14.5px;color:var(--muted)}
 
 /* reply templates */
-.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+.reply{background:var(--surface2);border-radius:8px;padding:16px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
 
 /* bottom CTA */
-.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
-.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
-@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:8px 16px;display:none;gap:8px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:8px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:56px}}
 @media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
 
-footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
-.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:24px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:24px}
 .advice h3{margin-bottom:8px}
 .advice p,.advice li{font-size:14.5px}
 </style>
@@ -297,12 +297,24 @@ footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-si
 <link rel="sitemap" type="application/xml" href="https://sedori-lab.github.io/sedorinouhau/sitemap.xml">
 <style>
 .topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
-.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb{font-size:13px;color:var(--muted);margin:24px 0 0}
 .breadcrumb a{color:inherit}
-.guide-group{margin:26px 0 8px;font-size:15px}
-.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
-.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-group{margin:24px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin:32px 0 8px}
+.guide-pager a{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
 .guide-pager .hub{font-weight:700}
+
+/* AIっぽさ対策: 色は1色+濃淡、影なしの控えめなカード */
+:root{--hot:#0b6b57;--hot-soft:#e2efe9;--gold:#5c6862;--gold-soft:#eceee6;--shadow:none}
+@media (prefers-color-scheme: dark){:root{--hot:#3ec7a5;--hot-soft:#1d2f2a;--gold:#a7b3ac;--gold-soft:#262e2a;--shadow:none}}
+.card,.fact,.route,.checklist li,.step-card,.day,details.faq,table,.hero-photo{border:1px solid var(--line)}
+.fact{border-radius:var(--radius)}
+.adv-cta,.adv-cta:active{box-shadow:none;border-radius:8px}
+.prbar b{color:inherit}
+.topnav a.cta,.btn-hot,.aff-link,.bottom-cta a{color:var(--accent-ink)}
+.num::after{display:none}
+.sec>.lv:first-child,.num+.lv{margin-left:0}
+.sec>.lv:first-child{margin-left:0}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"メルカリ梱包方法の詳説","description":"「メルカリ 梱包 方法」「服 梱包」「ゆうパケットポスト 梱包」で探す人がつまずくのは、発送方法の選び方そのものよりも、実際に手を動かす順番です。","inLanguage":"ja","image":"https://sedori-lab.github.io/sedorinouhau/hero.jpg","datePublished":"2026-11-09","dateModified":"2026-12-14","author":{"@type":"Organization","name":"せどりノウハウ","url":"https://sedori-lab.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://sedori-lab.github.io/sedorinouhau/favicon.jpg"}},"mainEntityOfPage":"https://sedori-lab.github.io/sedorinouhau/guide/packing-guide/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"せどりノウハウ","item":"https://sedori-lab.github.io/sedorinouhau/"},{"@type":"ListItem","position":2,"name":"実践ガイド一覧","item":"https://sedori-lab.github.io/sedorinouhau/#guides"},{"@type":"ListItem","position":3,"name":"メルカリ梱包方法の詳説","item":"https://sedori-lab.github.io/sedorinouhau/guide/packing-guide/"}]}]}</script>
 <!-- Google tag (gtag.js) -->
@@ -368,12 +380,11 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="wrap">
 <nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">せどりノウハウ</a> › <a href="../../#guides">実践ガイド一覧</a> › 発送・梱包 › メルカリ梱包方法の詳説</nav>
 <main>
-<section class="sec" style="margin-top:26px" id="packing-guide">
-<span class="num">GUIDE ― PACKING GUIDE</span><span class="lv lv-b">初心者</span><span class="lv lv-all">全レベル</span>
-<h1>メルカリ梱包方法の詳説 ― 服の梱包手順と、ゆうパケットポスト梱包のコツ</h1>
+<section class="sec" style="margin-top:24px" id="packing-guide"><span class="lv lv-b">初心者</span><span class="lv lv-all">全レベル</span>
+<h1>メルカリ梱包方法の詳説</h1>
 <p class="sec-lead">「メルカリ 梱包 方法」「服 梱包」「ゆうパケットポスト 梱包」で探す人がつまずくのは、発送方法の選び方そのものよりも、<strong>実際に手を動かす順番</strong>です。下準備を省くとシワやニオイで評価が下がり、たたみ方を間違えると厚さ3cmを超えて投函できません。ここでは、売れた服を手に取ってからポストへ入れるまでの手順だけに絞って、1つずつ詳しく解説します。どの発送方法にするかの判断は<a href="../../#shipping">発送方法アドバイザー</a>、資材選びは<a href="../../#goods">便利グッズ</a>、送料を差し引いた利益の確認は<a href="../../#sourcing">利益かんたん計算機</a>をあわせて使ってください。</p>
 
-<div class="flow" aria-label="服の梱包の全体の流れ" style="margin:0 0 18px">
+<div class="flow" aria-label="服の梱包の全体の流れ" style="margin:0 0 16px">
 <span class="step">下準備（シワ・ニオイ）</span><span class="arr">→</span>
 <span class="step">OPP袋で防水</span><span class="arr">→</span>
 <span class="step">たたんで厚さ3cm以内</span><span class="arr">→</span>
@@ -382,7 +393,7 @@ gtag('config', 'G-B7TS0MES9X');
 <span class="step">最終チェック後に投函</span>
 </div>
 
-<figure style="margin:0 0 20px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;box-shadow:var(--shadow)" aria-label="ゆうパケットポストのサイズ制限の図解">
+<figure style="margin:0 0 24px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:var(--shadow)" aria-label="ゆうパケットポストのサイズ制限の図解">
 <svg viewBox="0 0 720 190" role="img" aria-labelledby="pg-svg-title pg-svg-desc" style="width:100%;height:auto;display:block">
 <title id="pg-svg-title">ゆうパケットポストのサイズ制限の概念図</title>
 <desc id="pg-svg-desc">宅配ビニール袋の長辺34センチ以内、3辺合計60センチ以内、厚さ3センチ以内、重さ2キロ以内を示す抽象図</desc>
@@ -409,7 +420,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card">
 <h3>発送前の下準備 ― シワ・ニオイのチェックと整え方</h3>
 <p>梱包は「入れる作業」の前に決まります。まず平らな場所に服を広げ、明るい光の下でシワ・ニオイ・汚れ・ほつれを最終確認してください。出品写真を撮ったときから状態が変わっていないか、ポケットに何か残っていないかもここで見ます。</p>
-<ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li><strong>シワ：</strong>衣類スチーマーを当てるか、霧吹きで軽く湿らせてハンガーに吊るし、自然に伸ばす。折り目が強い綿素材は、低温アイロン＋当て布が確実です</li>
 <li><strong>ニオイ：</strong>風通しのよい場所で数時間陰干しするのが基本。消臭スプレーを使うなら無香料タイプを少量だけ。香りの強い柔軟剤や香水でのごまかしは、受け取った側の印象が悪く、クレームの原因になります</li>
 <li><strong>細部の整え：</strong>ボタンは留め、ファスナーは閉め、紐ものは軽く結んでおくと、袋の中で絡まず形も崩れません。毛玉や糸のほつれが目立つ場合は、この段階で取っておきます</li>
@@ -420,7 +431,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card">
 <h3>OPP袋に入れる ― 防水・汚れ防止の手順</h3>
 <p>整えた服は、いきなり宅配ビニール袋に入れず、まずOPP袋（透明のビニール袋）に入れます。これが服の梱包で一番効く防水・汚れ防止の一手です。輸送中に雨が染みたり、袋の内側の印刷や汚れが服へ移ったりする事故を、内側の1枚で防ぎます。</p>
-<ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li>袋のサイズは、服を軽くたたんだ状態で無理なく入る大きさを選ぶ。小さすぎると角が突っ張って破れやすく、大きすぎると中で泳いでシワになります</li>
 <li>入れたら、封をする前に袋の上から手で押さえて<strong>空気を抜く</strong>。空気が残るとそのまま厚みになり、次の工程の「厚さ3cm」で不利になります</li>
 <li>封口はテープ付きタイプならそのまま、なければ透明テープで1か所しっかり留める。何重にも巻く必要はありません</li>
@@ -431,7 +442,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card">
 <h3>たたみ方と、厚さ3cm以内に収めるコツ</h3>
 <p>ゆうパケットポスト梱包の山場です。ポイントは「小さくたたむ」ではなく、<strong>厚い部分を分散させて、全体を均一に薄くする</strong>ことです。1か所だけ盛り上がると、その一番厚い場所で3cm判定されます。</p>
-<ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li><strong>基本のたたみ方：</strong>ファスナー・ボタンを閉める → 袖は背中側へ折る → 両脇を内側へ折る → 裾から2〜3回折り返す。フードや襟は潰さず、平らに寝かせて重ねます</li>
 <li><strong>厚い部分を分散：</strong>ポケット、ボタンの列、フードの付け根など厚みが出る部分が、折り重なって同じ場所に集まらないよう、折る位置を少しずつずらします</li>
 <li><strong>アイテム別：</strong>スウェット・パーカーは袖を交差させず背中で平行に置くと薄くなります。ニットは無理に圧縮すると型崩れするので、折り回数を減らして面積で稼ぐのが無難です。ダウンは手で押さえて空気を逃がしながら、ゆっくり畳みます</li>
@@ -443,21 +454,21 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card">
 <h3>宅配ビニール袋に入れる ― A3が基本、薄手ものはA4</h3>
 <p>OPP袋に入れた服を、最後に宅配ビニール袋へ移します。特にダウンや厚手コートなどのヘビーアウターは、段ボールではなく<strong>ゆうパケットポストで送るのが基本</strong>で、そのためにはアウターが丸ごと入る宅配ビニール袋が欠かせません。袋のサイズ選びを間違えると、入らない・厚さが収まらない・長辺が超える、のいずれかで止まります。</p>
-<ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li><strong>厚手・かさばるものはA3サイズが基本：</strong>ダウン、厚手コート、ボア・フリース、スウェット、パーカー、ジャケット類はA3サイズの袋を使います。迷ったらA3です</li>
 <li><strong>薄手ものはA4サイズ：</strong>Tシャツ、ロンT、薄手シャツなど、畳めば小さくなるものだけA4サイズで十分。A3では袋が余ってかさばり、厚みの判定でも損をします</li>
 <li><strong>A3袋の余りは折り返す：</strong>A3サイズの袋はそのままだと長辺が34cmを超えることがあります。服を入れたら袋の余った部分を折り返し、<strong>長辺が34cm以内</strong>に収まる形に整えてから封をしてください。折り返し位置で厚みが二重になるので、一番厚い部分がどこになるかも合わせて確認します</li>
 <li>入れた後は、袋の上から全体を手で押さえて残った空気を抜き、形を平らに整える。角に空気が溜まったままだと、見た目以上に厚く判定されやすくなります</li>
 <li>袋は厚みのある素材・テープ付きのタイプだと、雨や引っかけにも強く安心です。常備の考え方は<a href="../../#goods">便利グッズ</a>の「最初に揃える3点」も参考にしてください</li>
 </ul>
-<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:12px">Amazonで「宅配ビニール袋 A3サイズ」を探す<small>PR ― ヘビーアウターのゆうパケットポスト梱包用・基本サイズ／価格はリンク先で確認</small></a>
-<p style="margin:10px 0 0;font-size:14px">Tシャツなどの薄手もの用はこちら：<a href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで「宅配ビニール袋 A4サイズ」を探す（PR）</a></p>
+<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:16px">Amazonで「宅配ビニール袋 A3サイズ」を探す<small>PR ― ヘビーアウターのゆうパケットポスト梱包用・基本サイズ／価格はリンク先で確認</small></a>
+<p style="margin:8px 0 0;font-size:14px">Tシャツなどの薄手もの用はこちら：<a href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A4%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener">Amazonで「宅配ビニール袋 A4サイズ」を探す（PR）</a></p>
 </div>
 
 <div class="step-card">
 <h3>テープ止めと、送り状・ラベルの貼り方</h3>
 <p>封の仕方とラベルの貼り位置は、地味ですが事故率に直結します。輸送中に封が開く、ラベルが読み取れない、といったトラブルは、ほぼこの工程の甘さが原因です。</p>
-<ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li><strong>封口：</strong>袋のフラップ（粘着部分）をまっすぐ閉じ、上から手でしっかり押さえて密着させる。浮きやすい両端は、透明テープで小さく補強しておくと安心です</li>
 <li><strong>折り返し部分：</strong>A3袋の余りを折り返した箇所は、テープで2か所留めて戻らないように固定する。留めが甘いと輸送中に広がり、長辺34cmを超えた形になってしまいます</li>
 <li><strong>ラベル・シールの位置：</strong>発送に必要なシールやラベルは、袋の継ぎ目や折り返しの段差を避け、<strong>平らでシワのない面</strong>に貼ります。バーコードやQRの上にテープを重ねたり、曲面に貼って文字が歪んだりすると、読み取りエラーで受付が止まります</li>
@@ -469,7 +480,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card">
 <h3>発送前の最終チェック ― サイズ制限と「厚さ3cm」</h3>
 <p>投函する前に、ゆうパケットポストのサイズ制限を4項目ともう一度実測で確認します。測るのは「入れた直後」ではなく、テープ止めまで終えた完成形です。</p>
-<div class="tbl-scroll" style="margin-top:10px"><table>
+<div class="tbl-scroll" style="margin-top:8px"><table>
 <thead><tr><th>チェック項目</th><th>制限</th><th>測り方・注意点</th></tr></thead>
 <tbody>
 <tr><td class="m-name">3辺合計</td><td>60cm以内</td><td>縦＋横＋厚さの合計。折り返した状態で測る</td></tr>
@@ -477,7 +488,7 @@ gtag('config', 'G-B7TS0MES9X');
 <tr><td class="m-name">厚さ</td><td><span class="rec">3cm以内</span></td><td>一番厚い場所で測る。<strong>4項目の中で一番の制約</strong>で、衣類がひっかかるのはほぼこれ</td></tr>
 <tr><td class="m-name">重さ</td><td>2kg以内</td><td>袋・資材込みの総重量。キッチンスケールで量る</td></tr>
 </tbody></table></div>
-<ul style="margin:10px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li>厚さは「押せば入る」ではなく、置いた状態で3cm以内かどうかで判断する。投函口に入っても、計測で超えていれば戻ってくることがあります</li>
 <li>重さは衣類単体ではなく、OPP袋・宅配ビニール袋・同梱物まで含めた総重量です。アウター＋付属品のまとめ梱包は特に注意してください</li>
 <li>どれか1つでも超える場合は、たたみ直しで収まらないか先に試し、それでも無理なら上位の発送方法へ切り替えます。その際は<a href="../../#sourcing">利益かんたん計算機</a>で送料を差し引き直し、赤字にならないか確認してから発送してください</li>
@@ -487,7 +498,7 @@ gtag('config', 'G-B7TS0MES9X');
 <div class="step-card">
 <h3>雨濡れ・破損を防ぐための注意点</h3>
 <p>最後に、届くまでのリスクを潰します。衣類の発送トラブルは「濡れた」「破れた」「中身が傷んだ」の3つに集約されます。</p>
-<ul style="margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--muted)">
+<ul style="margin:8px 0 0;padding-left:24px;font-size:14.5px;color:var(--muted)">
 <li><strong>雨濡れ対策：</strong>内側のOPP袋＋外側の宅配ビニール袋の二重構造が基本。雨の日や梅雨時は、OPP袋の封口を普段より丁寧に閉じ、外袋の継ぎ目が上を向かない形で封をします。段ボールで送る場合も、中の衣類は必ずビニール袋に入れてください</li>
 <li><strong>破れ対策：</strong>袋に対して中身を詰め込みすぎないこと。パンパンの袋は角から裂けます。金具・ボタン・ジップの引き手など硬い部分は、薄紙やプチプチで覆ってから袋に入れると、外袋を内側から傷つけません</li>
 <li><strong>汚れ・色移り対策：</strong>濃色の服と淡色の服を同梱するときは、1点ずつOPP袋に分ける。濡れた状態での色移りは、乾いた状態よりずっと起きやすくなります</li>
@@ -498,11 +509,11 @@ gtag('config', 'G-B7TS0MES9X');
 
 </div>
 
-<div style="background:var(--hot-soft);border-radius:8px;padding:16px 18px;margin-top:16px;font-size:14.5px">
+<div style="background:var(--hot-soft);border-radius:8px;padding:16px 16px;margin-top:16px;font-size:14.5px">
 <strong>価格と判断についての前提です。</strong>この記事では価格帯のおすすめは出しません。値付けは、同ブランド・同年代の「売れた相場」を自分で調べて判断するのが前提で、金額を付けるときは下2桁を「80」に止める（例：2,980円、4,580円）とお得感が出ます。また、どの服を仕入れてどう売るかという<strong>商品判断は、あくまで自己判断</strong>です。この手順は梱包作業の参考情報であり、配送の可否や評価を保証するものではありません。サイズ制限・料金などの条件は変わることがあるため、発送前にメルカリ／日本郵便の公式情報で最新の内容を確認してください。
 </div>
 
-<p style="font-size:14px;color:var(--muted);margin:14px 0 0">関連ページ：発送方法そのものの選び直しは<a href="../../#shipping">発送方法と梱包の選び方（発送方法アドバイザー）</a>、宅配ビニール袋やOPP袋などの資材は<a href="../../#goods">便利グッズ（PR）</a>、発送方法を変えたときの利益確認は<a href="../../#sourcing">利益かんたん計算機</a>へどうぞ。</p>
+<p style="font-size:14px;color:var(--muted);margin:16px 0 0">関連ページ：発送方法そのものの選び直しは<a href="../../#shipping">発送方法と梱包の選び方（発送方法アドバイザー）</a>、宅配ビニール袋やOPP袋などの資材は<a href="../../#goods">便利グッズ（PR）</a>、発送方法を変えたときの利益確認は<a href="../../#sourcing">利益かんたん計算機</a>へどうぞ。</p>
 </section>
 </main>
 <nav class="guide-pager" aria-label="ガイド間の移動"><span></span><a class="hub" href="../../#guides">ガイド一覧へ</a><a href="../shipping-method-guide/">発送方法の選び方ガイド →</a></nav>
