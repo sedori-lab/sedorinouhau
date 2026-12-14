@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="「メルカリ 発送 トラブル」で検索する場面は、だいたい慌てています。ゆうパケットポストの厚さオーバーで荷物が戻ってきた、追跡が動かない、届いた商品が濡れていた——どれも、落ち着いて順番に確認すれば大半は収まります。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="せどりノウハウ">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="せどりノウハウ">
+<meta property="og:title" content="メルカリ発送トラブル事例と対処法 ― 厚さオーバー・配送遅延・破損補償の確認手順｜せどりノウハウ">
+<meta property="og:description" content="「メルカリ 発送 トラブル」で検索する場面は、だいたい慌てています。ゆうパケットポストの厚さオーバーで荷物が戻ってきた、追跡が動かない、届いた商品が濡れていた——どれも、落ち着いて順番に確認すれば大半は収まります。">
+<meta property="og:image" content="https://asagotoh0-rgb.github.io/sedorinouhau/hero.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="720">
+<meta property="og:image:alt" content="古着店の店内。年代物のシャツやジャケットがラックに並ぶ様子">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="メルカリ発送トラブル事例と対処法 ― 厚さオーバー・配送遅延・破損補償の確認手順｜せどりノウハウ">
+<meta name="twitter:description" content="「メルカリ 発送 トラブル」で検索する場面は、だいたい慌てています。ゆうパケットポストの厚さオーバーで荷物が戻ってきた、追跡が動かない、届いた商品が濡れていた——どれも、落ち着いて順番に確認すれば大半は収まります。">
+<meta name="twitter:image" content="https://asagotoh0-rgb.github.io/sedorinouhau/hero.jpg">
+<meta name="twitter:image:alt" content="古着店の店内。年代物のシャツやジャケットがラックに並ぶ様子">
+<link rel="icon" type="image/jpeg" sizes="192x192" href="https://asagotoh0-rgb.github.io/sedorinouhau/favicon.jpg">
+<link rel="apple-touch-icon" sizes="192x192" href="https://asagotoh0-rgb.github.io/sedorinouhau/favicon.jpg">
+<title>メルカリ発送トラブル事例と対処法 ― 厚さオーバー・配送遅延・破損補償の確認手順｜せどりノウハウ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Shippori+Mincho+B1:wght@700;800&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--bg:#f4f4ef; --surface:#fffdf8; --surface2:#eceee6; --ink:#1a2220; --muted:#5c6862;
+--line:#d8ddd2; --accent:#0b6b57; --accent-ink:#fff; --accent-soft:#e2efe9;
+--hot:#c7431d; --hot-soft:#fbeae3; --gold:#9a720e; --gold-soft:#f7eecb;
+--radius:10px; --shadow:0 2px 6px rgba(26,34,32,.06),0 14px 34px rgba(26,34,32,.07);
+--mono:"IBM Plex Mono",monospace;
+}
+@media (prefers-color-scheme: dark){
+:root{--bg:#111613; --surface:#1b211e; --surface2:#262e2a; --ink:#eef2ee; --muted:#a7b3ac;
+--line:#2f3a35; --accent:#3ec7a5; --accent-ink:#0a1512; --accent-soft:#1d2f2a;
+--hot:#ff8563; --hot-soft:#34221c; --gold:#e2ba45; --gold-soft:#2f2a17; --shadow:0 14px 34px rgba(0,0,0,.4);}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans JP",system-ui,sans-serif;line-height:1.8;font-size:16px;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 72px}
+h1,h2,h3{font-family:"Shippori Mincho B1",serif;line-height:1.4;margin:0;font-weight:800}
+h2{font-size:clamp(25px,4.6vw,36px);margin-bottom:10px}
+h3{font-size:19px}
+.sec{margin-top:64px;scroll-margin-top:76px}
+.sec-lead{color:var(--muted);max-width:740px;margin:0 0 22px;font-size:15.5px}
+.num{display:inline-flex;align-items:center;gap:8px;font-family:var(--mono);font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--accent);margin-bottom:12px}
+.num::after{content:"";width:44px;height:1.5px;background:var(--accent);display:inline-block}
+strong{color:var(--ink)}
+.card p,.card li{color:var(--muted)}
+
+/* PR bar + sticky nav */
+.prbar{background:var(--ink);color:var(--bg);font-size:12.5px;padding:8px 16px;text-align:center}
+.prbar b{color:var(--gold)}
+.topnav{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.topnav-in{max-width:1080px;margin:0 auto;padding:9px 18px;display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none}
+.topnav-in::-webkit-scrollbar{display:none}
+.topnav .brand{flex-shrink:0;color:var(--ink);text-decoration:none;font-family:"Shippori Mincho B1",serif;font-weight:800;font-size:16px;white-space:nowrap;margin-right:6px}
+.topnav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.topnav a.cta{background:var(--hot);border-color:var(--hot);color:#fff}
+@media (prefers-color-scheme: dark){.topnav a.cta{color:#1c0f0a}}
+
+/* Hero */
+.hero{padding:38px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr.98fr;gap:30px;align-items:center}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}}
+.hero.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.14em;color:var(--hot);font-weight:600;margin-bottom:12px}
+.hero h1{font-size:clamp(33px,6vw,54px)}
+.hero h1 em{font-style:normal;color:var(--hot);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--gold)}
+.hero p.lead{font-size:16.5px;color:var(--muted);margin:16px 0 6px}
+.hero-photo{border-radius:6px;overflow:hidden;box-shadow:var(--shadow);margin:0;border:1px solid var(--line)}
+.hero-photo img{aspect-ratio:5/3;object-fit:cover;width:100%}
+.hero-photo figcaption{font-size:12px;color:var(--muted);background:var(--surface);padding:9px 13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:6px 12px;font-size:13.5px;font-weight:700}
+.chip b{color:var(--hot)}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:8px;padding:13px 21px;font-size:15px;border:1.5px solid var(--accent);cursor:pointer;font-family:inherit}
+.btn-solid{background:var(--accent);color:var(--accent-ink)}
+.btn-hot{background:var(--hot);border-color:var(--hot);color:#fff}
+@media (prefers-color-scheme: dark){.btn-hot{color:#1c0f0a}}
+.btn-ghost{background:transparent;color:var(--accent)}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
+@media(max-width:860px){.facts{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--surface);border-top:3px solid var(--accent);border-radius:0 0 var(--radius) var(--radius);padding:16px 18px;box-shadow:var(--shadow)}
+.fact.big{font-family:"Shippori Mincho B1";font-size:24px;font-weight:800;color:var(--accent);line-height:1.3}
+.fact p{margin:6px 0 0;font-size:13px;color:var(--muted)}
+
+/* purpose routes */
+.routes{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:860px){.routes{grid-template-columns:1fr}}
+.route{background:var(--surface);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);text-decoration:none;color:var(--ink);display:block;border-top:4px solid var(--line)}
+.route:hover{border-top-color:var(--hot)}
+.route.who{font-family:var(--mono);font-size:12px;color:var(--hot);font-weight:600;letter-spacing:.08em}
+.route h3{margin:8px 0 6px}
+.route p{margin:0;font-size:14px;color:var(--muted)}
+.route.go{margin-top:12px;font-weight:900;color:var(--accent);font-size:14px}
+
+/* level routes */
+.lv{display:inline-flex;align-items:center;gap:5px;font-family:"Noto Sans JP",sans-serif;font-size:11px;font-weight:900;letter-spacing:.04em;border-radius:999px;padding:3px 9px;vertical-align:2px;margin-left:8px;white-space:nowrap}
+.lv-b{background:var(--accent-soft);color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent)}
+.lv-i{background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent)}
+.lv-a{background:var(--hot-soft);color:var(--hot);border:1px solid color-mix(in srgb,var(--hot) 28%,transparent)}
+.lv-all{background:var(--surface2);color:var(--muted);border:1px solid var(--line)}
+.level-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.level-grid{grid-template-columns:1fr}}
+.level-card{background:var(--surface);border-radius:12px;padding:0;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;border:1px solid var(--line)}
+.level-head{padding:20px 20px 14px}
+.level-card.beg .level-head{background:var(--accent-soft)}
+.level-card.int .level-head{background:var(--gold-soft)}
+.level-card.adv .level-head{background:var(--hot-soft)}
+.level-kicker{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.12em}
+.level-card.beg .level-kicker{color:var(--accent)}
+.level-card.int .level-kicker{color:var(--gold)}
+.level-card.adv .level-kicker{color:var(--hot)}
+.level-head h3{font-size:22px;margin:6px 0 6px}
+.level-head p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.65}
+.level-body{padding:16px 20px 20px;display:flex;flex-direction:column;flex:1}
+.level-label{font-size:11.5px;font-weight:900;letter-spacing:.08em;color:var(--muted);margin:0 0 8px}
+.route-steps{list-style:none;margin:0 0 16px;padding:0;counter-reset:rs;display:grid;gap:0}
+.route-steps li{counter-increment:rs;position:relative;padding:9px 0 9px 34px;border-bottom:1px dashed var(--line);font-size:14px;line-height:1.55}
+.route-steps li:last-child{border-bottom:none}
+.route-steps li::before{content:counter(rs);position:absolute;left:0;top:9px;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--bg);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
+.level-card.beg .route-steps li::before{background:var(--accent);color:var(--accent-ink)}
+.level-card.int .route-steps li::before{background:var(--gold);color:#fff}
+.level-card.adv .route-steps li::before{background:var(--hot);color:#fff}
+.route-steps a{font-weight:700;text-decoration:none}
+.route-steps a:hover{text-decoration:underline}
+.route-steps span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
+.tool-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tool-tags a{font-size:12px;font-weight:700;text-decoration:none;background:var(--surface2);color:var(--ink);border-radius:999px;padding:5px 10px}
+.tool-tags a:hover{background:var(--line)}
+.level-goal{margin-top:auto;background:var(--bg);border-radius:8px;padding:12px 13px;font-size:13px;line-height:1.6}
+.level-goal b{display:block;font-size:12px;letter-spacing:.06em;margin-bottom:3px}
+.level-start{display:block;text-align:center;text-decoration:none;font-weight:900;font-size:14.5px;border-radius:8px;padding:12px 14px;margin-top:12px}
+.level-card.beg .level-start{background:var(--accent);color:var(--accent-ink)}
+.level-card.int .level-start{background:var(--gold);color:#fff}
+.level-card.adv .level-start{background:var(--hot);color:#fff}
+@media (prefers-color-scheme: dark){.level-card.int .level-start,.level-card.adv .level-start{color:#1c1206} .level-card.int .route-steps li::before,.level-card.adv .route-steps li::before{color:#1c1206}}
+.level-check{margin-top:14px}
+.level-result{margin-top:12px;border-radius:8px;padding:14px 16px;font-size:14.5px;background:var(--accent-soft);display:none}
+.level-result.show{display:block}
+
+/* cards */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
+.card{background:var(--surface);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.card h3{margin-bottom:8px}
+.card p,.card li{font-size:14.5px}
+.card ul{margin:8px 0 0;padding-left:20px}
+.card .rel{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted);line-height:1.7}
+.card .rel a{font-weight:700;text-decoration:none}
+.card .rel a:hover{text-decoration:underline}
+.tag{display:inline-block;font-size:11.5px;font-weight:900;letter-spacing:.05em;background:var(--hot-soft);color:var(--hot);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.tag.g{background:var(--accent-soft);color:var(--accent)}
+.tag.y{background:var(--gold-soft);color:var(--gold)}
+.tag.n{background:var(--surface2);color:var(--muted)}
+
+/* tables */
+table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:14.5px}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface2);font-size:12.5px;letter-spacing:.04em}
+tr:last-child td{border-bottom:none}
+td.m-name{font-weight:900}
+.rec{color:var(--hot);font-weight:900}
+.mono{font-family:var(--mono);font-size:13px}
+@media(max-width:700px){
+table.resp,table.resp thead,table.resp tbody,table.resp tr,table.resp td{display:block}
+table.resp thead{display:none}
+table.resp tr{border-bottom:8px solid var(--bg);padding:8px 0}
+table.resp td{border-bottom:1px dashed var(--line)}
+table.resp td::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:900;color:var(--muted);letter-spacing:.08em}
+.tbl-scroll{overflow-x:auto}
+}
+
+/* checklist */
+.checklist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.checklist li{background:var(--surface);border-radius:var(--radius);padding:14px 16px 14px 48px;position:relative;box-shadow:var(--shadow);font-size:15px}
+.checklist li::before{content:"✓";position:absolute;left:15px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:900;display:flex;align-items:center;justify-content:center}
+.checklist li b{display:block}
+.checklist li span{color:var(--muted);font-size:13.5px}
+.checklist.ng li::before{content:"✕";background:var(--hot)}
+
+/* tools */
+.tool{background:var(--surface);border-radius:12px;padding:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.tool h3{margin-bottom:4px}
+.tool.sub{color:var(--muted);font-size:14px;margin:0 0 6px}
+.tool label{font-weight:700;font-size:14px;display:block;margin:16px 0 6px}
+.tool input[type=text],.tool textarea,.tool input[type=number],.tool input[type=date],.tool select{width:100%;border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;font-size:15px;background:var(--bg);color:var(--ink)}
+.tool textarea{min-height:150px;resize:vertical}
+.count{font-size:13px;color:var(--muted);margin-top:4px}
+.count b.over{color:var(--hot)}.count b.good{color:var(--accent)}
+.copybtn{margin-top:10px;background:var(--ink);color:var(--bg);border:none;border-radius:8px;padding:10px 18px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.copybtn.done{background:var(--accent);color:var(--accent-ink)}
+.copybtn.light{background:var(--surface2);color:var(--ink)}
+.calc-out{background:var(--gold-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
+.calc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.calc-grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:700px){.calc-grid,.calc-grid4{grid-template-columns:1fr 1fr}}
+.result-box{background:var(--accent-soft);border-radius:8px;padding:16px;margin-top:16px;font-size:15px}
+.result-box.warn{background:var(--hot-soft)}
+.score-bar{height:10px;background:var(--surface2);border-radius:99px;overflow:hidden;margin-top:8px}
+.score-bar i{display:block;height:100%;background:var(--accent);transition:width.3s}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.seg button{font:inherit;font-size:13.5px;font-weight:700;padding:8px 13px;border-radius:999px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.cand{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-top:10px}
+.cand .cname{font-size:11.5px;font-weight:900;color:var(--accent);letter-spacing:.06em}
+.cand .ctitle{font-family:var(--mono);font-size:15.5px;margin:4px 0 2px;word-break:break-word}
+.cand .ccount{font-size:12.5px;color:var(--muted)}
+.cand .ccount b.over{color:var(--hot)}.cand .ccount b.good{color:var(--accent)}
+.cand .cbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.cand .copybtn{margin-top:0;padding:8px 14px;font-size:13px}
+.tb-group-label{font-weight:700;font-size:14px;margin:16px 0 2px}
+.tb-group-label span{font-weight:500;font-size:12px;color:var(--muted);margin-left:6px}
+
+/* flow */
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px;font-size:14px}
+.flow.step{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 13px;font-weight:700}
+.flow.arr{color:var(--muted)}
+
+/* goods */
+.good{display:flex;flex-direction:column;gap:7px}
+.good.rank{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--gold)}
+.good.scene{font-size:13px;background:var(--surface2);border-radius:6px;padding:8px 10px;color:var(--ink)}
+.good.price-note{font-size:12.5px;color:var(--muted)}
+.aff-link{display:block;margin-top:auto;background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:12px 16px;font-size:14.5px;text-align:center}
+.aff-link small{display:block;font-weight:500;font-size:11.5px;opacity:.85}
+@media (prefers-color-scheme: dark){.aff-link{color:#220f08}}
+.adv-cta{display:block;margin-top:14px;background:var(--hot);color:#fff;text-decoration:none;text-align:center;padding:17px 20px 15px;border-radius:999px;box-shadow:0 5px 0 rgba(0,0,0,.28),0 14px 26px rgba(199,67,29,.32);transition:transform .12s ease,box-shadow .12s ease,filter .12s ease}
+.adv-cta .adv-main{display:block;font-weight:900;font-size:17.5px;line-height:1.4;letter-spacing:.02em}
+.adv-cta .adv-main .arr{display:inline-block;font-size:21px;line-height:1;margin-left:4px;vertical-align:-2px}
+.adv-cta .adv-sub{display:block;font-size:12px;font-weight:600;opacity:.92;margin-top:3px}
+@media(hover:hover){.adv-cta:hover{filter:brightness(1.07)}}
+.adv-cta:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(0,0,0,.28),0 7px 14px rgba(199,67,29,.28)}
+@media (prefers-color-scheme: dark){.adv-cta{color:#220f08;box-shadow:0 5px 0 rgba(0,0,0,.5),0 14px 26px rgba(0,0,0,.45)} .adv-cta:active{box-shadow:0 2px 0 rgba(0,0,0,.5),0 7px 14px rgba(0,0,0,.4)}}
+@media (prefers-reduced-motion: reduce){.adv-cta{transition:none}}
+.aff-note{background:var(--gold-soft);border-radius:var(--radius);padding:18px;font-size:14px;margin-bottom:16px}
+.aff-note code{background:var(--surface);padding:2px 7px;border-radius:5px;font-size:13px;word-break:break-all}
+code.block{display:block;background:var(--ink);color:var(--bg);border-radius:8px;padding:14px;font-size:13px;white-space:pre-wrap;word-break:break-all;margin-top:10px;font-family:var(--mono)}
+.starter{background:var(--ink);color:var(--bg);border-radius:12px;padding:24px;margin-bottom:16px}
+.starter h3{color:var(--bg)}
+.starter p,.starter li{color:color-mix(in srgb,var(--bg) 78%,transparent);font-size:14.5px}
+.starter.btn{border-color:var(--gold);color:var(--gold);background:transparent}
+.starter ol{margin:10px 0;padding-left:22px}
+
+/* steps / timeline */
+.steps{display:grid;gap:12px;counter-reset:st}
+.step-card{background:var(--surface);border-radius:var(--radius);padding:18px 18px 18px 64px;position:relative;box-shadow:var(--shadow)}
+.step-card::before{counter-increment:st;content:counter(st);position:absolute;left:16px;top:16px;width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:17px}
+.step-card h3{margin-bottom:4px}
+.step-card p{margin:0;font-size:14.5px;color:var(--muted)}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+@media(max-width:860px){.week{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.week{grid-template-columns:1fr}}
+.day{background:var(--surface);border-radius:var(--radius);padding:14px;box-shadow:var(--shadow)}
+.day.d{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--accent)}
+.day h4{margin:5px 0 4px;font-size:15px;font-family:"Shippori Mincho B1",serif}
+.day p{margin:0;font-size:12.5px;color:var(--muted)}
+
+/* FAQ */
+details.faq{background:var(--surface);border-radius:var(--radius);box-shadow:var(--shadow);margin-bottom:10px}
+details.faq summary{cursor:pointer;font-weight:700;padding:16px 18px;font-size:15.5px;list-style:none}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:900}
+details.faq[open] summary::after{content:"−"}
+details.faq.a{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+
+/* reply templates */
+.reply{background:var(--surface2);border-radius:8px;padding:14px;font-size:14px;white-space:pre-wrap;word-break:break-word;margin-top:8px}
+
+/* bottom CTA */
+.bottom-cta{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--ink);color:var(--bg);padding:10px 16px;display:none;gap:10px;align-items:center;justify-content:center;font-size:13.5px}
+.bottom-cta a{background:var(--hot);color:#fff;text-decoration:none;font-weight:900;border-radius:8px;padding:9px 16px;white-space:nowrap}
+@media(max-width:700px){.bottom-cta{display:flex} body{padding-bottom:52px}}
+@media (prefers-color-scheme: dark){.bottom-cta a{color:#220f08}}
+
+footer{margin-top:64px;border-top:1px solid var(--line);padding-top:20px;font-size:12.5px;color:var(--muted)}
+.advice{background:var(--hot-soft);border-radius:12px;padding:22px}
+.advice h3{margin-bottom:8px}
+.advice p,.advice li{font-size:14.5px}
+</style>
+<link rel="canonical" href="https://asagotoh0-rgb.github.io/sedorinouhau/guide/trouble-guide/">
+<meta property="og:url" content="https://asagotoh0-rgb.github.io/sedorinouhau/guide/trouble-guide/">
+<link rel="sitemap" type="application/xml" href="https://asagotoh0-rgb.github.io/sedorinouhau/sitemap.xml">
+<style>
+.topnav a.brand{border:0;background:none;padding:0 4px 0 0;font-size:16px;font-weight:800}
+.breadcrumb{font-size:13px;color:var(--muted);margin:22px 0 0}
+.breadcrumb a{color:inherit}
+.guide-group{margin:26px 0 8px;font-size:15px}
+.guide-pager{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin:30px 0 10px}
+.guide-pager a{display:inline-block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:inherit;max-width:100%}
+.guide-pager .hub{font-weight:700}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"メルカリ発送トラブル事例と対処法","description":"「メルカリ 発送 トラブル」で検索する場面は、だいたい慌てています。ゆうパケットポストの厚さオーバーで荷物が戻ってきた、追跡が動かない、届いた商品が濡れていた——どれも、落ち着いて順番に確認すれば大半は収まります。","inLanguage":"ja","image":"https://asagotoh0-rgb.github.io/sedorinouhau/hero.jpg","datePublished":"2026-11-09","dateModified":"2026-12-14","author":{"@type":"Organization","name":"せどりノウハウ","url":"https://asagotoh0-rgb.github.io/sedorinouhau/"},"publisher":{"@type":"Organization","name":"せどりノウハウ","logo":{"@type":"ImageObject","url":"https://asagotoh0-rgb.github.io/sedorinouhau/favicon.jpg"}},"mainEntityOfPage":"https://asagotoh0-rgb.github.io/sedorinouhau/guide/trouble-guide/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"せどりノウハウ","item":"https://asagotoh0-rgb.github.io/sedorinouhau/"},{"@type":"ListItem","position":2,"name":"実践ガイド一覧","item":"https://asagotoh0-rgb.github.io/sedorinouhau/#guides"},{"@type":"ListItem","position":3,"name":"メルカリ発送トラブル事例と対処法","item":"https://asagotoh0-rgb.github.io/sedorinouhau/guide/trouble-guide/"}]}]}</script>
+</head>
+<body>
+
+
+<div class="prbar">このページには広告が含まれます ― <b>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています</b></div>
+
+<nav class="topnav" aria-label="ページ内ナビ">
+<div class="topnav-in">
+<a class="brand" href="../../">せどりノウハウ</a>
+<a href="../../#search-guide">悩み別ガイド</a>
+<a href="../../#levels" style="background:var(--ink);color:var(--bg);border-color:var(--ink)">レベル別ルート</a>
+<a href="../../#sourcing">仕入れ</a>
+<a href="../../#template">出品の型</a>
+<a href="../../#replies">返信テンプレ</a>
+<a href="../../#shipping">発送</a>
+<a href="../packing-guide/">梱包手順の詳説</a>
+<a href="#trouble-guide">発送トラブル対処</a>
+<a href="../title-guide/">タイトルの付け方</a>
+<a href="../pricing-guide/">相場・値付けの考え方</a>
+<a href="../description-guide/">説明文の書き方</a>
+<a href="../season-guide/">季節・出品タイミング</a>
+<a href="../tax-guide/">売上・確定申告</a>
+<a href="../care-guide/">洗濯・お手入れ</a>
+<a href="../inspection-guide/">仕入れ時の検品</a>
+<a href="../follower-guide/">フォロワー獲得</a>
+<a href="../negotiation-guide/">値下げ交渉への対応</a>
+<a href="../relist-guide/">再出品のコツ</a>
+<a href="../beginner-guide/">始め方ガイド</a>
+<a href="../shipping-method-guide/">発送方法の選び方</a>
+<a href="../return-guide/">返品・キャンセル対応</a>
+<a href="../materials-guide/">梱包材の選び方</a>
+<a href="../storage-guide/">保管・在庫管理</a>
+<a href="../size-guide/">サイズ・実寸の測り方</a>
+<a href="../rules-guide/">出品禁止物・規約</a>
+<a href="../message-guide/">取引メッセージ・評価</a>
+<a href="../search-visibility-guide/">検索で見つけてもらうコツ</a>
+<a href="../brand-guide/">ブランドの見分け方</a>
+<a href="../material-guide/">素材の見分け方</a>
+<a href="../bundle-guide/">まとめ売り・セット売り</a>
+<a href="../listing-timing-guide/">出品のタイミング</a>
+<a href="../era-item-guide/">年代別 人気アイテム</a>
+<a href="../coordinate-guide/">コーディネート提案</a>
+<a href="../genre-guide/">ジャンル別ガイド</a>
+<a href="../tag-era-guide/">タグ判読ガイド</a>
+<a href="../photo-guide/">写真の撮り方</a>
+<a href="../sourcing-route-guide/">仕入れの回り方</a>
+<a href="../../#routine">週間ルーティン</a>
+<a href="../../#faq">トラブル対応</a>
+<a class="cta" href="../../#goods">便利グッズ（PR）→</a>
+</div>
+</nav>
+
+<div class="wrap">
+<nav class="breadcrumb" aria-label="パンくずリスト"><a href="../../">せどりノウハウ</a> › <a href="../../#guides">実践ガイド一覧</a> › 発送・梱包 › メルカリ発送トラブル事例と対処法</nav>
+<main>
+<section class="sec" style="margin-top:26px" id="trouble-guide">
+<span class="num">GUIDE ― TROUBLE GUIDE</span><span class="lv lv-all">全レベル</span>
+<h2>メルカリ発送トラブル事例と対処法 ― 厚さオーバー・配送遅延・破損補償の確認手順</h2>
+<p class="sec-lead">「メルカリ 発送 トラブル」で検索する場面は、だいたい慌てています。ゆうパケットポストの厚さオーバーで荷物が戻ってきた、追跡が動かない、届いた商品が濡れていた——どれも、落ち着いて順番に確認すれば大半は収まります。この記事ではメルカリ出品で起きやすい発送トラブル6事例を、<strong>「起きる状況 → まず確認すること → 具体的な対処 → 再発防止」</strong>の流れでまとめました。梱包そのものの手順は<a href="../packing-guide/">梱包手順の詳説</a>、概要だけ先に知りたい場合は<a href="../../#faq">トラブル対応FAQ</a>もあわせてどうぞ。</p>
+
+<div class="flow" aria-label="トラブル対応の基本の流れ" style="margin:0 0 18px">
+<span class="step">起きる状況を把握</span><span class="arr">→</span>
+<span class="step">まず確認すること</span><span class="arr">→</span>
+<span class="step">具体的な対処</span><span class="arr">→</span>
+<span class="step">再発防止</span>
+</div>
+
+<div class="grid2">
+
+<div class="card">
+<span class="tag">事例 1</span>
+<h3>ゆうパケットポストの厚さオーバー（3cm超過）で差し戻し・返送された</h3>
+<p><strong>起きる状況：</strong>ポストに投函したはずの荷物が、数日後に「サイズ超過」などの理由で手元へ戻ってきた。あるいは窓口・投函前の計測で、厚さ3cmを超えていて受け付けてもらえなかった。「ゆうパケットポスト 厚さ オーバー」は衣類の発送で一番多いつまずきです。</p>
+<p><strong>まず確認すること：</strong></p>
+<ul>
+<li>戻ってきた荷物に付いている返送理由のシール・メモを確認し、超過したのが「厚さ」なのか、3辺合計60cm・長辺34cm・重さ2kgのどれなのかを特定する</li>
+<li>袋に入れた完成形のまま、一番厚い場所を定規で実測する（手で押さえた状態ではなく、置いた状態で測る）</li>
+<li>購入者へ「発送が遅れる」一報を先に入れたか。無言の遅延が一番評価を落とします</li>
+</ul>
+<p><strong>具体的な対処：</strong></p>
+<ul>
+<li><strong>たたみ直して3cm以内に収めるのが第一手。</strong>ファスナー・ボタンを閉め、袖を背中側へ、厚い部分（ポケットやフードの付け根）が同じ場所に重ならないよう折る位置をずらして分散させる</li>
+<li>OPP袋は封の前に上から押さえて<strong>空気をしっかり抜く</strong>。残った空気はそのまま厚みになります</li>
+<li>外側の宅配ビニール袋は、ヘビーアウターなど厚手ものは<strong>A3サイズが基本</strong>。入れたら余りを折り返して長辺34cm以内に整え、折り返しをテープで固定する。Tシャツなど薄手ものだけA4サイズで十分です</li>
+<li>どうしても収まらない場合は、無理に押し込まずゆうパケットプラスや宅急便など上位の方法への切り替えを検討し、送料が変わる旨を購入者へ連絡してから再発送する</li>
+</ul>
+<p><strong>再発防止：</strong>投函前の実測を習慣にするのがすべてです。たたみ方と測り方の詳細は<a href="../packing-guide/">梱包手順の詳説</a>の「厚さ3cm以内に収めるコツ」にまとめています。ヘビーアウターの発送はゆうパケットポストで送る設計が基本なので、仕入れ・出品の時点で「畳んで3cmに収まるか」を先に確かめておくと、差し戻し自体が起きません。</p>
+<a class="aff-link" href="https://www.amazon.co.jp/s?k=%E5%AE%85%E9%85%8D%E3%83%93%E3%83%8B%E3%83%BC%E3%83%AB%E8%A2%8B+A3%E3%82%B5%E3%82%A4%E3%82%BA&tag=asagoto-22" target="_blank" rel="nofollow sponsored noopener" style="margin-top:12px">Amazonで「宅配ビニール袋 A3サイズ」を探す<small>PR ― ヘビーアウターのゆうパケットポスト梱包用・基本サイズ／価格はリンク先で確認</small></a>
+</div>
+
+<div class="card">
+<span class="tag">事例 2</span>
+<h3>メルカリの配送遅延対処 ― 追跡が動かない・届かないとき</h3>
+<p><strong>起きる状況：</strong>発送通知を入れたのに追跡情報が「引受」のまま数日動かない、目安の日数を過ぎても届かず、購入者から「まだ届きません」と連絡が来た。</p>
+<p><strong>まず確認すること：</strong></p>
+<ul>
+<li><strong>追跡番号（お問い合わせ番号）の控え</strong>と、追跡ページの最新ステータス。番号の入力ミスや、ステータス反映のタイムラグもよくあります</li>
+<li>利用した発送方法ごとの配達目安日数と、週末・祝日・天候・繁忙期（年末年始や大型連休）の影響が出ていないか</li>
+<li>購入者側の不在・保管期限切れになっていないか、追跡上の表示（持ち戻り・保管中など）も合わせて見る</li>
+</ul>
+<p><strong>具体的な対処：</strong></p>
+<ul>
+<li>目安を明らかに超えている場合は、配送業者（日本郵便／ヤマト運輸）の追跡窓口へ、追跡番号を伝えて調査を依頼する</li>
+<li>購入者へは「待たせている」事実を先に伝える。下の文例のように、確認中であることと、次の連絡の目安をセットで送ると不安が和らぎます</li>
+<li>業者の調査でも動きがない、紛失の可能性がある場合は、メルカリの事務局へ取引画面から相談する。補償や取引の扱いは事務局の案内に沿って進めます</li>
+</ul>
+<div class="reply" id="tg-delay">このたびはご購入ありがとうございます。
+発送は完了しておりますが、追跡情報の更新が止まっており、配送に遅れが出ているようです。
+こちらでも配送業者へ確認いたしますので、今しばらくお待ちいただけますと幸いです。
+進展があり次第、すぐにご連絡いたします。ご不安をおかけし申し訳ございません。</div>
+<button class="copybtn" data-copy="tg-delay" type="button">文例をコピー</button>
+<p><strong>再発防止：</strong>発送は当日中に済ませ、発送通知と追跡番号の控えを手元に残すこと。繁忙期は出品説明文に「発送まで◯日」の余裕を持たせておくと、遅延時の摩擦が減ります。</p>
+</div>
+
+<div class="card">
+<span class="tag">事例 3</span>
+<h3>雨濡れ・破損・汚損が起きたとき ― メルカリの破損補償の確認手順</h3>
+<p><strong>起きる状況：</strong>購入者から「届いた服が濡れていた」「袋が破れて中身が汚れた」「輸送中に破損した」と写真つきで連絡が来た。</p>
+<p><strong>まず確認すること：</strong></p>
+<ul>
+<li>購入者から届いた状態の<strong>写真を送ってもらい、必ず保存する</strong>。外袋の破れ方・濡れ方まで写っているものが、後の確認で効きます</li>
+<li>自分側の記録（梱包前の商品写真、使った資材、二重梱包にしたか）と照らし合わせ、梱包起因か輸送中の事故かを見立てる</li>
+<li>利用した発送方法（らくらくメルカリ便／ゆうゆうメルカリ便など）に<strong>補償制度があるか、その条件と上限</strong>を公式情報で確認する</li>
+</ul>
+<p><strong>具体的な対処：</strong></p>
+<ul>
+<li>言い訳より先に、丁寧なお詫びと状況確認の連絡を入れる。第一報の速さと態度で、その後の話し合いの難易度がほぼ決まります</li>
+<li>メルカリの破損補償を使う場合は、事務局への報告→写真などの証拠提出→審査、という流れが基本。配送業者側の補償手続きが必要なケースもあるため、案内に沿って両方を確認する</li>
+<li>返品・返金で進める場合は、送料負担や返送方法を双方で合意してから動く。自己判断で先に返金処理を進めないこと</li>
+</ul>
+<div class="reply" id="tg-damage">ご連絡ありがとうございます。
+商品がそのような状態で届いてしまい、大変申し訳ございません。
+補償の確認を進めますので、お手数ですが、届いた状態のお写真（外袋と商品の状態が分かるもの）を送っていただけますでしょうか。
+確認でき次第、対応方法をご相談させていただきます。</div>
+<button class="copybtn" data-copy="tg-damage" type="button">文例をコピー</button>
+<p><strong>再発防止：</strong>内側のOPP袋＋外側の宅配ビニール袋の二重梱包が基本形です。雨の日の封口の閉じ方や金具の保護は<a href="../packing-guide/">梱包手順の詳説</a>の「雨濡れ・破損を防ぐための注意点」を参照。防水・破れに強い資材は<a href="../../#goods">便利グッズ（PR）</a>にまとめています。</p>
+</div>
+
+<div class="card">
+<span class="tag">事例 4</span>
+<h3>誤配送・住所間違いのときの対応</h3>
+<p><strong>起きる状況：</strong>購入者の住所の番地・部屋番号が漏れていた、転居先不明で荷物が戻ってきた、あるいは別の住所へ配達されたと連絡が来た。</p>
+<p><strong>まず確認すること：</strong></p>
+<ul>
+<li>取引画面に表示される届け先の表記と、追跡ステータスの現在地（配達中／保管中／返送中）</li>
+<li>匿名配送（らくらくメルカリ便・ゆうゆうメルカリ便）か、住所が見える通常の発送かで、取れる対応が変わります</li>
+<li>配送業者の営業所で保管中なら、保管期限がいつまでかも追跡で確認する</li>
+</ul>
+<p><strong>具体的な対処：</strong></p>
+<ul>
+<li>保管中の場合は、購入者へ再配達の依頼や営業所での受け取りをお願いする連絡を早めに入れる</li>
+<li>返送されて手元に戻った場合は、再発送の可否と再送送料の負担を購入者と相談し、合意が取れてから送り直す</li>
+<li>匿名配送では、住所を取引メッセージで直接聞き出さない・教えないのが原則。住所の訂正や再送の手続きは、メルカリ事務局の案内に沿って進めます</li>
+</ul>
+<p><strong>再発防止：</strong>発送前の最終チェックで宛名・ラベルの貼り間違いがないかを見ること。複数件を同日に発送するときほど、商品とラベルの取り違えが起きやすいので、1件ずつ完結させてから次に移ります。</p>
+</div>
+
+<div class="card">
+<span class="tag">事例 5</span>
+<h3>受取評価がされない／受取拒否されたときの対応</h3>
+<p><strong>起きる状況：</strong>追跡では配達完了になっているのに受取評価が入らず取引が終わらない。または、受け取り自体を拒否されて荷物が戻ってきた。</p>
+<p><strong>まず確認すること：</strong></p>
+<ul>
+<li>追跡情報で「配達完了」になっている日時と、そこからの経過日数</li>
+<li>一定期間が過ぎた場合の自動評価・事務局対応など、現在の仕組みを公式ヘルプで確認する（制度は変わることがあります）</li>
+<li>購入者から事前に不在・都合の連絡が来ていないか、取引メッセージを見直す</li>
+</ul>
+<p><strong>具体的な対処：</strong></p>
+<ul>
+<li>受取評価のお願いは、丁寧な連絡を<strong>1回まで</strong>。繰り返しの催促は逆効果で、評価にも響きます</li>
+<li>期限を過ぎても進まない場合は、メルカリの仕組み（自動で取引が完了する扱い）に従い、それでも解決しなければ事務局へ相談する</li>
+<li>受取拒否で戻ってきた場合は、理由の確認と今後の扱い（キャンセル・再送）を事務局の案内に沿って進める。感情的なメッセージは送らないこと</li>
+</ul>
+<p><strong>再発防止：</strong>発送直後の連絡に「到着しましたら受取評価をお願いいたします」と一言添えるだけで、未評価のまま放置される率は下がります。出品の時点で、発送方法と発送までの日数を説明文にはっきり書いておくことも効きます（書き方は<a href="../../#template">出品の型</a>参照）。</p>
+</div>
+
+<div class="card">
+<span class="tag">事例 6</span>
+<h3>匿名配送でのトラブル防止ポイント</h3>
+<p><strong>起きる状況：</strong>らくらくメルカリ便・ゆうゆうメルカリ便の匿名配送は便利な反面、「住所が分からないから直接確かめられない」「発送方法を変えたら匿名でなくなった」といった、匿名配送ならではの行き違いが起きやすい仕組みです。</p>
+<p><strong>まず確認すること：</strong></p>
+<ul>
+<li>その取引が匿名配送対象か、出品時に設定した発送方法が購入者側の想定と合っているか</li>
+<li>サイズ変更や発送方法の変更が、匿名配送のまま可能かどうか。方法によっては匿名性が保てない組み合わせがあります</li>
+</ul>
+<p><strong>具体的な対処：</strong></p>
+<ul>
+<li>住所・氏名は互いに見えないのが前提。個人情報の交換を持ちかけない、持ちかけられても応じない</li>
+<li>発送方法を変更する必要が出たら、購入者へ事前に理由と変更内容を連絡し、同意を得てから進める</li>
+<li>トラブルが起きたら、相手と直接交渉を広げず、取引メッセージと事務局経由で記録が残る形に寄せる</li>
+</ul>
+<p><strong>再発防止：</strong></p>
+<ul>
+<li>匿名配送で送れるサイズに収まる梱包を前提にする（厚さ3cmの収め方は<a href="../packing-guide/">梱包手順の詳説</a>へ）</li>
+<li>発送方法・発送までの日数・梱包方法は出品説明文に明記し、想定のズレ自体をなくす</li>
+<li>資材は手元に余裕を持って常備し、「袋がないから別の方法で送る」という場当たりな変更をしない（常備の考え方は<a href="../../#goods">便利グッズ（PR）</a>へ）</li>
+</ul>
+</div>
+
+</div>
+
+<div style="background:var(--hot-soft);border-radius:8px;padding:16px 18px;margin-top:16px;font-size:14.5px">
+<strong>制度と判断についての前提です。</strong>補償制度の条件・上限、受取評価や自動完了の期限、配送の規格などのルールは変わることがあります。この記事の手順は一般的な対応の流れを示す参考情報であり、個別の取引での補償可否や結果を保証するものではありません。実際の対応は、メルカリ／配送業者の公式情報と事務局の案内で最新の内容を確認してください。また、この記事でも価格帯のおすすめは出しません。値付けは同ブランド・同年代の「売れた相場」を見て判断するのが前提で、金額を付けるときは下2桁を「80」に止める（例：2,980円、4,580円）とお得感が出ます。どの商品を仕入れてどう売るかという<strong>商品判断は、あくまで自己判断</strong>で行ってください。
+</div>
+
+<p style="font-size:14px;color:var(--muted);margin:14px 0 0">関連ページ：トラブルを起こさない梱包の手順は<a href="../packing-guide/">梱包手順の詳説</a>、発送方法・発送目安を説明文に書く型は<a href="../../#template">出品の型</a>、OPP袋・宅配ビニール袋などの資材は<a href="../../#goods">便利グッズ（PR）</a>、トラブルの概要Q&amp;Aは<a href="../../#faq">トラブル対応FAQ</a>へどうぞ。</p>
+</section>
+</main>
+<nav class="guide-pager" aria-label="ガイド間の移動"><a href="../materials-guide/">← 梱包材・発送資材の選び方ガイド</a><a class="hub" href="../../#guides">ガイド一覧へ</a><a href="../return-guide/">メルカリ返品・キャンセル対応ガイド →</a></nav>
+
+<footer>
+<p>このサイトの内容：メルカリ古着せどりの仕入れ方（年代・ブランド・型・状態の4軸とタグ判別）、メルカリ出品タイトルの書き方（40文字の型と写真起点のフック）、説明文950字テンプレート、相場を見て下2桁を80円に止める値付け、メルカリ発送方法の選び方と梱包手順（ゆうパケットポストの宅配ビニール袋は基本A3サイズ、Tシャツなどの薄手ものはA4サイズ）、コメント返信テンプレート、週間ルーティン、トラブル対応FAQ。</p>
+<p>せどりノウハウ ― メルカリでの古着販売の実践メモをもとにした個人サイトです。発送料金・手数料・各サービスの規約は変更されることがあります。実際の出品・購入の際はメルカリおよびAmazonの公式情報をご確認ください。価格付けは相場を見ての判断が前提で、掲載している手法や診断は筆者個人の販売記録に基づく参考情報であり、収益や販売を保証するものではありません。<strong>仕入れ・出品を含む商品判断は、あくまで閲覧者ご自身の判断と責任（自己判断）で行ってください。</strong></p>
+<p>Amazonのアソシエイトとして、当サイトは適格販売により収入を得ています。Amazon、Amazon.co.jp および Amazon ロゴは Amazon.com, Inc. またはその関連会社の商標です。</p>
+</footer>
+</div>
+
+<div class="bottom-cta"><span>梱包・採寸の時短道具は<br>こちら（PR）</span><a href="../../#goods">便利グッズを見る →</a></div>
+
+<script>
+(function(){
+function copyText(text, btn){
+function done(){ if(!btn) return; var old=btn.textContent; btn.textContent="コピーしました ✓"; btn.classList.add("done"); setTimeout(function(){btn.textContent=old;btn.classList.remove("done");},1800);}
+function fallback(){ var ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand("copy");}catch(e){} document.body.removeChild(ta); done();}
+if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done).catch(fallback);} else { fallback();}
+}
+document.querySelectorAll("[data-copy]").forEach(function(b){ b.addEventListener("click",function(){ var el=document.getElementById(b.getAttribute("data-copy")); if(el) copyText(el.textContent.trim(), b);});});
+})();
+</script>
+</body>
+</html>
