@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://asagotoh0-rgb.github.io/sedorinouhau/sitemap.xml
+Sitemap: https://sedori-lab.github.io/sedorinouhau/sitemap.xml
